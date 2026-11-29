@@ -1,7 +1,7 @@
 {
  "schemaVersion": 1,
- "version": "2026-11-29T09:38:46Z",
- "generatedAt": "2026-11-29T09:38:46Z",
+ "version": "2026-11-29T09:42:29Z",
+ "generatedAt": "2026-11-29T09:42:29Z",
  "stations": [
   {
    "id": "bbc-radio-1",
@@ -13,7 +13,7 @@
    "note": "HLS",
    "health": {
     "status": "ok",
-    "checkedAt": "2026-11-29T09:38:46Z"
+    "checkedAt": "2026-11-29T09:42:29Z"
    }
   },
   {
@@ -26,7 +26,7 @@
    "note": "HLS",
    "health": {
     "status": "ok",
-    "checkedAt": "2026-11-29T09:38:46Z"
+    "checkedAt": "2026-11-29T09:42:29Z"
    }
   },
   {
@@ -39,7 +39,7 @@
    "note": null,
    "health": {
     "status": "ok",
-    "checkedAt": "2026-11-29T09:38:46Z"
+    "checkedAt": "2026-11-29T09:42:29Z"
    }
   },
   {
@@ -52,7 +52,7 @@
    "note": "UK only: geo test",
    "health": {
     "status": "failing",
-    "checkedAt": "2026-11-29T09:38:46Z"
+    "checkedAt": "2026-11-29T09:42:29Z"
    }
   },
   {
@@ -65,7 +65,7 @@
    "note": null,
    "health": {
     "status": "ok",
-    "checkedAt": "2026-11-29T09:38:46Z"
+    "checkedAt": "2026-11-29T09:42:29Z"
    }
   },
   {
@@ -78,7 +78,7 @@
    "note": null,
    "health": {
     "status": "ok",
-    "checkedAt": "2026-11-29T09:38:46Z"
+    "checkedAt": "2026-11-29T09:42:29Z"
    }
   },
   {
@@ -91,7 +91,7 @@
    "note": null,
    "health": {
     "status": "ok",
-    "checkedAt": "2026-11-29T09:38:46Z"
+    "checkedAt": "2026-11-29T09:42:29Z"
    }
   },
   {
@@ -104,7 +104,7 @@
    "note": null,
    "health": {
     "status": "ok",
-    "checkedAt": "2026-11-29T09:38:46Z"
+    "checkedAt": "2026-11-29T09:42:29Z"
    }
   },
   {
@@ -117,7 +117,7 @@
    "note": null,
    "health": {
     "status": "ok",
-    "checkedAt": "2026-11-29T09:38:46Z"
+    "checkedAt": "2026-11-29T09:42:29Z"
    }
   },
   {
@@ -130,7 +130,7 @@
    "note": null,
    "health": {
     "status": "ok",
-    "checkedAt": "2026-11-29T09:38:46Z"
+    "checkedAt": "2026-11-29T09:42:29Z"
    }
   },
   {
@@ -143,7 +143,7 @@
    "note": null,
    "health": {
     "status": "ok",
-    "checkedAt": "2026-11-29T09:38:46Z"
+    "checkedAt": "2026-11-29T09:42:29Z"
    }
   },
   {
@@ -156,7 +156,7 @@
    "note": null,
    "health": {
     "status": "ok",
-    "checkedAt": "2026-11-29T09:38:46Z"
+    "checkedAt": "2026-11-29T09:42:29Z"
    }
   },
   {
@@ -169,7 +169,7 @@
    "note": null,
    "health": {
     "status": "ok",
-    "checkedAt": "2026-11-29T09:38:46Z"
+    "checkedAt": "2026-11-29T09:42:29Z"
    }
   },
   {
@@ -181,8 +181,8 @@
    "logoURL": "https://radioparadise.com/apple-touch-icon.png",
    "note": null,
    "health": {
-    "status": "failing",
-    "checkedAt": "2026-11-29T09:38:46Z"
+    "status": "ok",
+    "checkedAt": "2026-11-29T09:42:29Z"
    }
   },
   {
@@ -195,7 +195,7 @@
    "note": null,
    "health": {
     "status": "ok",
-    "checkedAt": "2026-11-29T09:38:46Z"
+    "checkedAt": "2026-11-29T09:42:29Z"
    }
   },
   {
@@ -208,7 +208,7 @@
    "note": null,
    "health": {
     "status": "ok",
-    "checkedAt": "2026-11-29T09:38:46Z"
+    "checkedAt": "2026-11-29T09:42:29Z"
    }
   },
   {
@@ -221,7 +221,7 @@
    "note": null,
    "health": {
     "status": "ok",
-    "checkedAt": "2026-11-29T09:38:46Z"
+    "checkedAt": "2026-11-29T09:42:29Z"
    }
   },
   {
@@ -234,7 +234,7 @@
    "note": null,
    "health": {
     "status": "ok",
-    "checkedAt": "2026-11-29T09:38:46Z"
+    "checkedAt": "2026-11-29T09:42:29Z"
    }
   },
   {
@@ -247,7 +247,7 @@
    "note": null,
    "health": {
     "status": "ok",
-    "checkedAt": "2026-11-29T09:38:46Z"
+    "checkedAt": "2026-11-29T09:42:29Z"
    }
   },
   {
@@ -260,7 +260,7 @@
    "note": "Old Shoutcast, http only (ATS domain exception)",
    "health": {
     "status": "ok",
-    "checkedAt": "2026-11-29T09:38:46Z"
+    "checkedAt": "2026-11-29T09:42:29Z"
    }
   },
   {
@@ -273,7 +273,7 @@
    "note": null,
    "health": {
     "status": "ok",
-    "checkedAt": "2026-11-29T09:38:46Z"
+    "checkedAt": "2026-11-29T09:42:29Z"
    }
   },
   {
@@ -286,7 +286,7 @@
    "note": "http only (ATS domain exception)",
    "health": {
     "status": "ok",
-    "checkedAt": "2026-11-29T09:38:46Z"
+    "checkedAt": "2026-11-29T09:42:29Z"
    }
   },
   {
@@ -299,7 +299,7 @@
    "note": null,
    "health": {
     "status": "ok",
-    "checkedAt": "2026-11-29T09:38:46Z"
+    "checkedAt": "2026-11-29T09:42:29Z"
    }
   },
   {
@@ -312,7 +312,7 @@
    "note": null,
    "health": {
     "status": "ok",
-    "checkedAt": "2026-11-29T09:38:46Z"
+    "checkedAt": "2026-11-29T09:42:29Z"
    }
   },
   {
@@ -325,7 +325,7 @@
    "note": null,
    "health": {
     "status": "ok",
-    "checkedAt": "2026-11-29T09:38:46Z"
+    "checkedAt": "2026-11-29T09:42:29Z"
    }
   },
   {
@@ -338,7 +338,7 @@
    "note": null,
    "health": {
     "status": "ok",
-    "checkedAt": "2026-11-29T09:38:46Z"
+    "checkedAt": "2026-11-29T09:42:29Z"
    }
   },
   {
@@ -351,7 +351,7 @@
    "note": null,
    "health": {
     "status": "ok",
-    "checkedAt": "2026-11-29T09:38:46Z"
+    "checkedAt": "2026-11-29T09:42:29Z"
    }
   },
   {
@@ -364,7 +364,7 @@
    "note": null,
    "health": {
     "status": "ok",
-    "checkedAt": "2026-11-29T09:38:46Z"
+    "checkedAt": "2026-11-29T09:42:29Z"
    }
   },
   {
@@ -377,7 +377,7 @@
    "note": null,
    "health": {
     "status": "ok",
-    "checkedAt": "2026-11-29T09:38:46Z"
+    "checkedAt": "2026-11-29T09:42:29Z"
    }
   },
   {
@@ -390,7 +390,7 @@
    "note": "rtve: timeout test",
    "health": {
     "status": "failing",
-    "checkedAt": "2026-11-29T09:38:46Z"
+    "checkedAt": "2026-11-29T09:42:29Z"
    }
   }
  ]
