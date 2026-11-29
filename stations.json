@@ -1,7 +1,7 @@
 {
  "schemaVersion": 1,
- "version": "2026-11-29T10:49:42Z",
- "generatedAt": "2026-11-29T10:49:42Z",
+ "version": "2026-11-29T10:56:51Z",
+ "generatedAt": "2026-11-29T10:56:51Z",
  "stations": [
   {
    "id": "bbc-radio-1",
@@ -14,7 +14,7 @@
    "health": {
     "status": "ok",
     "logo": "ok",
-    "checkedAt": "2026-11-29T10:49:42Z"
+    "checkedAt": "2026-11-29T10:56:51Z"
    }
   },
   {
@@ -28,7 +28,7 @@
    "health": {
     "status": "ok",
     "logo": "ok",
-    "checkedAt": "2026-11-29T10:49:42Z"
+    "checkedAt": "2026-11-29T10:56:51Z"
    }
   },
   {
@@ -42,7 +42,7 @@
    "health": {
     "status": "ok",
     "logo": "ok",
-    "checkedAt": "2026-11-29T10:49:42Z"
+    "checkedAt": "2026-11-29T10:56:51Z"
    }
   },
   {
@@ -56,7 +56,7 @@
    "health": {
     "status": "failing",
     "logo": "ok",
-    "checkedAt": "2026-11-29T10:49:42Z"
+    "checkedAt": "2026-11-29T10:56:51Z"
    }
   },
   {
@@ -70,7 +70,7 @@
    "health": {
     "status": "ok",
     "logo": "ok",
-    "checkedAt": "2026-11-29T10:49:42Z"
+    "checkedAt": "2026-11-29T10:56:51Z"
    }
   },
   {
@@ -84,7 +84,7 @@
    "health": {
     "status": "ok",
     "logo": "ok",
-    "checkedAt": "2026-11-29T10:49:42Z"
+    "checkedAt": "2026-11-29T10:56:51Z"
    }
   },
   {
@@ -98,7 +98,7 @@
    "health": {
     "status": "ok",
     "logo": "ok",
-    "checkedAt": "2026-11-29T10:49:42Z"
+    "checkedAt": "2026-11-29T10:56:51Z"
    }
   },
   {
@@ -112,7 +112,7 @@
    "health": {
     "status": "ok",
     "logo": "ok",
-    "checkedAt": "2026-11-29T10:49:42Z"
+    "checkedAt": "2026-11-29T10:56:51Z"
    }
   },
   {
@@ -126,7 +126,7 @@
    "health": {
     "status": "ok",
     "logo": "ok",
-    "checkedAt": "2026-11-29T10:49:42Z"
+    "checkedAt": "2026-11-29T10:56:51Z"
    }
   },
   {
@@ -140,7 +140,7 @@
    "health": {
     "status": "ok",
     "logo": "ok",
-    "checkedAt": "2026-11-29T10:49:42Z"
+    "checkedAt": "2026-11-29T10:56:51Z"
    }
   },
   {
@@ -154,7 +154,7 @@
    "health": {
     "status": "ok",
     "logo": "ok",
-    "checkedAt": "2026-11-29T10:49:42Z"
+    "checkedAt": "2026-11-29T10:56:51Z"
    }
   },
   {
@@ -168,7 +168,7 @@
    "health": {
     "status": "ok",
     "logo": "ok",
-    "checkedAt": "2026-11-29T10:49:42Z"
+    "checkedAt": "2026-11-29T10:56:51Z"
    }
   },
   {
@@ -182,7 +182,7 @@
    "health": {
     "status": "ok",
     "logo": "ok",
-    "checkedAt": "2026-11-29T10:49:42Z"
+    "checkedAt": "2026-11-29T10:56:51Z"
    }
   },
   {
@@ -196,7 +196,7 @@
    "health": {
     "status": "ok",
     "logo": "ok",
-    "checkedAt": "2026-11-29T10:49:42Z"
+    "checkedAt": "2026-11-29T10:56:51Z"
    }
   },
   {
@@ -210,7 +210,7 @@
    "health": {
     "status": "ok",
     "logo": "ok",
-    "checkedAt": "2026-11-29T10:49:42Z"
+    "checkedAt": "2026-11-29T10:56:51Z"
    }
   },
   {
@@ -224,7 +224,7 @@
    "health": {
     "status": "ok",
     "logo": "ok",
-    "checkedAt": "2026-11-29T10:49:42Z"
+    "checkedAt": "2026-11-29T10:56:51Z"
    }
   },
   {
@@ -233,12 +233,12 @@
    "country": "US",
    "genre": "Country",
    "streamURL": "https://24293.live.streamtheworld.com/977_COUNTRY_SC",
-   "logoURL": null,
+   "logoURL": "https://kaansibay.github.io/radio-catalogue/logos/977-country.png",
    "note": null,
    "health": {
     "status": "ok",
-    "logo": "missing",
-    "checkedAt": "2026-11-29T10:49:42Z"
+    "logo": "broken",
+    "checkedAt": "2026-11-29T10:56:51Z"
    }
   },
   {
@@ -252,7 +252,7 @@
    "health": {
     "status": "ok",
     "logo": "ok",
-    "checkedAt": "2026-11-29T10:49:42Z"
+    "checkedAt": "2026-11-29T10:56:51Z"
    }
   },
   {
@@ -266,7 +266,7 @@
    "health": {
     "status": "ok",
     "logo": "ok",
-    "checkedAt": "2026-11-29T10:49:42Z"
+    "checkedAt": "2026-11-29T10:56:51Z"
    }
   },
   {
@@ -280,7 +280,7 @@
    "health": {
     "status": "ok",
     "logo": "ok",
-    "checkedAt": "2026-11-29T10:49:42Z"
+    "checkedAt": "2026-11-29T10:56:51Z"
    }
   },
   {
@@ -294,7 +294,7 @@
    "health": {
     "status": "ok",
     "logo": "ok",
-    "checkedAt": "2026-11-29T10:49:42Z"
+    "checkedAt": "2026-11-29T10:56:51Z"
    }
   },
   {
@@ -308,7 +308,7 @@
    "health": {
     "status": "ok",
     "logo": "ok",
-    "checkedAt": "2026-11-29T10:49:42Z"
+    "checkedAt": "2026-11-29T10:56:51Z"
    }
   },
   {
@@ -322,7 +322,7 @@
    "health": {
     "status": "ok",
     "logo": "ok",
-    "checkedAt": "2026-11-29T10:49:42Z"
+    "checkedAt": "2026-11-29T10:56:51Z"
    }
   },
   {
@@ -336,7 +336,7 @@
    "health": {
     "status": "ok",
     "logo": "ok",
-    "checkedAt": "2026-11-29T10:49:42Z"
+    "checkedAt": "2026-11-29T10:56:51Z"
    }
   },
   {
@@ -350,7 +350,7 @@
    "health": {
     "status": "ok",
     "logo": "ok",
-    "checkedAt": "2026-11-29T10:49:42Z"
+    "checkedAt": "2026-11-29T10:56:51Z"
    }
   },
   {
@@ -364,7 +364,7 @@
    "health": {
     "status": "ok",
     "logo": "ok",
-    "checkedAt": "2026-11-29T10:49:42Z"
+    "checkedAt": "2026-11-29T10:56:51Z"
    }
   },
   {
@@ -378,7 +378,7 @@
    "health": {
     "status": "ok",
     "logo": "ok",
-    "checkedAt": "2026-11-29T10:49:42Z"
+    "checkedAt": "2026-11-29T10:56:51Z"
    }
   },
   {
@@ -392,7 +392,7 @@
    "health": {
     "status": "ok",
     "logo": "ok",
-    "checkedAt": "2026-11-29T10:49:42Z"
+    "checkedAt": "2026-11-29T10:56:51Z"
    }
   },
   {
@@ -406,7 +406,7 @@
    "health": {
     "status": "ok",
     "logo": "ok",
-    "checkedAt": "2026-11-29T10:49:42Z"
+    "checkedAt": "2026-11-29T10:56:51Z"
    }
   },
   {
@@ -420,7 +420,7 @@
    "health": {
     "status": "failing",
     "logo": "ok",
-    "checkedAt": "2026-11-29T10:49:42Z"
+    "checkedAt": "2026-11-29T10:56:51Z"
    }
   }
  ]
