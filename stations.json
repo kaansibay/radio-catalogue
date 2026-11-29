@@ -1,7 +1,7 @@
 {
  "schemaVersion": 1,
- "version": "2026-11-29T10:56:51Z",
- "generatedAt": "2026-11-29T10:56:51Z",
+ "version": "2026-11-29T11:00:09Z",
+ "generatedAt": "2026-11-29T11:00:09Z",
  "stations": [
   {
    "id": "bbc-radio-1",
@@ -14,7 +14,7 @@
    "health": {
     "status": "ok",
     "logo": "ok",
-    "checkedAt": "2026-11-29T10:56:51Z"
+    "checkedAt": "2026-11-29T11:00:09Z"
    }
   },
   {
@@ -28,7 +28,7 @@
    "health": {
     "status": "ok",
     "logo": "ok",
-    "checkedAt": "2026-11-29T10:56:51Z"
+    "checkedAt": "2026-11-29T11:00:09Z"
    }
   },
   {
@@ -42,7 +42,7 @@
    "health": {
     "status": "ok",
     "logo": "ok",
-    "checkedAt": "2026-11-29T10:56:51Z"
+    "checkedAt": "2026-11-29T11:00:09Z"
    }
   },
   {
@@ -56,7 +56,7 @@
    "health": {
     "status": "failing",
     "logo": "ok",
-    "checkedAt": "2026-11-29T10:56:51Z"
+    "checkedAt": "2026-11-29T11:00:09Z"
    }
   },
   {
@@ -70,7 +70,7 @@
    "health": {
     "status": "ok",
     "logo": "ok",
-    "checkedAt": "2026-11-29T10:56:51Z"
+    "checkedAt": "2026-11-29T11:00:09Z"
    }
   },
   {
@@ -84,7 +84,7 @@
    "health": {
     "status": "ok",
     "logo": "ok",
-    "checkedAt": "2026-11-29T10:56:51Z"
+    "checkedAt": "2026-11-29T11:00:09Z"
    }
   },
   {
@@ -98,7 +98,7 @@
    "health": {
     "status": "ok",
     "logo": "ok",
-    "checkedAt": "2026-11-29T10:56:51Z"
+    "checkedAt": "2026-11-29T11:00:09Z"
    }
   },
   {
@@ -112,7 +112,7 @@
    "health": {
     "status": "ok",
     "logo": "ok",
-    "checkedAt": "2026-11-29T10:56:51Z"
+    "checkedAt": "2026-11-29T11:00:09Z"
    }
   },
   {
@@ -126,7 +126,7 @@
    "health": {
     "status": "ok",
     "logo": "ok",
-    "checkedAt": "2026-11-29T10:56:51Z"
+    "checkedAt": "2026-11-29T11:00:09Z"
    }
   },
   {
@@ -140,7 +140,7 @@
    "health": {
     "status": "ok",
     "logo": "ok",
-    "checkedAt": "2026-11-29T10:56:51Z"
+    "checkedAt": "2026-11-29T11:00:09Z"
    }
   },
   {
@@ -154,7 +154,7 @@
    "health": {
     "status": "ok",
     "logo": "ok",
-    "checkedAt": "2026-11-29T10:56:51Z"
+    "checkedAt": "2026-11-29T11:00:09Z"
    }
   },
   {
@@ -168,7 +168,7 @@
    "health": {
     "status": "ok",
     "logo": "ok",
-    "checkedAt": "2026-11-29T10:56:51Z"
+    "checkedAt": "2026-11-29T11:00:09Z"
    }
   },
   {
@@ -182,7 +182,7 @@
    "health": {
     "status": "ok",
     "logo": "ok",
-    "checkedAt": "2026-11-29T10:56:51Z"
+    "checkedAt": "2026-11-29T11:00:09Z"
    }
   },
   {
@@ -194,9 +194,9 @@
    "logoURL": "https://kaansibay.github.io/radio-catalogue/logos/radio-paradise.png",
    "note": null,
    "health": {
-    "status": "ok",
+    "status": "failing",
     "logo": "ok",
-    "checkedAt": "2026-11-29T10:56:51Z"
+    "checkedAt": "2026-11-29T11:00:09Z"
    }
   },
   {
@@ -210,7 +210,7 @@
    "health": {
     "status": "ok",
     "logo": "ok",
-    "checkedAt": "2026-11-29T10:56:51Z"
+    "checkedAt": "2026-11-29T11:00:09Z"
    }
   },
   {
@@ -224,7 +224,7 @@
    "health": {
     "status": "ok",
     "logo": "ok",
-    "checkedAt": "2026-11-29T10:56:51Z"
+    "checkedAt": "2026-11-29T11:00:09Z"
    }
   },
   {
@@ -237,8 +237,8 @@
    "note": null,
    "health": {
     "status": "ok",
-    "logo": "broken",
-    "checkedAt": "2026-11-29T10:56:51Z"
+    "logo": "ok",
+    "checkedAt": "2026-11-29T11:00:09Z"
    }
   },
   {
@@ -252,7 +252,7 @@
    "health": {
     "status": "ok",
     "logo": "ok",
-    "checkedAt": "2026-11-29T10:56:51Z"
+    "checkedAt": "2026-11-29T11:00:09Z"
    }
   },
   {
@@ -266,7 +266,7 @@
    "health": {
     "status": "ok",
     "logo": "ok",
-    "checkedAt": "2026-11-29T10:56:51Z"
+    "checkedAt": "2026-11-29T11:00:09Z"
    }
   },
   {
@@ -280,7 +280,7 @@
    "health": {
     "status": "ok",
     "logo": "ok",
-    "checkedAt": "2026-11-29T10:56:51Z"
+    "checkedAt": "2026-11-29T11:00:09Z"
    }
   },
   {
@@ -294,7 +294,7 @@
    "health": {
     "status": "ok",
     "logo": "ok",
-    "checkedAt": "2026-11-29T10:56:51Z"
+    "checkedAt": "2026-11-29T11:00:09Z"
    }
   },
   {
@@ -308,7 +308,7 @@
    "health": {
     "status": "ok",
     "logo": "ok",
-    "checkedAt": "2026-11-29T10:56:51Z"
+    "checkedAt": "2026-11-29T11:00:09Z"
    }
   },
   {
@@ -322,7 +322,7 @@
    "health": {
     "status": "ok",
     "logo": "ok",
-    "checkedAt": "2026-11-29T10:56:51Z"
+    "checkedAt": "2026-11-29T11:00:09Z"
    }
   },
   {
@@ -336,7 +336,7 @@
    "health": {
     "status": "ok",
     "logo": "ok",
-    "checkedAt": "2026-11-29T10:56:51Z"
+    "checkedAt": "2026-11-29T11:00:09Z"
    }
   },
   {
@@ -350,7 +350,7 @@
    "health": {
     "status": "ok",
     "logo": "ok",
-    "checkedAt": "2026-11-29T10:56:51Z"
+    "checkedAt": "2026-11-29T11:00:09Z"
    }
   },
   {
@@ -364,7 +364,7 @@
    "health": {
     "status": "ok",
     "logo": "ok",
-    "checkedAt": "2026-11-29T10:56:51Z"
+    "checkedAt": "2026-11-29T11:00:09Z"
    }
   },
   {
@@ -378,7 +378,7 @@
    "health": {
     "status": "ok",
     "logo": "ok",
-    "checkedAt": "2026-11-29T10:56:51Z"
+    "checkedAt": "2026-11-29T11:00:09Z"
    }
   },
   {
@@ -392,7 +392,7 @@
    "health": {
     "status": "ok",
     "logo": "ok",
-    "checkedAt": "2026-11-29T10:56:51Z"
+    "checkedAt": "2026-11-29T11:00:09Z"
    }
   },
   {
@@ -406,7 +406,7 @@
    "health": {
     "status": "ok",
     "logo": "ok",
-    "checkedAt": "2026-11-29T10:56:51Z"
+    "checkedAt": "2026-11-29T11:00:09Z"
    }
   },
   {
@@ -420,7 +420,7 @@
    "health": {
     "status": "failing",
     "logo": "ok",
-    "checkedAt": "2026-11-29T10:56:51Z"
+    "checkedAt": "2026-11-29T11:00:09Z"
    }
   }
  ]
