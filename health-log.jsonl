@@ -8,3 +8,4 @@
 {"time": "2026-11-29T11:07:54Z", "id": "bbc-radio-5-sports-extra", "name": "BBC Radio 5 Sports Extra", "event": "back", "reason": "new rule: hidden only after 3 failed nights; counter starts at 0", "consecutiveFailures": 0, "nightly": false, "backfilled": true}
 {"time": "2026-11-29T11:07:54Z", "id": "radio-paradise", "name": "Radio Paradise", "event": "back", "reason": "new rule: hidden only after 3 failed nights; counter starts at 0", "consecutiveFailures": 0, "nightly": false, "backfilled": true}
 {"time": "2026-11-29T11:07:54Z", "id": "rne-radio-3", "name": "RNE Radio 3", "event": "back", "reason": "new rule: hidden only after 3 failed nights; counter starts at 0", "consecutiveFailures": 0, "nightly": false, "backfilled": true}
+{"time": "2026-11-29T22:53:52Z", "id": "radio-paradise", "name": "Radio Paradise", "event": "warn cleared", "reason": "passed", "consecutiveFailures": 0, "nightly": false}

@@ -1,7 +1,7 @@
 {
  "schemaVersion": 1,
- "version": "2026-11-29T11:07:54Z",
- "generatedAt": "2026-11-29T11:07:54Z",
+ "version": "2026-11-29T22:53:52Z",
+ "generatedAt": "2026-11-29T22:53:52Z",
  "stations": [
   {
    "id": "bbc-radio-1",
@@ -15,7 +15,7 @@
     "status": "ok",
     "consecutiveFailures": 0,
     "logo": "ok",
-    "checkedAt": "2026-11-29T11:07:54Z",
+    "checkedAt": "2026-11-29T22:53:52Z",
     "nightly": false
    }
   },
@@ -31,7 +31,7 @@
     "status": "ok",
     "consecutiveFailures": 0,
     "logo": "ok",
-    "checkedAt": "2026-11-29T11:07:54Z",
+    "checkedAt": "2026-11-29T22:53:52Z",
     "nightly": false
    }
   },
@@ -47,7 +47,7 @@
     "status": "ok",
     "consecutiveFailures": 0,
     "logo": "ok",
-    "checkedAt": "2026-11-29T11:07:54Z",
+    "checkedAt": "2026-11-29T22:53:52Z",
     "nightly": false
    }
   },
@@ -63,7 +63,7 @@
     "status": "warn",
     "consecutiveFailures": 0,
     "logo": "ok",
-    "checkedAt": "2026-11-29T11:07:54Z",
+    "checkedAt": "2026-11-29T22:53:52Z",
     "nightly": false
    }
   },
@@ -79,7 +79,7 @@
     "status": "ok",
     "consecutiveFailures": 0,
     "logo": "ok",
-    "checkedAt": "2026-11-29T11:07:54Z",
+    "checkedAt": "2026-11-29T22:53:52Z",
     "nightly": false
    }
   },
@@ -95,7 +95,7 @@
     "status": "ok",
     "consecutiveFailures": 0,
     "logo": "ok",
-    "checkedAt": "2026-11-29T11:07:54Z",
+    "checkedAt": "2026-11-29T22:53:52Z",
     "nightly": false
    }
   },
@@ -111,7 +111,7 @@
     "status": "ok",
     "consecutiveFailures": 0,
     "logo": "ok",
-    "checkedAt": "2026-11-29T11:07:54Z",
+    "checkedAt": "2026-11-29T22:53:52Z",
     "nightly": false
    }
   },
@@ -127,7 +127,7 @@
     "status": "ok",
     "consecutiveFailures": 0,
     "logo": "ok",
-    "checkedAt": "2026-11-29T11:07:54Z",
+    "checkedAt": "2026-11-29T22:53:52Z",
     "nightly": false
    }
   },
@@ -143,7 +143,7 @@
     "status": "ok",
     "consecutiveFailures": 0,
     "logo": "ok",
-    "checkedAt": "2026-11-29T11:07:54Z",
+    "checkedAt": "2026-11-29T22:53:52Z",
     "nightly": false
    }
   },
@@ -159,7 +159,7 @@
     "status": "ok",
     "consecutiveFailures": 0,
     "logo": "ok",
-    "checkedAt": "2026-11-29T11:07:54Z",
+    "checkedAt": "2026-11-29T22:53:52Z",
     "nightly": false
    }
   },
@@ -175,7 +175,7 @@
     "status": "ok",
     "consecutiveFailures": 0,
     "logo": "ok",
-    "checkedAt": "2026-11-29T11:07:54Z",
+    "checkedAt": "2026-11-29T22:53:52Z",
     "nightly": false
    }
   },
@@ -191,7 +191,7 @@
     "status": "ok",
     "consecutiveFailures": 0,
     "logo": "ok",
-    "checkedAt": "2026-11-29T11:07:54Z",
+    "checkedAt": "2026-11-29T22:53:52Z",
     "nightly": false
    }
   },
@@ -207,7 +207,7 @@
     "status": "ok",
     "consecutiveFailures": 0,
     "logo": "ok",
-    "checkedAt": "2026-11-29T11:07:54Z",
+    "checkedAt": "2026-11-29T22:53:52Z",
     "nightly": false
    }
   },
@@ -220,10 +220,10 @@
    "logoURL": "https://kaansibay.github.io/radio-catalogue/logos/radio-paradise.png",
    "note": null,
    "health": {
-    "status": "warn",
+    "status": "ok",
     "consecutiveFailures": 0,
     "logo": "ok",
-    "checkedAt": "2026-11-29T11:07:54Z",
+    "checkedAt": "2026-11-29T22:53:52Z",
     "nightly": false
    }
   },
@@ -239,7 +239,7 @@
     "status": "ok",
     "consecutiveFailures": 0,
     "logo": "ok",
-    "checkedAt": "2026-11-29T11:07:54Z",
+    "checkedAt": "2026-11-29T22:53:52Z",
     "nightly": false
    }
   },
@@ -255,7 +255,7 @@
     "status": "ok",
     "consecutiveFailures": 0,
     "logo": "ok",
-    "checkedAt": "2026-11-29T11:07:54Z",
+    "checkedAt": "2026-11-29T22:53:52Z",
     "nightly": false
    }
   },
@@ -271,7 +271,7 @@
     "status": "ok",
     "consecutiveFailures": 0,
     "logo": "ok",
-    "checkedAt": "2026-11-29T11:07:54Z",
+    "checkedAt": "2026-11-29T22:53:52Z",
     "nightly": false
    }
   },
@@ -287,7 +287,7 @@
     "status": "ok",
     "consecutiveFailures": 0,
     "logo": "ok",
-    "checkedAt": "2026-11-29T11:07:54Z",
+    "checkedAt": "2026-11-29T22:53:52Z",
     "nightly": false
    }
   },
@@ -303,7 +303,7 @@
     "status": "ok",
     "consecutiveFailures": 0,
     "logo": "ok",
-    "checkedAt": "2026-11-29T11:07:54Z",
+    "checkedAt": "2026-11-29T22:53:52Z",
     "nightly": false
    }
   },
@@ -319,7 +319,7 @@
     "status": "ok",
     "consecutiveFailures": 0,
     "logo": "ok",
-    "checkedAt": "2026-11-29T11:07:54Z",
+    "checkedAt": "2026-11-29T22:53:52Z",
     "nightly": false
    }
   },
@@ -335,7 +335,7 @@
     "status": "ok",
     "consecutiveFailures": 0,
     "logo": "ok",
-    "checkedAt": "2026-11-29T11:07:54Z",
+    "checkedAt": "2026-11-29T22:53:52Z",
     "nightly": false
    }
   },
@@ -351,7 +351,7 @@
     "status": "ok",
     "consecutiveFailures": 0,
     "logo": "ok",
-    "checkedAt": "2026-11-29T11:07:54Z",
+    "checkedAt": "2026-11-29T22:53:52Z",
     "nightly": false
    }
   },
@@ -367,7 +367,7 @@
     "status": "ok",
     "consecutiveFailures": 0,
     "logo": "ok",
-    "checkedAt": "2026-11-29T11:07:54Z",
+    "checkedAt": "2026-11-29T22:53:52Z",
     "nightly": false
    }
   },
@@ -383,7 +383,7 @@
     "status": "ok",
     "consecutiveFailures": 0,
     "logo": "ok",
-    "checkedAt": "2026-11-29T11:07:54Z",
+    "checkedAt": "2026-11-29T22:53:52Z",
     "nightly": false
    }
   },
@@ -399,7 +399,7 @@
     "status": "ok",
     "consecutiveFailures": 0,
     "logo": "ok",
-    "checkedAt": "2026-11-29T11:07:54Z",
+    "checkedAt": "2026-11-29T22:53:52Z",
     "nightly": false
    }
   },
@@ -415,7 +415,7 @@
     "status": "ok",
     "consecutiveFailures": 0,
     "logo": "ok",
-    "checkedAt": "2026-11-29T11:07:54Z",
+    "checkedAt": "2026-11-29T22:53:52Z",
     "nightly": false
    }
   },
@@ -431,7 +431,7 @@
     "status": "ok",
     "consecutiveFailures": 0,
     "logo": "ok",
-    "checkedAt": "2026-11-29T11:07:54Z",
+    "checkedAt": "2026-11-29T22:53:52Z",
     "nightly": false
    }
   },
@@ -447,7 +447,7 @@
     "status": "ok",
     "consecutiveFailures": 0,
     "logo": "ok",
-    "checkedAt": "2026-11-29T11:07:54Z",
+    "checkedAt": "2026-11-29T22:53:52Z",
     "nightly": false
    }
   },
@@ -463,7 +463,7 @@
     "status": "ok",
     "consecutiveFailures": 0,
     "logo": "ok",
-    "checkedAt": "2026-11-29T11:07:54Z",
+    "checkedAt": "2026-11-29T22:53:52Z",
     "nightly": false
    }
   },
@@ -479,7 +479,647 @@
     "status": "warn",
     "consecutiveFailures": 0,
     "logo": "ok",
-    "checkedAt": "2026-11-29T11:07:54Z",
+    "checkedAt": "2026-11-29T22:53:52Z",
+    "nightly": false
+   }
+  },
+  {
+   "id": "nostalgie",
+   "name": "Nostalgie",
+   "country": "FR",
+   "genre": "Oldies",
+   "streamURL": "https://streaming.nrjaudio.fm/oua8a3w2dqao",
+   "logoURL": "https://kaansibay.github.io/radio-catalogue/logos/nostalgie.png",
+   "note": null,
+   "health": {
+    "status": "ok",
+    "consecutiveFailures": 0,
+    "logo": "broken",
+    "checkedAt": "2026-11-29T22:53:52Z",
+    "nightly": false
+   }
+  },
+  {
+   "id": "cherie-fm",
+   "name": "Chérie FM",
+   "country": "FR",
+   "genre": "Pop",
+   "streamURL": "https://streaming.nrjaudio.fm/ouuku85n3nje",
+   "logoURL": "https://kaansibay.github.io/radio-catalogue/logos/cherie-fm.png",
+   "note": null,
+   "health": {
+    "status": "ok",
+    "consecutiveFailures": 0,
+    "logo": "broken",
+    "checkedAt": "2026-11-29T22:53:52Z",
+    "nightly": false
+   }
+  },
+  {
+   "id": "rfm",
+   "name": "RFM",
+   "country": "FR",
+   "genre": "Pop",
+   "streamURL": "https://stream.rfm.fr/rfm.mp3",
+   "logoURL": "https://kaansibay.github.io/radio-catalogue/logos/rfm.png",
+   "note": null,
+   "health": {
+    "status": "ok",
+    "consecutiveFailures": 0,
+    "logo": "broken",
+    "checkedAt": "2026-11-29T22:53:52Z",
+    "nightly": false
+   }
+  },
+  {
+   "id": "fip",
+   "name": "FIP",
+   "country": "FR",
+   "genre": "Eclectic",
+   "streamURL": "https://stream.radiofrance.fr/fip/fip.m3u8",
+   "logoURL": "https://kaansibay.github.io/radio-catalogue/logos/fip.png",
+   "note": "HLS",
+   "health": {
+    "status": "ok",
+    "consecutiveFailures": 0,
+    "logo": "broken",
+    "checkedAt": "2026-11-29T22:53:52Z",
+    "nightly": false
+   }
+  },
+  {
+   "id": "nrj",
+   "name": "NRJ",
+   "country": "FR",
+   "genre": "Hits",
+   "streamURL": "https://streaming.nrjaudio.fm/ou5k6tirv93h",
+   "logoURL": "https://kaansibay.github.io/radio-catalogue/logos/nrj.png",
+   "note": null,
+   "health": {
+    "status": "ok",
+    "consecutiveFailures": 0,
+    "logo": "broken",
+    "checkedAt": "2026-11-29T22:53:52Z",
+    "nightly": false
+   }
+  },
+  {
+   "id": "radio-nova",
+   "name": "Radio Nova",
+   "country": "FR",
+   "genre": "Eclectic",
+   "streamURL": "https://novazz.ice.infomaniak.ch/novazz-128.mp3",
+   "logoURL": "https://kaansibay.github.io/radio-catalogue/logos/radio-nova.png",
+   "note": null,
+   "health": {
+    "status": "ok",
+    "consecutiveFailures": 0,
+    "logo": "broken",
+    "checkedAt": "2026-11-29T22:53:52Z",
+    "nightly": false
+   }
+  },
+  {
+   "id": "chante-france",
+   "name": "Chante France",
+   "country": "FR",
+   "genre": "Chanson",
+   "streamURL": "https://stream.chantefrance.com/Chante_France",
+   "logoURL": "https://kaansibay.github.io/radio-catalogue/logos/chante-france.png",
+   "note": null,
+   "health": {
+    "status": "ok",
+    "consecutiveFailures": 0,
+    "logo": "broken",
+    "checkedAt": "2026-11-29T22:53:52Z",
+    "nightly": false
+   }
+  },
+  {
+   "id": "skyrock",
+   "name": "Skyrock",
+   "country": "FR",
+   "genre": "Rap",
+   "streamURL": "https://icecast.skyrock.net/s/natio_mp3_128k",
+   "logoURL": "https://kaansibay.github.io/radio-catalogue/logos/skyrock.png",
+   "note": null,
+   "health": {
+    "status": "ok",
+    "consecutiveFailures": 0,
+    "logo": "broken",
+    "checkedAt": "2026-11-29T22:53:52Z",
+    "nightly": false
+   }
+  },
+  {
+   "id": "mouv",
+   "name": "Mouv'",
+   "country": "FR",
+   "genre": "Hip-hop",
+   "streamURL": "https://stream.radiofrance.fr/mouv/mouv.m3u8",
+   "logoURL": "https://kaansibay.github.io/radio-catalogue/logos/mouv.png",
+   "note": "HLS",
+   "health": {
+    "status": "ok",
+    "consecutiveFailures": 0,
+    "logo": "broken",
+    "checkedAt": "2026-11-29T22:53:52Z",
+    "nightly": false
+   }
+  },
+  {
+   "id": "generations",
+   "name": "Generations",
+   "country": "FR",
+   "genre": "Rap",
+   "streamURL": "https://generationfm.ice.infomaniak.ch/generationfm-high.mp3",
+   "logoURL": "https://kaansibay.github.io/radio-catalogue/logos/generations.png",
+   "note": null,
+   "health": {
+    "status": "ok",
+    "consecutiveFailures": 0,
+    "logo": "broken",
+    "checkedAt": "2026-11-29T22:53:52Z",
+    "nightly": false
+   }
+  },
+  {
+   "id": "rtl-102-5",
+   "name": "RTL 102.5",
+   "country": "IT",
+   "genre": "Hits",
+   "streamURL": "https://dd782ed59e2a4e86aabf6fc508674b59.msvdn.net/live/S97044836/tbbP8T1ZRPBL/playlist_audio.m3u8",
+   "logoURL": "https://kaansibay.github.io/radio-catalogue/logos/rtl-102-5.png",
+   "note": "HLS",
+   "health": {
+    "status": "ok",
+    "consecutiveFailures": 0,
+    "logo": "broken",
+    "checkedAt": "2026-11-29T22:53:52Z",
+    "nightly": false
+   }
+  },
+  {
+   "id": "radio-italia",
+   "name": "Radio Italia",
+   "country": "IT",
+   "genre": "Italian pop",
+   "streamURL": "https://radioitaliasmi.akamaized.net/hls/live/2093120/RISMI/master.m3u8",
+   "logoURL": "https://kaansibay.github.io/radio-catalogue/logos/radio-italia.png",
+   "note": "HLS",
+   "health": {
+    "status": "ok",
+    "consecutiveFailures": 0,
+    "logo": "broken",
+    "checkedAt": "2026-11-29T22:53:52Z",
+    "nightly": false
+   }
+  },
+  {
+   "id": "rds",
+   "name": "RDS",
+   "country": "IT",
+   "genre": "Pop",
+   "streamURL": "https://stream.rds.radio/audio/rds.stream_aac/playlist.m3u8",
+   "logoURL": "https://kaansibay.github.io/radio-catalogue/logos/rds.png",
+   "note": "HLS",
+   "health": {
+    "status": "ok",
+    "consecutiveFailures": 0,
+    "logo": "broken",
+    "checkedAt": "2026-11-29T22:53:52Z",
+    "nightly": false
+   }
+  },
+  {
+   "id": "rai-radio-2",
+   "name": "Rai Radio 2",
+   "country": "IT",
+   "genre": "Pop",
+   "streamURL": "https://icestreaming.rai.it/2.mp3",
+   "logoURL": "https://kaansibay.github.io/radio-catalogue/logos/rai-radio-2.png",
+   "note": null,
+   "health": {
+    "status": "ok",
+    "consecutiveFailures": 0,
+    "logo": "broken",
+    "checkedAt": "2026-11-29T22:53:52Z",
+    "nightly": false
+   }
+  },
+  {
+   "id": "radio-kiss-kiss",
+   "name": "Radio Kiss Kiss",
+   "country": "IT",
+   "genre": "Pop",
+   "streamURL": "https://ice08.fluidstream.net/KissKiss.aac",
+   "logoURL": "https://kaansibay.github.io/radio-catalogue/logos/radio-kiss-kiss.png",
+   "note": null,
+   "health": {
+    "status": "ok",
+    "consecutiveFailures": 0,
+    "logo": "broken",
+    "checkedAt": "2026-11-29T22:53:52Z",
+    "nightly": false
+   }
+  },
+  {
+   "id": "radio-subasio",
+   "name": "Radio Subasio",
+   "country": "IT",
+   "genre": "Italian pop",
+   "streamURL": "https://icy.unitedradio.it/Subasio.mp3",
+   "logoURL": "https://kaansibay.github.io/radio-catalogue/logos/radio-subasio.png",
+   "note": null,
+   "health": {
+    "status": "ok",
+    "consecutiveFailures": 0,
+    "logo": "broken",
+    "checkedAt": "2026-11-29T22:53:52Z",
+    "nightly": false
+   }
+  },
+  {
+   "id": "radio-bruno",
+   "name": "Radio Bruno",
+   "country": "IT",
+   "genre": "Italian pop",
+   "streamURL": "https://stream2.xdevel.com/audio1s975355-54/stream/icecast.audio",
+   "logoURL": "https://kaansibay.github.io/radio-catalogue/logos/radio-bruno.png",
+   "note": null,
+   "health": {
+    "status": "ok",
+    "consecutiveFailures": 0,
+    "logo": "broken",
+    "checkedAt": "2026-11-29T22:53:52Z",
+    "nightly": false
+   }
+  },
+  {
+   "id": "105-rap-italia",
+   "name": "Radio 105 Rap Italia",
+   "country": "IT",
+   "genre": "Rap",
+   "streamURL": "https://icy.unitedradio.it/105RapItalia.mp3",
+   "logoURL": "https://kaansibay.github.io/radio-catalogue/logos/105-rap-italia.png",
+   "note": null,
+   "health": {
+    "status": "ok",
+    "consecutiveFailures": 0,
+    "logo": "broken",
+    "checkedAt": "2026-11-29T22:53:52Z",
+    "nightly": false
+   }
+  },
+  {
+   "id": "deejay-one-two-one-two",
+   "name": "Deejay One Two One Two",
+   "country": "IT",
+   "genre": "Hip-hop",
+   "streamURL": "https://4c4b867c89244861ac216426883d1ad0.msvdn.net/webradio/deejayonetwoonetwo/playlist.m3u8",
+   "logoURL": "https://kaansibay.github.io/radio-catalogue/logos/deejay-one-two-one-two.png",
+   "note": "HLS",
+   "health": {
+    "status": "ok",
+    "consecutiveFailures": 0,
+    "logo": "broken",
+    "checkedAt": "2026-11-29T22:53:52Z",
+    "nightly": false
+   }
+  },
+  {
+   "id": "105-hiphop-rnb",
+   "name": "Radio 105 HipHop & RnB",
+   "country": "IT",
+   "genre": "Hip-hop",
+   "streamURL": "https://icy.unitedradio.it/105HipHopRnB.mp3",
+   "logoURL": "https://kaansibay.github.io/radio-catalogue/logos/105-hiphop-rnb.png",
+   "note": null,
+   "health": {
+    "status": "ok",
+    "consecutiveFailures": 0,
+    "logo": "broken",
+    "checkedAt": "2026-11-29T22:53:52Z",
+    "nightly": false
+   }
+  },
+  {
+   "id": "nova-brasil-fm",
+   "name": "Nova Brasil FM",
+   "country": "BR",
+   "genre": "MPB",
+   "streamURL": "https://playerservices.streamtheworld.com/api/livestream-redirect/NOVABRASIL_SPAAC.aac",
+   "logoURL": "https://kaansibay.github.io/radio-catalogue/logos/nova-brasil-fm.png",
+   "note": null,
+   "health": {
+    "status": "ok",
+    "consecutiveFailures": 0,
+    "logo": "broken",
+    "checkedAt": "2026-11-29T22:53:52Z",
+    "nightly": false
+   }
+  },
+  {
+   "id": "hunter-fm-pagode",
+   "name": "Hunter.FM Pagode",
+   "country": "BR",
+   "genre": "Pagode",
+   "streamURL": "https://live.hunter.fm/pagode_normal",
+   "logoURL": "https://kaansibay.github.io/radio-catalogue/logos/hunter-fm-pagode.png",
+   "note": null,
+   "health": {
+    "status": "ok",
+    "consecutiveFailures": 0,
+    "logo": "broken",
+    "checkedAt": "2026-11-29T22:53:52Z",
+    "nightly": false
+   }
+  },
+  {
+   "id": "alpha-fm-mpb",
+   "name": "Alpha FM MPB",
+   "country": "BR",
+   "genre": "MPB",
+   "streamURL": "https://playerservices.streamtheworld.com/api/livestream-redirect/ALPHAMPBAAC.aac",
+   "logoURL": "https://kaansibay.github.io/radio-catalogue/logos/alpha-fm-mpb.png",
+   "note": null,
+   "health": {
+    "status": "ok",
+    "consecutiveFailures": 0,
+    "logo": "broken",
+    "checkedAt": "2026-11-29T22:53:52Z",
+    "nightly": false
+   }
+  },
+  {
+   "id": "fm-o-dia",
+   "name": "FM O Dia",
+   "country": "BR",
+   "genre": "Pagode",
+   "streamURL": "https://streaming.livespanel.com:20000/live",
+   "logoURL": "https://kaansibay.github.io/radio-catalogue/logos/fm-o-dia.png",
+   "note": null,
+   "health": {
+    "status": "ok",
+    "consecutiveFailures": 0,
+    "logo": "broken",
+    "checkedAt": "2026-11-29T22:53:52Z",
+    "nightly": false
+   }
+  },
+  {
+   "id": "massa-fm",
+   "name": "Massa FM",
+   "country": "BR",
+   "genre": "Sertanejo",
+   "streamURL": "https://stm01.virtualcast.com.br:8000/massasaopaulo",
+   "logoURL": "https://kaansibay.github.io/radio-catalogue/logos/massa-fm.png",
+   "note": null,
+   "health": {
+    "status": "ok",
+    "consecutiveFailures": 0,
+    "logo": "broken",
+    "checkedAt": "2026-11-29T22:53:52Z",
+    "nightly": false
+   }
+  },
+  {
+   "id": "radio-liberdade",
+   "name": "Rádio Liberdade",
+   "country": "BR",
+   "genre": "Sertanejo",
+   "streamURL": "https://8335.brasilstream.com.br/stream",
+   "logoURL": "https://kaansibay.github.io/radio-catalogue/logos/radio-liberdade.png",
+   "note": null,
+   "health": {
+    "status": "ok",
+    "consecutiveFailures": 0,
+    "logo": "broken",
+    "checkedAt": "2026-11-29T22:53:52Z",
+    "nightly": false
+   }
+  },
+  {
+   "id": "hunter-fm-sertanejo",
+   "name": "Hunter.FM Sertanejo",
+   "country": "BR",
+   "genre": "Sertanejo",
+   "streamURL": "https://live.hunter.fm/sertanejo_normal",
+   "logoURL": "https://kaansibay.github.io/radio-catalogue/logos/hunter-fm-sertanejo.png",
+   "note": null,
+   "health": {
+    "status": "ok",
+    "consecutiveFailures": 0,
+    "logo": "broken",
+    "checkedAt": "2026-11-29T22:53:52Z",
+    "nightly": false
+   }
+  },
+  {
+   "id": "105-fm",
+   "name": "105 FM",
+   "country": "BR",
+   "genre": "Rap",
+   "streamURL": "https://wz7.servidoresbrasil.com:8070/stream",
+   "logoURL": "https://kaansibay.github.io/radio-catalogue/logos/105-fm.png",
+   "note": null,
+   "health": {
+    "status": "ok",
+    "consecutiveFailures": 0,
+    "logo": "broken",
+    "checkedAt": "2026-11-29T22:53:52Z",
+    "nightly": false
+   }
+  },
+  {
+   "id": "radio-rap-brasil",
+   "name": "Rádio Rap Brasil",
+   "country": "BR",
+   "genre": "Rap",
+   "streamURL": "https://stream.zeno.fm/7c83b37e32quv",
+   "logoURL": "https://kaansibay.github.io/radio-catalogue/logos/radio-rap-brasil.png",
+   "note": null,
+   "health": {
+    "status": "ok",
+    "consecutiveFailures": 0,
+    "logo": "broken",
+    "checkedAt": "2026-11-29T22:53:52Z",
+    "nightly": false
+   }
+  },
+  {
+   "id": "soul-one",
+   "name": "Soul One",
+   "country": "BR",
+   "genre": "Hip-hop",
+   "streamURL": "https://stream.soulone.com.br/listen/soulone/externo",
+   "logoURL": "https://kaansibay.github.io/radio-catalogue/logos/soul-one.png",
+   "note": null,
+   "health": {
+    "status": "ok",
+    "consecutiveFailures": 0,
+    "logo": "broken",
+    "checkedAt": "2026-11-29T22:53:52Z",
+    "nightly": false
+   }
+  },
+  {
+   "id": "la-mejor",
+   "name": "La Mejor",
+   "country": "MX",
+   "genre": "Regional Mexican",
+   "streamURL": "https://playerservices.streamtheworld.com/api/livestream-redirect/XERCFM_SC",
+   "logoURL": "https://kaansibay.github.io/radio-catalogue/logos/la-mejor.png",
+   "note": null,
+   "health": {
+    "status": "ok",
+    "consecutiveFailures": 0,
+    "logo": "broken",
+    "checkedAt": "2026-11-29T22:53:52Z",
+    "nightly": false
+   }
+  },
+  {
+   "id": "la-ke-buena",
+   "name": "La Ke Buena",
+   "country": "MX",
+   "genre": "Grupera",
+   "streamURL": "https://playerservices.streamtheworld.com/api/livestream-redirect/KEBUENA_SC",
+   "logoURL": "https://kaansibay.github.io/radio-catalogue/logos/la-ke-buena.png",
+   "note": null,
+   "health": {
+    "status": "ok",
+    "consecutiveFailures": 0,
+    "logo": "broken",
+    "checkedAt": "2026-11-29T22:53:52Z",
+    "nightly": false
+   }
+  },
+  {
+   "id": "la-z",
+   "name": "La Z",
+   "country": "MX",
+   "genre": "Regional Mexican",
+   "streamURL": "https://playerservices.streamtheworld.com/api/livestream-redirect/XEQR_FMAAC.aac",
+   "logoURL": "https://kaansibay.github.io/radio-catalogue/logos/la-z.png",
+   "note": null,
+   "health": {
+    "status": "ok",
+    "consecutiveFailures": 0,
+    "logo": "broken",
+    "checkedAt": "2026-11-29T22:53:52Z",
+    "nightly": false
+   }
+  },
+  {
+   "id": "exa-fm",
+   "name": "Exa FM",
+   "country": "MX",
+   "genre": "Pop",
+   "streamURL": "https://playerservices.streamtheworld.com/api/livestream-redirect/XHEXA_SC",
+   "logoURL": "https://kaansibay.github.io/radio-catalogue/logos/exa-fm.png",
+   "note": null,
+   "health": {
+    "status": "ok",
+    "consecutiveFailures": 0,
+    "logo": "broken",
+    "checkedAt": "2026-11-29T22:53:52Z",
+    "nightly": false
+   }
+  },
+  {
+   "id": "los40-mexico",
+   "name": "Los 40 México",
+   "country": "MX",
+   "genre": "Pop",
+   "streamURL": "https://playerservices.streamtheworld.com/api/livestream-redirect/LOS40_MEXICO_SC",
+   "logoURL": "https://kaansibay.github.io/radio-catalogue/logos/los40-mexico.png",
+   "note": null,
+   "health": {
+    "status": "ok",
+    "consecutiveFailures": 0,
+    "logo": "broken",
+    "checkedAt": "2026-11-29T22:53:52Z",
+    "nightly": false
+   }
+  },
+  {
+   "id": "radio-felicidad",
+   "name": "Radio Felicidad",
+   "country": "MX",
+   "genre": "Ballads",
+   "streamURL": "https://playerservices.streamtheworld.com/api/livestream-redirect/XEFRAMAAC.aac",
+   "logoURL": "https://kaansibay.github.io/radio-catalogue/logos/radio-felicidad.png",
+   "note": null,
+   "health": {
+    "status": "ok",
+    "consecutiveFailures": 0,
+    "logo": "broken",
+    "checkedAt": "2026-11-29T22:53:52Z",
+    "nightly": false
+   }
+  },
+  {
+   "id": "la-comadre",
+   "name": "La Comadre",
+   "country": "MX",
+   "genre": "Grupera",
+   "streamURL": "https://playerservices.streamtheworld.com/api/livestream-redirect/XELAMAAC.aac",
+   "logoURL": "https://kaansibay.github.io/radio-catalogue/logos/la-comadre.png",
+   "note": null,
+   "health": {
+    "status": "ok",
+    "consecutiveFailures": 0,
+    "logo": "broken",
+    "checkedAt": "2026-11-29T22:53:52Z",
+    "nightly": false
+   }
+  },
+  {
+   "id": "chilango-radio",
+   "name": "Chilango Radio",
+   "country": "MX",
+   "genre": "Hip-hop",
+   "streamURL": "https://stream.radio.co/s938b68214/listen",
+   "logoURL": "https://kaansibay.github.io/radio-catalogue/logos/chilango-radio.png",
+   "note": null,
+   "health": {
+    "status": "ok",
+    "consecutiveFailures": 0,
+    "logo": "broken",
+    "checkedAt": "2026-11-29T22:53:52Z",
+    "nightly": false
+   }
+  },
+  {
+   "id": "miled-music-hip-hop",
+   "name": "Miled Music Hip-Hop",
+   "country": "MX",
+   "genre": "Hip-hop",
+   "streamURL": "https://miledmusic9-cybertec.radioca.st/stream",
+   "logoURL": "https://kaansibay.github.io/radio-catalogue/logos/miled-music-hip-hop.png",
+   "note": null,
+   "health": {
+    "status": "ok",
+    "consecutiveFailures": 0,
+    "logo": "broken",
+    "checkedAt": "2026-11-29T22:53:52Z",
+    "nightly": false
+   }
+  },
+  {
+   "id": "ibero-90-9",
+   "name": "Ibero 90.9",
+   "country": "MX",
+   "genre": "Alternative",
+   "streamURL": "https://noasrv.caster.fm:10182/stream",
+   "logoURL": "https://kaansibay.github.io/radio-catalogue/logos/ibero-90-9.png",
+   "note": null,
+   "health": {
+    "status": "ok",
+    "consecutiveFailures": 0,
+    "logo": "broken",
+    "checkedAt": "2026-11-29T22:53:52Z",
     "nightly": false
    }
   }
