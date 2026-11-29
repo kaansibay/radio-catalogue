@@ -1,7 +1,7 @@
 {
  "schemaVersion": 1,
- "version": "2026-11-29T09:42:29Z",
- "generatedAt": "2026-11-29T09:42:29Z",
+ "version": "2026-11-29T10:46:11Z",
+ "generatedAt": "2026-11-29T10:46:11Z",
  "stations": [
   {
    "id": "bbc-radio-1",
@@ -9,11 +9,12 @@
    "country": "UK",
    "genre": "Pop",
    "streamURL": "https://as-hls-ww-live.akamaized.net/pool_01505109/live/ww/bbc_radio_one/bbc_radio_one.isml/bbc_radio_one-audio%3d128000.norewind.m3u8",
-   "logoURL": "https://cdn-radiotime-logos.tunein.com/s24939q.png",
+   "logoURL": "https://kaansibay.github.io/radio-catalogue/logos/bbc-radio-1.png",
    "note": "HLS",
    "health": {
     "status": "ok",
-    "checkedAt": "2026-11-29T09:42:29Z"
+    "logo": "broken",
+    "checkedAt": "2026-11-29T10:46:11Z"
    }
   },
   {
@@ -22,11 +23,12 @@
    "country": "UK",
    "genre": "Talk",
    "streamURL": "https://as-hls-ww-live.akamaized.net/pool_55057080/live/ww/bbc_radio_fourfm/bbc_radio_fourfm.isml/bbc_radio_fourfm-audio=320000.norewind.m3u8",
-   "logoURL": "https://sounds.files.bbci.co.uk/3.7.0/networks/bbc_radio_four/colour_default.svg",
+   "logoURL": "https://kaansibay.github.io/radio-catalogue/logos/bbc-radio-4.png",
    "note": "HLS",
    "health": {
     "status": "ok",
-    "checkedAt": "2026-11-29T09:42:29Z"
+    "logo": "broken",
+    "checkedAt": "2026-11-29T10:46:11Z"
    }
   },
   {
@@ -35,11 +37,12 @@
    "country": "UK",
    "genre": "News",
    "streamURL": "https://stream.live.vc.bbcmedia.co.uk/bbc_world_service",
-   "logoURL": "https://rmp.files.bbci.co.uk/rmp-shared-assets/1.4.0/img/network-logos/national/bbc_world_service_colour.svg",
+   "logoURL": "https://kaansibay.github.io/radio-catalogue/logos/bbc-world-service.png",
    "note": null,
    "health": {
     "status": "ok",
-    "checkedAt": "2026-11-29T09:42:29Z"
+    "logo": "broken",
+    "checkedAt": "2026-11-29T10:46:11Z"
    }
   },
   {
@@ -48,11 +51,12 @@
    "country": "UK",
    "genre": "Sport",
    "streamURL": "https://a.files.bbci.co.uk/ms6/live/3441A116-B12E-4D2F-ACA8-C1984642FA4B/audio/simulcast/hls/uk/audio_syndication_med_sbr_v1/aks/bbc_radio_five_live_sports_extra.m3u8",
-   "logoURL": "https://ichef.bbci.co.uk/images/ic/raw/p0mw75dn.png.webp",
+   "logoURL": "https://kaansibay.github.io/radio-catalogue/logos/bbc-radio-5-sports-extra.png",
    "note": "UK only: geo test",
    "health": {
     "status": "failing",
-    "checkedAt": "2026-11-29T09:42:29Z"
+    "logo": "broken",
+    "checkedAt": "2026-11-29T10:46:11Z"
    }
   },
   {
@@ -61,11 +65,12 @@
    "country": "UK",
    "genre": "Hits",
    "streamURL": "https://media-ssl.musicradio.com/CapitalUK",
-   "logoURL": "https://cdn-profiles.tunein.com/s241396/images/logod.jpg",
+   "logoURL": "https://kaansibay.github.io/radio-catalogue/logos/capital.png",
    "note": null,
    "health": {
     "status": "ok",
-    "checkedAt": "2026-11-29T09:42:29Z"
+    "logo": "broken",
+    "checkedAt": "2026-11-29T10:46:11Z"
    }
   },
   {
@@ -74,11 +79,12 @@
    "country": "UK",
    "genre": "80s",
    "streamURL": "https://media-ssl.musicradio.com/Heart80sMP3",
-   "logoURL": "https://www.heart.co.uk/assets_v4r/heart/img/favicon-196x196.png",
+   "logoURL": "https://kaansibay.github.io/radio-catalogue/logos/heart-80s.png",
    "note": null,
    "health": {
     "status": "ok",
-    "checkedAt": "2026-11-29T09:42:29Z"
+    "logo": "broken",
+    "checkedAt": "2026-11-29T10:46:11Z"
    }
   },
   {
@@ -87,11 +93,12 @@
    "country": "UK",
    "genre": "Classical",
    "streamURL": "https://ice-sov.musicradio.com/ClassicFMHD?hdauth=:2000000000:a290d4b39a16153061d4c743008b9fe8d424a7e5ec6469d40acf51fdcd336e80",
-   "logoURL": "https://is1-ssl.mzstatic.com/image/thumb/Purple116/v4/bd/a7/bf/bda7bf4f-16e9-6b60-0d87-a39d432b505e/AppIcon-1x_U007emarketing-0-7-0-85-220.png/492x0w.webp",
+   "logoURL": "https://kaansibay.github.io/radio-catalogue/logos/classic-fm.png",
    "note": null,
    "health": {
     "status": "ok",
-    "checkedAt": "2026-11-29T09:42:29Z"
+    "logo": "broken",
+    "checkedAt": "2026-11-29T10:46:11Z"
    }
   },
   {
@@ -100,11 +107,12 @@
    "country": "UK",
    "genre": "Talk",
    "streamURL": "https://media-sov.musicradio.com/LBC973MP3Low",
-   "logoURL": "http://www.lbc.co.uk/assets_v4r/lbc/img/favicon-196x196.png",
+   "logoURL": "https://kaansibay.github.io/radio-catalogue/logos/lbc.png",
    "note": null,
    "health": {
     "status": "ok",
-    "checkedAt": "2026-11-29T09:42:29Z"
+    "logo": "broken",
+    "checkedAt": "2026-11-29T10:46:11Z"
    }
   },
   {
@@ -113,11 +121,12 @@
    "country": "UK",
    "genre": "Indie",
    "streamURL": "https://media-the.musicradio.com/RadioXUK",
-   "logoURL": "http://www.radiox.co.uk/assets_v4r/xfm/img/favicon-196x196.png",
+   "logoURL": "https://kaansibay.github.io/radio-catalogue/logos/radio-x.png",
    "note": null,
    "health": {
     "status": "ok",
-    "checkedAt": "2026-11-29T09:42:29Z"
+    "logo": "broken",
+    "checkedAt": "2026-11-29T10:46:11Z"
    }
   },
   {
@@ -126,11 +135,12 @@
    "country": "UK",
    "genre": "Rock",
    "streamURL": "https://stream-mz.hellorayo.co.uk/planetrock.aac?direct=true&aw_0_1st.playerid=BMUK_Airable&aw_0_1st.skey=6778249992",
-   "logoURL": "https://cdn-profiles.tunein.com/s2377/images/logod.png",
+   "logoURL": "https://kaansibay.github.io/radio-catalogue/logos/planet-rock.png",
    "note": null,
    "health": {
     "status": "ok",
-    "checkedAt": "2026-11-29T09:42:29Z"
+    "logo": "broken",
+    "checkedAt": "2026-11-29T10:46:11Z"
    }
   },
   {
@@ -139,11 +149,12 @@
    "country": "US",
    "genre": "News",
    "streamURL": "https://npr-ice.streamguys1.com/live.mp3",
-   "logoURL": "https://static-assets.npr.org/static/images/favicon/favicon-96x96.png",
+   "logoURL": "https://kaansibay.github.io/radio-catalogue/logos/npr.png",
    "note": null,
    "health": {
     "status": "ok",
-    "checkedAt": "2026-11-29T09:42:29Z"
+    "logo": "broken",
+    "checkedAt": "2026-11-29T10:46:11Z"
    }
   },
   {
@@ -152,11 +163,12 @@
    "country": "US",
    "genre": "Alternative",
    "streamURL": "https://kexp.streamguys1.com/kexp160.aac?listenerid=f4bcb5c771d830fbdd4195088a946ea6&awparams=companionAds%3Atrue",
-   "logoURL": "https://www.kexp.org/static/assets/img/logo-header.svg",
+   "logoURL": "https://kaansibay.github.io/radio-catalogue/logos/kexp.png",
    "note": null,
    "health": {
     "status": "ok",
-    "checkedAt": "2026-11-29T09:42:29Z"
+    "logo": "broken",
+    "checkedAt": "2026-11-29T10:46:11Z"
    }
   },
   {
@@ -165,11 +177,12 @@
    "country": "US",
    "genre": "News",
    "streamURL": "https://fm939.wnyc.org/wnycfm.aac",
-   "logoURL": "https://media.wnyc.org/i/300/300/c/80/1/wnyc_square_logo.png",
+   "logoURL": "https://kaansibay.github.io/radio-catalogue/logos/wnyc-93-9.png",
    "note": null,
    "health": {
     "status": "ok",
-    "checkedAt": "2026-11-29T09:42:29Z"
+    "logo": "broken",
+    "checkedAt": "2026-11-29T10:46:11Z"
    }
   },
   {
@@ -178,11 +191,12 @@
    "country": "US",
    "genre": "Eclectic",
    "streamURL": "https://stream-uk1.radioparadise.com/aac-320",
-   "logoURL": "https://radioparadise.com/apple-touch-icon.png",
+   "logoURL": "https://kaansibay.github.io/radio-catalogue/logos/radio-paradise.png",
    "note": null,
    "health": {
-    "status": "ok",
-    "checkedAt": "2026-11-29T09:42:29Z"
+    "status": "failing",
+    "logo": "broken",
+    "checkedAt": "2026-11-29T10:46:11Z"
    }
   },
   {
@@ -191,11 +205,12 @@
    "country": "US",
    "genre": "Chillout",
    "streamURL": "https://ice2.somafm.com/groovesalad-128-mp3",
-   "logoURL": "https://somafm.com/img3/groovesalad-400.jpg",
+   "logoURL": "https://kaansibay.github.io/radio-catalogue/logos/somafm-groove-salad.png",
    "note": null,
    "health": {
     "status": "ok",
-    "checkedAt": "2026-11-29T09:42:29Z"
+    "logo": "broken",
+    "checkedAt": "2026-11-29T10:46:11Z"
    }
   },
   {
@@ -204,11 +219,12 @@
    "country": "US",
    "genre": "Hits",
    "streamURL": "https://stream.revma.ihrhls.com/zc185",
-   "logoURL": "https://i.iheart.com/v3/re/assets.brands/61d4a04fc786e58c38995162?ops=gravity(%22center%22),contain(360,360)&quality=80",
+   "logoURL": "https://kaansibay.github.io/radio-catalogue/logos/102-7-kiis-fm.png",
    "note": null,
    "health": {
     "status": "ok",
-    "checkedAt": "2026-11-29T09:42:29Z"
+    "logo": "broken",
+    "checkedAt": "2026-11-29T10:46:11Z"
    }
   },
   {
@@ -221,7 +237,8 @@
    "note": null,
    "health": {
     "status": "ok",
-    "checkedAt": "2026-11-29T09:42:29Z"
+    "logo": "missing",
+    "checkedAt": "2026-11-29T10:46:11Z"
    }
   },
   {
@@ -230,11 +247,12 @@
    "country": "US",
    "genre": "News",
    "streamURL": "https://live.amperwave.net/direct/foxnewsradio-foxnewsradioaac-imc?source=fnr.web",
-   "logoURL": "https://static.foxnews.com/radio.foxnews.com/content/uploads/2017/10/default_logo-150x150.png",
+   "logoURL": "https://kaansibay.github.io/radio-catalogue/logos/fox-news-radio.png",
    "note": null,
    "health": {
     "status": "ok",
-    "checkedAt": "2026-11-29T09:42:29Z"
+    "logo": "broken",
+    "checkedAt": "2026-11-29T10:46:11Z"
    }
   },
   {
@@ -243,11 +261,12 @@
    "country": "US",
    "genre": "Jazz",
    "streamURL": "https://jking.cdnstream1.com/b22139_128mp3",
-   "logoURL": "http://101smoothjazz.com/favicon.ico",
+   "logoURL": "https://kaansibay.github.io/radio-catalogue/logos/101-smooth-jazz.png",
    "note": null,
    "health": {
     "status": "ok",
-    "checkedAt": "2026-11-29T09:42:29Z"
+    "logo": "broken",
+    "checkedAt": "2026-11-29T10:46:11Z"
    }
   },
   {
@@ -256,11 +275,12 @@
    "country": "US",
    "genre": "Chillout",
    "streamURL": "http://server1.chilltrax.com:9000/",
-   "logoURL": null,
+   "logoURL": "https://kaansibay.github.io/radio-catalogue/logos/chilltrax.png",
    "note": "Old Shoutcast, http only (ATS domain exception)",
    "health": {
     "status": "ok",
-    "checkedAt": "2026-11-29T09:42:29Z"
+    "logo": "broken",
+    "checkedAt": "2026-11-29T10:46:11Z"
    }
   },
   {
@@ -269,11 +289,12 @@
    "country": "ES",
    "genre": "Hits",
    "streamURL": "https://20103.live.streamtheworld.com/LOS40_SC",
-   "logoURL": "https://logo.clearbit.com/los40.com",
+   "logoURL": "https://kaansibay.github.io/radio-catalogue/logos/los40.png",
    "note": null,
    "health": {
     "status": "ok",
-    "checkedAt": "2026-11-29T09:42:29Z"
+    "logo": "broken",
+    "checkedAt": "2026-11-29T10:46:11Z"
    }
   },
   {
@@ -282,11 +303,12 @@
    "country": "ES",
    "genre": "Talk",
    "streamURL": "http://server7.20comunicacion.com:8040/",
-   "logoURL": "https://cadenaser00.epimg.net/favicon.png",
+   "logoURL": "https://kaansibay.github.io/radio-catalogue/logos/cadena-ser.png",
    "note": "http only (ATS domain exception)",
    "health": {
     "status": "ok",
-    "checkedAt": "2026-11-29T09:42:29Z"
+    "logo": "broken",
+    "checkedAt": "2026-11-29T10:46:11Z"
    }
   },
   {
@@ -295,11 +317,12 @@
    "country": "ES",
    "genre": "Talk",
    "streamURL": "https://net1-cope-rrcast.flumotion.com/cope/net1-low.mp3",
-   "logoURL": "https://static.mytuner.mobi/media/tvos_radios/871/cope-madrid.51d780e3.png",
+   "logoURL": "https://kaansibay.github.io/radio-catalogue/logos/cope.png",
    "note": null,
    "health": {
     "status": "ok",
-    "checkedAt": "2026-11-29T09:42:29Z"
+    "logo": "broken",
+    "checkedAt": "2026-11-29T10:46:11Z"
    }
   },
   {
@@ -308,11 +331,12 @@
    "country": "ES",
    "genre": "Pop",
    "streamURL": "https://cadena100-streamers-mp3.flumotion.com/cope/cadena100.mp3",
-   "logoURL": "https://www.cadena100.es/estaticos/apple-touch-icon-192x192.png",
+   "logoURL": "https://kaansibay.github.io/radio-catalogue/logos/cadena-100.png",
    "note": null,
    "health": {
     "status": "ok",
-    "checkedAt": "2026-11-29T09:42:29Z"
+    "logo": "broken",
+    "checkedAt": "2026-11-29T10:46:11Z"
    }
   },
   {
@@ -321,11 +345,12 @@
    "country": "ES",
    "genre": "Spanish pop",
    "streamURL": "https://playerservices.streamtheworld.com/api/livestream-redirect/CADENADIAL.mp3",
-   "logoURL": "https://www.cadenadial.com/wp-content/uploads/2024/03/cropped-512x512_favicon_dial-180x180.png",
+   "logoURL": "https://kaansibay.github.io/radio-catalogue/logos/cadena-dial.png",
    "note": null,
    "health": {
     "status": "ok",
-    "checkedAt": "2026-11-29T09:42:29Z"
+    "logo": "broken",
+    "checkedAt": "2026-11-29T10:46:11Z"
    }
   },
   {
@@ -334,11 +359,12 @@
    "country": "ES",
    "genre": "Rock",
    "streamURL": "https://rockfm-cope-rrcast.flumotion.com/cope/rockfm-low.mp3",
-   "logoURL": "https://www.rockfm.fm/estaticos/apple-touch-icon-192x192.png",
+   "logoURL": "https://kaansibay.github.io/radio-catalogue/logos/rock-fm.png",
    "note": null,
    "health": {
     "status": "ok",
-    "checkedAt": "2026-11-29T09:42:29Z"
+    "logo": "broken",
+    "checkedAt": "2026-11-29T10:46:11Z"
    }
   },
   {
@@ -347,11 +373,12 @@
    "country": "ES",
    "genre": "Sport",
    "streamURL": "https://www.marca.com/radio/geoblock/getSrcApp.php?dial=Nacional&dist=radiomarcaweb",
-   "logoURL": "https://www.marca.com/apple-touch-icon-precomposed.png",
+   "logoURL": "https://kaansibay.github.io/radio-catalogue/logos/radio-marca.png",
    "note": null,
    "health": {
     "status": "ok",
-    "checkedAt": "2026-11-29T09:42:29Z"
+    "logo": "broken",
+    "checkedAt": "2026-11-29T10:46:11Z"
    }
   },
   {
@@ -360,11 +387,12 @@
    "country": "ES",
    "genre": "Talk",
    "streamURL": "https://playerservices.streamtheworld.com/api/livestream-redirect/RAC_MES_1.mp3",
-   "logoURL": "https://www.rac1.cat/apple-touch-icon-120x120.png",
+   "logoURL": "https://kaansibay.github.io/radio-catalogue/logos/rac1.png",
    "note": null,
    "health": {
     "status": "ok",
-    "checkedAt": "2026-11-29T09:42:29Z"
+    "logo": "broken",
+    "checkedAt": "2026-11-29T10:46:11Z"
    }
   },
   {
@@ -373,11 +401,12 @@
    "country": "ES",
    "genre": "Talk",
    "streamURL": "https://atres-live.ondacero.es/live/ondacero/bitrate_1.m3u8",
-   "logoURL": "https://statics.atresmedia.com/ondacero/webapp/static/logotipo.svg",
+   "logoURL": "https://kaansibay.github.io/radio-catalogue/logos/onda-cero.png",
    "note": null,
    "health": {
     "status": "ok",
-    "checkedAt": "2026-11-29T09:42:29Z"
+    "logo": "broken",
+    "checkedAt": "2026-11-29T10:46:11Z"
    }
   },
   {
@@ -386,11 +415,12 @@
    "country": "ES",
    "genre": "Alternative",
    "streamURL": "https://rtvelivestream.rtve.es/rtvesec/rne/rne_r3_main.m3u8",
-   "logoURL": "https://t3.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://www.rtve.es/play/radio/radio-3/&size=16",
+   "logoURL": "https://kaansibay.github.io/radio-catalogue/logos/rne-radio-3.png",
    "note": "rtve: timeout test",
    "health": {
     "status": "failing",
-    "checkedAt": "2026-11-29T09:42:29Z"
+    "logo": "broken",
+    "checkedAt": "2026-11-29T10:46:11Z"
    }
   }
  ]
