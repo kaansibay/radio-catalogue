@@ -1,7 +1,7 @@
 {
  "schemaVersion": 1,
- "version": "2026-11-30T03:11:27Z",
- "generatedAt": "2026-11-30T03:11:27Z",
+ "version": "2026-11-30T04:42:25Z",
+ "generatedAt": "2026-11-30T04:42:25Z",
  "stations": [
   {
    "id": "bbc-radio-1",
@@ -9,13 +9,13 @@
    "country": "UK",
    "genre": "Pop",
    "streamURL": "https://as-hls-ww-live.akamaized.net/pool_01505109/live/ww/bbc_radio_one/bbc_radio_one.isml/bbc_radio_one-audio%3d128000.norewind.m3u8",
-   "logoURL": "https://kaansibay.github.io/radio-catalogue/logos/bbc-radio-1.png",
+   "logoURL": "https://kaansibay.github.io/radio-catalogue/logos/bbc-radio-1.png?v=8fb695c2f5e0",
    "note": "HLS",
    "health": {
     "status": "ok",
     "consecutiveFailures": 0,
     "logo": "ok",
-    "checkedAt": "2026-11-30T03:11:27Z",
+    "checkedAt": "2026-11-30T04:42:25Z",
     "nightly": false
    }
   },
@@ -25,13 +25,13 @@
    "country": "UK",
    "genre": "Talk",
    "streamURL": "https://as-hls-ww-live.akamaized.net/pool_55057080/live/ww/bbc_radio_fourfm/bbc_radio_fourfm.isml/bbc_radio_fourfm-audio=320000.norewind.m3u8",
-   "logoURL": "https://kaansibay.github.io/radio-catalogue/logos/bbc-radio-4.png",
+   "logoURL": "https://kaansibay.github.io/radio-catalogue/logos/bbc-radio-4.png?v=37c2639fa1b4",
    "note": "HLS",
    "health": {
     "status": "ok",
     "consecutiveFailures": 0,
     "logo": "ok",
-    "checkedAt": "2026-11-30T03:11:27Z",
+    "checkedAt": "2026-11-30T04:42:25Z",
     "nightly": false
    }
   },
@@ -41,13 +41,13 @@
    "country": "UK",
    "genre": "News",
    "streamURL": "https://stream.live.vc.bbcmedia.co.uk/bbc_world_service",
-   "logoURL": "https://kaansibay.github.io/radio-catalogue/logos/bbc-world-service.png",
+   "logoURL": "https://kaansibay.github.io/radio-catalogue/logos/bbc-world-service.png?v=8e8fda36eafd",
    "note": null,
    "health": {
     "status": "ok",
     "consecutiveFailures": 0,
     "logo": "ok",
-    "checkedAt": "2026-11-30T03:11:27Z",
+    "checkedAt": "2026-11-30T04:42:25Z",
     "nightly": false
    }
   },
@@ -57,13 +57,13 @@
    "country": "UK",
    "genre": "Sport",
    "streamURL": "https://a.files.bbci.co.uk/ms6/live/3441A116-B12E-4D2F-ACA8-C1984642FA4B/audio/simulcast/hls/uk/audio_syndication_med_sbr_v1/aks/bbc_radio_five_live_sports_extra.m3u8",
-   "logoURL": "https://kaansibay.github.io/radio-catalogue/logos/bbc-radio-5-sports-extra.png",
+   "logoURL": "https://kaansibay.github.io/radio-catalogue/logos/bbc-radio-5-sports-extra.png?v=5cfbecc263e1",
    "note": "UK only: geo test",
    "health": {
     "status": "warn",
     "consecutiveFailures": 1,
     "logo": "ok",
-    "checkedAt": "2026-11-30T03:11:27Z",
+    "checkedAt": "2026-11-30T04:42:25Z",
     "nightly": false
    }
   },
@@ -73,13 +73,13 @@
    "country": "UK",
    "genre": "Hits",
    "streamURL": "https://media-ssl.musicradio.com/CapitalUK",
-   "logoURL": "https://kaansibay.github.io/radio-catalogue/logos/capital.png",
+   "logoURL": "https://kaansibay.github.io/radio-catalogue/logos/capital.png?v=99a86bdee37a",
    "note": null,
    "health": {
     "status": "ok",
     "consecutiveFailures": 0,
     "logo": "ok",
-    "checkedAt": "2026-11-30T03:11:27Z",
+    "checkedAt": "2026-11-30T04:42:25Z",
     "nightly": false
    }
   },
@@ -89,13 +89,13 @@
    "country": "UK",
    "genre": "80s",
    "streamURL": "https://media-ssl.musicradio.com/Heart80sMP3",
-   "logoURL": "https://kaansibay.github.io/radio-catalogue/logos/heart-80s.png",
+   "logoURL": "https://kaansibay.github.io/radio-catalogue/logos/heart-80s.png?v=755b55079a03",
    "note": null,
    "health": {
     "status": "ok",
     "consecutiveFailures": 0,
     "logo": "ok",
-    "checkedAt": "2026-11-30T03:11:27Z",
+    "checkedAt": "2026-11-30T04:42:25Z",
     "nightly": false
    }
   },
@@ -105,13 +105,13 @@
    "country": "UK",
    "genre": "Classical",
    "streamURL": "https://ice-sov.musicradio.com/ClassicFMHD?hdauth=:2000000000:a290d4b39a16153061d4c743008b9fe8d424a7e5ec6469d40acf51fdcd336e80",
-   "logoURL": "https://kaansibay.github.io/radio-catalogue/logos/classic-fm.png",
+   "logoURL": "https://kaansibay.github.io/radio-catalogue/logos/classic-fm.png?v=b6ab6ad5bb10",
    "note": null,
    "health": {
     "status": "ok",
     "consecutiveFailures": 0,
     "logo": "ok",
-    "checkedAt": "2026-11-30T03:11:27Z",
+    "checkedAt": "2026-11-30T04:42:25Z",
     "nightly": false
    }
   },
@@ -121,13 +121,13 @@
    "country": "UK",
    "genre": "Talk",
    "streamURL": "https://media-sov.musicradio.com/LBC973MP3Low",
-   "logoURL": "https://kaansibay.github.io/radio-catalogue/logos/lbc.png",
+   "logoURL": "https://kaansibay.github.io/radio-catalogue/logos/lbc.png?v=baadcd9d4759",
    "note": null,
    "health": {
     "status": "ok",
     "consecutiveFailures": 0,
     "logo": "ok",
-    "checkedAt": "2026-11-30T03:11:27Z",
+    "checkedAt": "2026-11-30T04:42:25Z",
     "nightly": false
    }
   },
@@ -137,13 +137,13 @@
    "country": "UK",
    "genre": "Indie",
    "streamURL": "https://media-the.musicradio.com/RadioXUK",
-   "logoURL": "https://kaansibay.github.io/radio-catalogue/logos/radio-x.png",
+   "logoURL": "https://kaansibay.github.io/radio-catalogue/logos/radio-x.png?v=d7299c91fce7",
    "note": null,
    "health": {
     "status": "ok",
     "consecutiveFailures": 0,
     "logo": "ok",
-    "checkedAt": "2026-11-30T03:11:27Z",
+    "checkedAt": "2026-11-30T04:42:25Z",
     "nightly": false
    }
   },
@@ -153,13 +153,13 @@
    "country": "UK",
    "genre": "Rock",
    "streamURL": "https://stream-mz.hellorayo.co.uk/planetrock.aac?direct=true&aw_0_1st.playerid=BMUK_Airable&aw_0_1st.skey=6778249992",
-   "logoURL": "https://kaansibay.github.io/radio-catalogue/logos/planet-rock.png",
+   "logoURL": "https://kaansibay.github.io/radio-catalogue/logos/planet-rock.png?v=2bf69299a46a",
    "note": null,
    "health": {
     "status": "ok",
     "consecutiveFailures": 0,
     "logo": "ok",
-    "checkedAt": "2026-11-30T03:11:27Z",
+    "checkedAt": "2026-11-30T04:42:25Z",
     "nightly": false
    }
   },
@@ -169,13 +169,13 @@
    "country": "US",
    "genre": "News",
    "streamURL": "https://npr-ice.streamguys1.com/live.mp3",
-   "logoURL": "https://kaansibay.github.io/radio-catalogue/logos/npr.png",
+   "logoURL": "https://kaansibay.github.io/radio-catalogue/logos/npr.png?v=db23a272df9a",
    "note": null,
    "health": {
     "status": "ok",
     "consecutiveFailures": 0,
     "logo": "ok",
-    "checkedAt": "2026-11-30T03:11:27Z",
+    "checkedAt": "2026-11-30T04:42:25Z",
     "nightly": false
    }
   },
@@ -185,13 +185,13 @@
    "country": "US",
    "genre": "Alternative",
    "streamURL": "https://kexp.streamguys1.com/kexp160.aac?listenerid=f4bcb5c771d830fbdd4195088a946ea6&awparams=companionAds%3Atrue",
-   "logoURL": "https://kaansibay.github.io/radio-catalogue/logos/kexp.png",
+   "logoURL": "https://kaansibay.github.io/radio-catalogue/logos/kexp.png?v=cddc472614d5",
    "note": null,
    "health": {
     "status": "ok",
     "consecutiveFailures": 0,
     "logo": "ok",
-    "checkedAt": "2026-11-30T03:11:27Z",
+    "checkedAt": "2026-11-30T04:42:25Z",
     "nightly": false
    }
   },
@@ -201,13 +201,13 @@
    "country": "US",
    "genre": "News",
    "streamURL": "https://fm939.wnyc.org/wnycfm.aac",
-   "logoURL": "https://kaansibay.github.io/radio-catalogue/logos/wnyc-93-9.png",
+   "logoURL": "https://kaansibay.github.io/radio-catalogue/logos/wnyc-93-9.png?v=d533240ffa40",
    "note": null,
    "health": {
     "status": "ok",
     "consecutiveFailures": 0,
     "logo": "ok",
-    "checkedAt": "2026-11-30T03:11:27Z",
+    "checkedAt": "2026-11-30T04:42:25Z",
     "nightly": false
    }
   },
@@ -217,13 +217,13 @@
    "country": "US",
    "genre": "Eclectic",
    "streamURL": "https://stream-uk1.radioparadise.com/aac-320",
-   "logoURL": "https://kaansibay.github.io/radio-catalogue/logos/radio-paradise.png",
+   "logoURL": "https://kaansibay.github.io/radio-catalogue/logos/radio-paradise.png?v=f0bf853d1c34",
    "note": null,
    "health": {
     "status": "ok",
     "consecutiveFailures": 0,
     "logo": "ok",
-    "checkedAt": "2026-11-30T03:11:27Z",
+    "checkedAt": "2026-11-30T04:42:25Z",
     "nightly": false
    }
   },
@@ -233,13 +233,13 @@
    "country": "US",
    "genre": "Chillout",
    "streamURL": "https://ice2.somafm.com/groovesalad-128-mp3",
-   "logoURL": "https://kaansibay.github.io/radio-catalogue/logos/somafm-groove-salad.png",
+   "logoURL": "https://kaansibay.github.io/radio-catalogue/logos/somafm-groove-salad.png?v=5a285a563ca3",
    "note": null,
    "health": {
     "status": "ok",
     "consecutiveFailures": 0,
     "logo": "ok",
-    "checkedAt": "2026-11-30T03:11:27Z",
+    "checkedAt": "2026-11-30T04:42:25Z",
     "nightly": false
    }
   },
@@ -249,13 +249,13 @@
    "country": "US",
    "genre": "Hits",
    "streamURL": "https://stream.revma.ihrhls.com/zc185",
-   "logoURL": "https://kaansibay.github.io/radio-catalogue/logos/102-7-kiis-fm.png",
+   "logoURL": "https://kaansibay.github.io/radio-catalogue/logos/102-7-kiis-fm.png?v=cb0090f93ca1",
    "note": null,
    "health": {
     "status": "ok",
     "consecutiveFailures": 0,
     "logo": "ok",
-    "checkedAt": "2026-11-30T03:11:27Z",
+    "checkedAt": "2026-11-30T04:42:25Z",
     "nightly": false
    }
   },
@@ -265,13 +265,13 @@
    "country": "US",
    "genre": "Country",
    "streamURL": "https://24293.live.streamtheworld.com/977_COUNTRY_SC",
-   "logoURL": "https://kaansibay.github.io/radio-catalogue/logos/977-country.png",
+   "logoURL": "https://kaansibay.github.io/radio-catalogue/logos/977-country.png?v=89f2126c63ac",
    "note": null,
    "health": {
     "status": "ok",
     "consecutiveFailures": 0,
     "logo": "ok",
-    "checkedAt": "2026-11-30T03:11:27Z",
+    "checkedAt": "2026-11-30T04:42:25Z",
     "nightly": false
    }
   },
@@ -281,13 +281,13 @@
    "country": "US",
    "genre": "News",
    "streamURL": "https://live.amperwave.net/direct/foxnewsradio-foxnewsradioaac-imc?source=fnr.web",
-   "logoURL": "https://kaansibay.github.io/radio-catalogue/logos/fox-news-radio.png",
+   "logoURL": "https://kaansibay.github.io/radio-catalogue/logos/fox-news-radio.png?v=4378ff1a959e",
    "note": null,
    "health": {
     "status": "ok",
     "consecutiveFailures": 0,
     "logo": "ok",
-    "checkedAt": "2026-11-30T03:11:27Z",
+    "checkedAt": "2026-11-30T04:42:25Z",
     "nightly": false
    }
   },
@@ -297,13 +297,13 @@
    "country": "US",
    "genre": "Jazz",
    "streamURL": "https://jking.cdnstream1.com/b22139_128mp3",
-   "logoURL": "https://kaansibay.github.io/radio-catalogue/logos/101-smooth-jazz.png",
+   "logoURL": "https://kaansibay.github.io/radio-catalogue/logos/101-smooth-jazz.png?v=933b83152c41",
    "note": null,
    "health": {
     "status": "ok",
     "consecutiveFailures": 0,
     "logo": "ok",
-    "checkedAt": "2026-11-30T03:11:27Z",
+    "checkedAt": "2026-11-30T04:42:25Z",
     "nightly": false
    }
   },
@@ -313,13 +313,13 @@
    "country": "US",
    "genre": "Chillout",
    "streamURL": "http://server1.chilltrax.com:9000/",
-   "logoURL": "https://kaansibay.github.io/radio-catalogue/logos/chilltrax.png",
+   "logoURL": "https://kaansibay.github.io/radio-catalogue/logos/chilltrax.png?v=4cb0a66c68d0",
    "note": "Old Shoutcast, http only (ATS domain exception)",
    "health": {
     "status": "ok",
     "consecutiveFailures": 0,
     "logo": "ok",
-    "checkedAt": "2026-11-30T03:11:27Z",
+    "checkedAt": "2026-11-30T04:42:25Z",
     "nightly": false
    }
   },
@@ -329,13 +329,13 @@
    "country": "ES",
    "genre": "Hits",
    "streamURL": "https://20103.live.streamtheworld.com/LOS40_SC",
-   "logoURL": "https://kaansibay.github.io/radio-catalogue/logos/los40.png",
+   "logoURL": "https://kaansibay.github.io/radio-catalogue/logos/los40.png?v=d79c66914838",
    "note": null,
    "health": {
     "status": "ok",
     "consecutiveFailures": 0,
     "logo": "ok",
-    "checkedAt": "2026-11-30T03:11:27Z",
+    "checkedAt": "2026-11-30T04:42:25Z",
     "nightly": false
    }
   },
@@ -345,13 +345,13 @@
    "country": "ES",
    "genre": "Talk",
    "streamURL": "http://server7.20comunicacion.com:8040/",
-   "logoURL": "https://kaansibay.github.io/radio-catalogue/logos/cadena-ser.png",
+   "logoURL": "https://kaansibay.github.io/radio-catalogue/logos/cadena-ser.png?v=264b7c906e5e",
    "note": "http only (ATS domain exception)",
    "health": {
     "status": "ok",
     "consecutiveFailures": 0,
     "logo": "ok",
-    "checkedAt": "2026-11-30T03:11:27Z",
+    "checkedAt": "2026-11-30T04:42:25Z",
     "nightly": false
    }
   },
@@ -361,13 +361,13 @@
    "country": "ES",
    "genre": "Talk",
    "streamURL": "https://net1-cope-rrcast.flumotion.com/cope/net1-low.mp3",
-   "logoURL": "https://kaansibay.github.io/radio-catalogue/logos/cope.png",
+   "logoURL": "https://kaansibay.github.io/radio-catalogue/logos/cope.png?v=a53fff869750",
    "note": null,
    "health": {
     "status": "ok",
     "consecutiveFailures": 0,
     "logo": "ok",
-    "checkedAt": "2026-11-30T03:11:27Z",
+    "checkedAt": "2026-11-30T04:42:25Z",
     "nightly": false
    }
   },
@@ -377,13 +377,13 @@
    "country": "ES",
    "genre": "Pop",
    "streamURL": "https://cadena100-streamers-mp3.flumotion.com/cope/cadena100.mp3",
-   "logoURL": "https://kaansibay.github.io/radio-catalogue/logos/cadena-100.png",
+   "logoURL": "https://kaansibay.github.io/radio-catalogue/logos/cadena-100.png?v=c78ca06badb8",
    "note": null,
    "health": {
     "status": "ok",
     "consecutiveFailures": 0,
     "logo": "ok",
-    "checkedAt": "2026-11-30T03:11:27Z",
+    "checkedAt": "2026-11-30T04:42:25Z",
     "nightly": false
    }
   },
@@ -393,13 +393,13 @@
    "country": "ES",
    "genre": "Spanish pop",
    "streamURL": "https://playerservices.streamtheworld.com/api/livestream-redirect/CADENADIAL.mp3",
-   "logoURL": "https://kaansibay.github.io/radio-catalogue/logos/cadena-dial.png",
+   "logoURL": "https://kaansibay.github.io/radio-catalogue/logos/cadena-dial.png?v=66fca07465db",
    "note": null,
    "health": {
     "status": "ok",
     "consecutiveFailures": 0,
     "logo": "ok",
-    "checkedAt": "2026-11-30T03:11:27Z",
+    "checkedAt": "2026-11-30T04:42:25Z",
     "nightly": false
    }
   },
@@ -409,13 +409,13 @@
    "country": "ES",
    "genre": "Rock",
    "streamURL": "https://rockfm-cope-rrcast.flumotion.com/cope/rockfm-low.mp3",
-   "logoURL": "https://kaansibay.github.io/radio-catalogue/logos/rock-fm.png",
+   "logoURL": "https://kaansibay.github.io/radio-catalogue/logos/rock-fm.png?v=49e84b3780b4",
    "note": null,
    "health": {
     "status": "ok",
     "consecutiveFailures": 0,
     "logo": "ok",
-    "checkedAt": "2026-11-30T03:11:27Z",
+    "checkedAt": "2026-11-30T04:42:25Z",
     "nightly": false
    }
   },
@@ -425,13 +425,13 @@
    "country": "ES",
    "genre": "Sport",
    "streamURL": "https://www.marca.com/radio/geoblock/getSrcApp.php?dial=Nacional&dist=radiomarcaweb",
-   "logoURL": "https://kaansibay.github.io/radio-catalogue/logos/radio-marca.png",
+   "logoURL": "https://kaansibay.github.io/radio-catalogue/logos/radio-marca.png?v=d0e341c80d1d",
    "note": null,
    "health": {
     "status": "ok",
     "consecutiveFailures": 0,
     "logo": "ok",
-    "checkedAt": "2026-11-30T03:11:27Z",
+    "checkedAt": "2026-11-30T04:42:25Z",
     "nightly": false
    }
   },
@@ -441,13 +441,13 @@
    "country": "ES",
    "genre": "Talk",
    "streamURL": "https://playerservices.streamtheworld.com/api/livestream-redirect/RAC_MES_1.mp3",
-   "logoURL": "https://kaansibay.github.io/radio-catalogue/logos/rac1.png",
+   "logoURL": "https://kaansibay.github.io/radio-catalogue/logos/rac1.png?v=fa4e7cf25612",
    "note": null,
    "health": {
     "status": "ok",
     "consecutiveFailures": 0,
     "logo": "ok",
-    "checkedAt": "2026-11-30T03:11:27Z",
+    "checkedAt": "2026-11-30T04:42:25Z",
     "nightly": false
    }
   },
@@ -457,13 +457,13 @@
    "country": "ES",
    "genre": "Talk",
    "streamURL": "https://atres-live.ondacero.es/live/ondacero/bitrate_1.m3u8",
-   "logoURL": "https://kaansibay.github.io/radio-catalogue/logos/onda-cero.png",
+   "logoURL": "https://kaansibay.github.io/radio-catalogue/logos/onda-cero.png?v=d82fb8dd7cc9",
    "note": null,
    "health": {
     "status": "ok",
     "consecutiveFailures": 0,
     "logo": "ok",
-    "checkedAt": "2026-11-30T03:11:27Z",
+    "checkedAt": "2026-11-30T04:42:25Z",
     "nightly": false
    }
   },
@@ -473,13 +473,13 @@
    "country": "ES",
    "genre": "Alternative",
    "streamURL": "https://rtvelivestream.rtve.es/rtvesec/rne/rne_r3_main.m3u8",
-   "logoURL": "https://kaansibay.github.io/radio-catalogue/logos/rne-radio-3.png",
+   "logoURL": "https://kaansibay.github.io/radio-catalogue/logos/rne-radio-3.png?v=278bc689a749",
    "note": "rtve: timeout test",
    "health": {
     "status": "warn",
     "consecutiveFailures": 1,
     "logo": "ok",
-    "checkedAt": "2026-11-30T03:11:27Z",
+    "checkedAt": "2026-11-30T04:42:25Z",
     "nightly": false
    }
   },
@@ -489,13 +489,13 @@
    "country": "ES",
    "genre": "Urbano",
    "streamURL": "https://playerservices.streamtheworld.com/api/livestream-redirect/LOS40_URBAN.mp3",
-   "logoURL": "https://kaansibay.github.io/radio-catalogue/logos/los40-urban.png",
+   "logoURL": "https://kaansibay.github.io/radio-catalogue/logos/los40-urban.png?v=ba87a5be849b",
    "note": null,
    "health": {
     "status": "ok",
     "consecutiveFailures": 0,
-    "logo": "broken",
-    "checkedAt": "2026-11-30T03:11:27Z",
+    "logo": "ok",
+    "checkedAt": "2026-11-30T04:42:25Z",
     "nightly": false
    }
   },
@@ -505,13 +505,13 @@
    "country": "ES",
    "genre": "Urbano",
    "streamURL": "https://stream.flaixfm.cat/icecast",
-   "logoURL": "https://kaansibay.github.io/radio-catalogue/logos/flaix-fm.png",
+   "logoURL": "https://kaansibay.github.io/radio-catalogue/logos/flaix-fm.png?v=43f27b9b0040",
    "note": "Redirects to a tokenised CDN URL: keep this one",
    "health": {
     "status": "ok",
     "consecutiveFailures": 0,
-    "logo": "broken",
-    "checkedAt": "2026-11-30T03:11:27Z",
+    "logo": "ok",
+    "checkedAt": "2026-11-30T04:42:25Z",
     "nightly": false
    }
   },
@@ -521,13 +521,13 @@
    "country": "ES",
    "genre": "Rap",
    "streamURL": "https://topradio.uno:8018/live",
-   "logoURL": "https://kaansibay.github.io/radio-catalogue/logos/radio-flow.png",
+   "logoURL": "https://kaansibay.github.io/radio-catalogue/logos/radio-flow.png?v=cab4ffd14804",
    "note": "No now-playing titles",
    "health": {
     "status": "ok",
     "consecutiveFailures": 0,
-    "logo": "broken",
-    "checkedAt": "2026-11-30T03:11:27Z",
+    "logo": "ok",
+    "checkedAt": "2026-11-30T04:42:25Z",
     "nightly": false
    }
   },
@@ -537,13 +537,13 @@
    "country": "FR",
    "genre": "Oldies",
    "streamURL": "https://streaming.nrjaudio.fm/oua8a3w2dqao",
-   "logoURL": "https://kaansibay.github.io/radio-catalogue/logos/nostalgie.png",
+   "logoURL": "https://kaansibay.github.io/radio-catalogue/logos/nostalgie.png?v=47b99a6c68c9",
    "note": null,
    "health": {
     "status": "ok",
     "consecutiveFailures": 0,
     "logo": "ok",
-    "checkedAt": "2026-11-30T03:11:27Z",
+    "checkedAt": "2026-11-30T04:42:25Z",
     "nightly": false
    }
   },
@@ -553,13 +553,13 @@
    "country": "FR",
    "genre": "Pop",
    "streamURL": "https://streaming.nrjaudio.fm/ouuku85n3nje",
-   "logoURL": "https://kaansibay.github.io/radio-catalogue/logos/cherie-fm.png",
+   "logoURL": "https://kaansibay.github.io/radio-catalogue/logos/cherie-fm.png?v=594d1679686c",
    "note": null,
    "health": {
     "status": "ok",
     "consecutiveFailures": 0,
     "logo": "ok",
-    "checkedAt": "2026-11-30T03:11:27Z",
+    "checkedAt": "2026-11-30T04:42:25Z",
     "nightly": false
    }
   },
@@ -569,13 +569,13 @@
    "country": "FR",
    "genre": "Pop",
    "streamURL": "https://stream.rfm.fr/rfm.mp3",
-   "logoURL": "https://kaansibay.github.io/radio-catalogue/logos/rfm.png",
+   "logoURL": "https://kaansibay.github.io/radio-catalogue/logos/rfm.png?v=a5d805fda410",
    "note": null,
    "health": {
     "status": "ok",
     "consecutiveFailures": 0,
     "logo": "ok",
-    "checkedAt": "2026-11-30T03:11:27Z",
+    "checkedAt": "2026-11-30T04:42:25Z",
     "nightly": false
    }
   },
@@ -585,13 +585,13 @@
    "country": "FR",
    "genre": "Eclectic",
    "streamURL": "https://stream.radiofrance.fr/fip/fip.m3u8",
-   "logoURL": "https://kaansibay.github.io/radio-catalogue/logos/fip.png",
+   "logoURL": "https://kaansibay.github.io/radio-catalogue/logos/fip.png?v=ef1ef7d70929",
    "note": "HLS",
    "health": {
     "status": "ok",
     "consecutiveFailures": 0,
     "logo": "ok",
-    "checkedAt": "2026-11-30T03:11:27Z",
+    "checkedAt": "2026-11-30T04:42:25Z",
     "nightly": false
    }
   },
@@ -601,13 +601,13 @@
    "country": "FR",
    "genre": "Hits",
    "streamURL": "https://streaming.nrjaudio.fm/ou5k6tirv93h",
-   "logoURL": "https://kaansibay.github.io/radio-catalogue/logos/nrj.png",
+   "logoURL": "https://kaansibay.github.io/radio-catalogue/logos/nrj.png?v=bb0c566d2aee",
    "note": null,
    "health": {
     "status": "ok",
     "consecutiveFailures": 0,
     "logo": "ok",
-    "checkedAt": "2026-11-30T03:11:27Z",
+    "checkedAt": "2026-11-30T04:42:25Z",
     "nightly": false
    }
   },
@@ -617,13 +617,13 @@
    "country": "FR",
    "genre": "Eclectic",
    "streamURL": "https://novazz.ice.infomaniak.ch/novazz-128.mp3",
-   "logoURL": "https://kaansibay.github.io/radio-catalogue/logos/radio-nova.png",
+   "logoURL": "https://kaansibay.github.io/radio-catalogue/logos/radio-nova.png?v=85093d42c3ad",
    "note": null,
    "health": {
     "status": "ok",
     "consecutiveFailures": 0,
     "logo": "ok",
-    "checkedAt": "2026-11-30T03:11:27Z",
+    "checkedAt": "2026-11-30T04:42:25Z",
     "nightly": false
    }
   },
@@ -633,13 +633,13 @@
    "country": "FR",
    "genre": "Chanson",
    "streamURL": "https://stream.chantefrance.com/Chante_France",
-   "logoURL": "https://kaansibay.github.io/radio-catalogue/logos/chante-france.png",
+   "logoURL": "https://kaansibay.github.io/radio-catalogue/logos/chante-france.png?v=cdb525fc8c18",
    "note": null,
    "health": {
     "status": "ok",
     "consecutiveFailures": 0,
     "logo": "ok",
-    "checkedAt": "2026-11-30T03:11:27Z",
+    "checkedAt": "2026-11-30T04:42:25Z",
     "nightly": false
    }
   },
@@ -649,13 +649,13 @@
    "country": "FR",
    "genre": "Rap",
    "streamURL": "https://icecast.skyrock.net/s/natio_mp3_128k",
-   "logoURL": "https://kaansibay.github.io/radio-catalogue/logos/skyrock.png",
+   "logoURL": "https://kaansibay.github.io/radio-catalogue/logos/skyrock.png?v=fabedcf785a3",
    "note": null,
    "health": {
     "status": "ok",
     "consecutiveFailures": 0,
     "logo": "ok",
-    "checkedAt": "2026-11-30T03:11:27Z",
+    "checkedAt": "2026-11-30T04:42:25Z",
     "nightly": false
    }
   },
@@ -665,13 +665,13 @@
    "country": "FR",
    "genre": "Hip-hop",
    "streamURL": "https://stream.radiofrance.fr/mouv/mouv.m3u8",
-   "logoURL": "https://kaansibay.github.io/radio-catalogue/logos/mouv.png",
+   "logoURL": "https://kaansibay.github.io/radio-catalogue/logos/mouv.png?v=7e8a61521b88",
    "note": "HLS",
    "health": {
     "status": "ok",
     "consecutiveFailures": 0,
     "logo": "ok",
-    "checkedAt": "2026-11-30T03:11:27Z",
+    "checkedAt": "2026-11-30T04:42:25Z",
     "nightly": false
    }
   },
@@ -681,13 +681,13 @@
    "country": "FR",
    "genre": "Rap",
    "streamURL": "https://generationfm.ice.infomaniak.ch/generationfm-high.mp3",
-   "logoURL": "https://kaansibay.github.io/radio-catalogue/logos/generations.png",
+   "logoURL": "https://kaansibay.github.io/radio-catalogue/logos/generations.png?v=58c2b4148ab2",
    "note": null,
    "health": {
     "status": "ok",
     "consecutiveFailures": 0,
     "logo": "ok",
-    "checkedAt": "2026-11-30T03:11:27Z",
+    "checkedAt": "2026-11-30T04:42:25Z",
     "nightly": false
    }
   },
@@ -697,13 +697,13 @@
    "country": "IT",
    "genre": "Hits",
    "streamURL": "https://dd782ed59e2a4e86aabf6fc508674b59.msvdn.net/live/S97044836/tbbP8T1ZRPBL/playlist_audio.m3u8",
-   "logoURL": "https://kaansibay.github.io/radio-catalogue/logos/rtl-102-5.png",
+   "logoURL": "https://kaansibay.github.io/radio-catalogue/logos/rtl-102-5.png?v=dfc6b1599808",
    "note": "HLS",
    "health": {
     "status": "ok",
     "consecutiveFailures": 0,
     "logo": "ok",
-    "checkedAt": "2026-11-30T03:11:27Z",
+    "checkedAt": "2026-11-30T04:42:25Z",
     "nightly": false
    }
   },
@@ -713,13 +713,13 @@
    "country": "IT",
    "genre": "Italian pop",
    "streamURL": "https://radioitaliasmi.akamaized.net/hls/live/2093120/RISMI/master.m3u8",
-   "logoURL": "https://kaansibay.github.io/radio-catalogue/logos/radio-italia.png",
+   "logoURL": "https://kaansibay.github.io/radio-catalogue/logos/radio-italia.png?v=da6a99392624",
    "note": "HLS",
    "health": {
     "status": "ok",
     "consecutiveFailures": 0,
     "logo": "ok",
-    "checkedAt": "2026-11-30T03:11:27Z",
+    "checkedAt": "2026-11-30T04:42:25Z",
     "nightly": false
    }
   },
@@ -729,13 +729,13 @@
    "country": "IT",
    "genre": "Pop",
    "streamURL": "https://stream.rds.radio/audio/rds.stream_aac/playlist.m3u8",
-   "logoURL": "https://kaansibay.github.io/radio-catalogue/logos/rds.png",
+   "logoURL": "https://kaansibay.github.io/radio-catalogue/logos/rds.png?v=78627d45c46c",
    "note": "HLS",
    "health": {
     "status": "ok",
     "consecutiveFailures": 0,
     "logo": "ok",
-    "checkedAt": "2026-11-30T03:11:27Z",
+    "checkedAt": "2026-11-30T04:42:25Z",
     "nightly": false
    }
   },
@@ -745,13 +745,13 @@
    "country": "IT",
    "genre": "Pop",
    "streamURL": "https://icestreaming.rai.it/2.mp3",
-   "logoURL": "https://kaansibay.github.io/radio-catalogue/logos/rai-radio-2.png",
+   "logoURL": "https://kaansibay.github.io/radio-catalogue/logos/rai-radio-2.png?v=ee08bb36a660",
    "note": null,
    "health": {
     "status": "ok",
     "consecutiveFailures": 0,
     "logo": "ok",
-    "checkedAt": "2026-11-30T03:11:27Z",
+    "checkedAt": "2026-11-30T04:42:25Z",
     "nightly": false
    }
   },
@@ -761,13 +761,13 @@
    "country": "IT",
    "genre": "Pop",
    "streamURL": "https://ice08.fluidstream.net/KissKiss.aac",
-   "logoURL": "https://kaansibay.github.io/radio-catalogue/logos/radio-kiss-kiss.png",
+   "logoURL": "https://kaansibay.github.io/radio-catalogue/logos/radio-kiss-kiss.png?v=823d72b9986c",
    "note": null,
    "health": {
     "status": "ok",
     "consecutiveFailures": 0,
     "logo": "ok",
-    "checkedAt": "2026-11-30T03:11:27Z",
+    "checkedAt": "2026-11-30T04:42:25Z",
     "nightly": false
    }
   },
@@ -777,13 +777,13 @@
    "country": "IT",
    "genre": "Italian pop",
    "streamURL": "https://icy.unitedradio.it/Subasio.mp3",
-   "logoURL": "https://kaansibay.github.io/radio-catalogue/logos/radio-subasio.png",
+   "logoURL": "https://kaansibay.github.io/radio-catalogue/logos/radio-subasio.png?v=d088965811e1",
    "note": null,
    "health": {
     "status": "ok",
     "consecutiveFailures": 0,
     "logo": "ok",
-    "checkedAt": "2026-11-30T03:11:27Z",
+    "checkedAt": "2026-11-30T04:42:25Z",
     "nightly": false
    }
   },
@@ -793,13 +793,13 @@
    "country": "IT",
    "genre": "Italian pop",
    "streamURL": "https://stream2.xdevel.com/audio1s975355-54/stream/icecast.audio",
-   "logoURL": "https://kaansibay.github.io/radio-catalogue/logos/radio-bruno.png",
+   "logoURL": "https://kaansibay.github.io/radio-catalogue/logos/radio-bruno.png?v=4a3b876ad3f5",
    "note": null,
    "health": {
     "status": "ok",
     "consecutiveFailures": 0,
     "logo": "ok",
-    "checkedAt": "2026-11-30T03:11:27Z",
+    "checkedAt": "2026-11-30T04:42:25Z",
     "nightly": false
    }
   },
@@ -809,13 +809,13 @@
    "country": "IT",
    "genre": "Rap",
    "streamURL": "https://icy.unitedradio.it/105RapItalia.mp3",
-   "logoURL": "https://kaansibay.github.io/radio-catalogue/logos/105-rap-italia.png",
+   "logoURL": "https://kaansibay.github.io/radio-catalogue/logos/105-rap-italia.png?v=8fe091333deb",
    "note": null,
    "health": {
     "status": "ok",
     "consecutiveFailures": 0,
     "logo": "ok",
-    "checkedAt": "2026-11-30T03:11:27Z",
+    "checkedAt": "2026-11-30T04:42:25Z",
     "nightly": false
    }
   },
@@ -825,13 +825,13 @@
    "country": "IT",
    "genre": "Hip-hop",
    "streamURL": "https://4c4b867c89244861ac216426883d1ad0.msvdn.net/webradio/deejayonetwoonetwo/playlist.m3u8",
-   "logoURL": "https://kaansibay.github.io/radio-catalogue/logos/deejay-one-two-one-two.png",
+   "logoURL": "https://kaansibay.github.io/radio-catalogue/logos/deejay-one-two-one-two.png?v=47fdb234b44e",
    "note": "HLS",
    "health": {
     "status": "ok",
     "consecutiveFailures": 0,
     "logo": "ok",
-    "checkedAt": "2026-11-30T03:11:27Z",
+    "checkedAt": "2026-11-30T04:42:25Z",
     "nightly": false
    }
   },
@@ -841,13 +841,13 @@
    "country": "IT",
    "genre": "Hip-hop",
    "streamURL": "https://icy.unitedradio.it/105HipHopRnB.mp3",
-   "logoURL": "https://kaansibay.github.io/radio-catalogue/logos/105-hiphop-rnb.png",
+   "logoURL": "https://kaansibay.github.io/radio-catalogue/logos/105-hiphop-rnb.png?v=8fe091333deb",
    "note": null,
    "health": {
     "status": "ok",
     "consecutiveFailures": 0,
     "logo": "ok",
-    "checkedAt": "2026-11-30T03:11:27Z",
+    "checkedAt": "2026-11-30T04:42:25Z",
     "nightly": false
    }
   },
@@ -857,13 +857,13 @@
    "country": "BR",
    "genre": "MPB",
    "streamURL": "https://playerservices.streamtheworld.com/api/livestream-redirect/NOVABRASIL_SPAAC.aac",
-   "logoURL": "https://kaansibay.github.io/radio-catalogue/logos/nova-brasil-fm.png",
+   "logoURL": "https://kaansibay.github.io/radio-catalogue/logos/nova-brasil-fm.png?v=a668d3a4839e",
    "note": null,
    "health": {
     "status": "ok",
     "consecutiveFailures": 0,
     "logo": "ok",
-    "checkedAt": "2026-11-30T03:11:27Z",
+    "checkedAt": "2026-11-30T04:42:25Z",
     "nightly": false
    }
   },
@@ -880,7 +880,7 @@
     "status": "ok",
     "consecutiveFailures": 0,
     "logo": "generated",
-    "checkedAt": "2026-11-30T03:11:27Z",
+    "checkedAt": "2026-11-30T04:42:25Z",
     "nightly": false
    }
   },
@@ -897,7 +897,7 @@
     "status": "ok",
     "consecutiveFailures": 0,
     "logo": "generated",
-    "checkedAt": "2026-11-30T03:11:27Z",
+    "checkedAt": "2026-11-30T04:42:25Z",
     "nightly": false
    }
   },
@@ -907,13 +907,13 @@
    "country": "BR",
    "genre": "Pagode",
    "streamURL": "https://live.hunter.fm/pagode_normal",
-   "logoURL": "https://kaansibay.github.io/radio-catalogue/logos/hunter-fm-pagode.png",
+   "logoURL": "https://kaansibay.github.io/radio-catalogue/logos/hunter-fm-pagode.png?v=6a7b3e8fcd96",
    "note": null,
    "health": {
     "status": "ok",
     "consecutiveFailures": 0,
     "logo": "ok",
-    "checkedAt": "2026-11-30T03:11:27Z",
+    "checkedAt": "2026-11-30T04:42:25Z",
     "nightly": false
    }
   },
@@ -923,13 +923,13 @@
    "country": "BR",
    "genre": "MPB",
    "streamURL": "https://playerservices.streamtheworld.com/api/livestream-redirect/ALPHAMPBAAC.aac",
-   "logoURL": "https://kaansibay.github.io/radio-catalogue/logos/alpha-fm-mpb.png",
+   "logoURL": "https://kaansibay.github.io/radio-catalogue/logos/alpha-fm-mpb.png?v=3153a395639b",
    "note": null,
    "health": {
     "status": "ok",
     "consecutiveFailures": 0,
     "logo": "ok",
-    "checkedAt": "2026-11-30T03:11:27Z",
+    "checkedAt": "2026-11-30T04:42:25Z",
     "nightly": false
    }
   },
@@ -939,13 +939,13 @@
    "country": "BR",
    "genre": "Pagode",
    "streamURL": "https://streaming.livespanel.com:20000/live",
-   "logoURL": "https://kaansibay.github.io/radio-catalogue/logos/fm-o-dia.png",
+   "logoURL": "https://kaansibay.github.io/radio-catalogue/logos/fm-o-dia.png?v=35d4fa2870b6",
    "note": null,
    "health": {
     "status": "ok",
     "consecutiveFailures": 0,
     "logo": "ok",
-    "checkedAt": "2026-11-30T03:11:27Z",
+    "checkedAt": "2026-11-30T04:42:25Z",
     "nightly": false
    }
   },
@@ -955,13 +955,13 @@
    "country": "BR",
    "genre": "Sertanejo",
    "streamURL": "https://stm01.virtualcast.com.br:8000/massasaopaulo",
-   "logoURL": "https://kaansibay.github.io/radio-catalogue/logos/massa-fm.png",
+   "logoURL": "https://kaansibay.github.io/radio-catalogue/logos/massa-fm.png?v=4c043734f3ff",
    "note": null,
    "health": {
     "status": "ok",
     "consecutiveFailures": 0,
     "logo": "ok",
-    "checkedAt": "2026-11-30T03:11:27Z",
+    "checkedAt": "2026-11-30T04:42:25Z",
     "nightly": false
    }
   },
@@ -971,13 +971,13 @@
    "country": "BR",
    "genre": "Sertanejo",
    "streamURL": "https://8335.brasilstream.com.br/stream",
-   "logoURL": "https://kaansibay.github.io/radio-catalogue/logos/radio-liberdade.png",
+   "logoURL": "https://kaansibay.github.io/radio-catalogue/logos/radio-liberdade.png?v=4142a3042186",
    "note": null,
    "health": {
     "status": "ok",
     "consecutiveFailures": 0,
     "logo": "ok",
-    "checkedAt": "2026-11-30T03:11:27Z",
+    "checkedAt": "2026-11-30T04:42:25Z",
     "nightly": false
    }
   },
@@ -987,13 +987,13 @@
    "country": "BR",
    "genre": "Sertanejo",
    "streamURL": "https://live.hunter.fm/sertanejo_normal",
-   "logoURL": "https://kaansibay.github.io/radio-catalogue/logos/hunter-fm-sertanejo.png",
+   "logoURL": "https://kaansibay.github.io/radio-catalogue/logos/hunter-fm-sertanejo.png?v=6a7b3e8fcd96",
    "note": null,
    "health": {
     "status": "ok",
     "consecutiveFailures": 0,
     "logo": "ok",
-    "checkedAt": "2026-11-30T03:11:27Z",
+    "checkedAt": "2026-11-30T04:42:25Z",
     "nightly": false
    }
   },
@@ -1003,13 +1003,13 @@
    "country": "BR",
    "genre": "Rap",
    "streamURL": "https://wz7.servidoresbrasil.com:8070/stream",
-   "logoURL": "https://kaansibay.github.io/radio-catalogue/logos/105-fm.png",
+   "logoURL": "https://kaansibay.github.io/radio-catalogue/logos/105-fm.png?v=7e02c220e02a",
    "note": null,
    "health": {
     "status": "ok",
     "consecutiveFailures": 0,
     "logo": "ok",
-    "checkedAt": "2026-11-30T03:11:27Z",
+    "checkedAt": "2026-11-30T04:42:25Z",
     "nightly": false
    }
   },
@@ -1019,13 +1019,13 @@
    "country": "BR",
    "genre": "Rap",
    "streamURL": "https://stream.zeno.fm/7c83b37e32quv",
-   "logoURL": "https://kaansibay.github.io/radio-catalogue/logos/radio-rap-brasil.png",
+   "logoURL": "https://kaansibay.github.io/radio-catalogue/logos/radio-rap-brasil.png?v=41c55b90d5e1",
    "note": null,
    "health": {
     "status": "ok",
     "consecutiveFailures": 0,
     "logo": "ok",
-    "checkedAt": "2026-11-30T03:11:27Z",
+    "checkedAt": "2026-11-30T04:42:25Z",
     "nightly": false
    }
   },
@@ -1035,13 +1035,13 @@
    "country": "BR",
    "genre": "Hip-hop",
    "streamURL": "https://stream.soulone.com.br/listen/soulone/externo",
-   "logoURL": "https://kaansibay.github.io/radio-catalogue/logos/soul-one.png",
+   "logoURL": "https://kaansibay.github.io/radio-catalogue/logos/soul-one.png?v=bb2f02e0c700",
    "note": null,
    "health": {
     "status": "ok",
     "consecutiveFailures": 0,
     "logo": "ok",
-    "checkedAt": "2026-11-30T03:11:27Z",
+    "checkedAt": "2026-11-30T04:42:25Z",
     "nightly": false
    }
   },
@@ -1051,13 +1051,13 @@
    "country": "MX",
    "genre": "Regional Mexican",
    "streamURL": "https://playerservices.streamtheworld.com/api/livestream-redirect/XERCFM_SC",
-   "logoURL": "https://kaansibay.github.io/radio-catalogue/logos/la-mejor.png",
+   "logoURL": "https://kaansibay.github.io/radio-catalogue/logos/la-mejor.png?v=c5b43c4fb2ef",
    "note": null,
    "health": {
     "status": "ok",
     "consecutiveFailures": 0,
     "logo": "ok",
-    "checkedAt": "2026-11-30T03:11:27Z",
+    "checkedAt": "2026-11-30T04:42:25Z",
     "nightly": false
    }
   },
@@ -1067,13 +1067,13 @@
    "country": "MX",
    "genre": "Grupera",
    "streamURL": "https://playerservices.streamtheworld.com/api/livestream-redirect/KEBUENA_SC",
-   "logoURL": "https://kaansibay.github.io/radio-catalogue/logos/la-ke-buena.png",
+   "logoURL": "https://kaansibay.github.io/radio-catalogue/logos/la-ke-buena.png?v=c55903a26dfa",
    "note": null,
    "health": {
     "status": "ok",
     "consecutiveFailures": 0,
     "logo": "ok",
-    "checkedAt": "2026-11-30T03:11:27Z",
+    "checkedAt": "2026-11-30T04:42:25Z",
     "nightly": false
    }
   },
@@ -1083,13 +1083,13 @@
    "country": "MX",
    "genre": "Regional Mexican",
    "streamURL": "https://playerservices.streamtheworld.com/api/livestream-redirect/XEQR_FMAAC.aac",
-   "logoURL": "https://kaansibay.github.io/radio-catalogue/logos/la-z.png",
+   "logoURL": "https://kaansibay.github.io/radio-catalogue/logos/la-z.png?v=d8fe11d06bc9",
    "note": null,
    "health": {
     "status": "ok",
     "consecutiveFailures": 0,
     "logo": "ok",
-    "checkedAt": "2026-11-30T03:11:27Z",
+    "checkedAt": "2026-11-30T04:42:25Z",
     "nightly": false
    }
   },
@@ -1099,13 +1099,13 @@
    "country": "MX",
    "genre": "Pop",
    "streamURL": "https://playerservices.streamtheworld.com/api/livestream-redirect/XHEXA_SC",
-   "logoURL": "https://kaansibay.github.io/radio-catalogue/logos/exa-fm.png",
+   "logoURL": "https://kaansibay.github.io/radio-catalogue/logos/exa-fm.png?v=972848b7c1c4",
    "note": null,
    "health": {
     "status": "ok",
     "consecutiveFailures": 0,
     "logo": "ok",
-    "checkedAt": "2026-11-30T03:11:27Z",
+    "checkedAt": "2026-11-30T04:42:25Z",
     "nightly": false
    }
   },
@@ -1115,13 +1115,13 @@
    "country": "MX",
    "genre": "Pop",
    "streamURL": "https://playerservices.streamtheworld.com/api/livestream-redirect/LOS40_MEXICO_SC",
-   "logoURL": "https://kaansibay.github.io/radio-catalogue/logos/los40-mexico.png",
+   "logoURL": "https://kaansibay.github.io/radio-catalogue/logos/los40-mexico.png?v=6633370fe5cf",
    "note": null,
    "health": {
     "status": "ok",
     "consecutiveFailures": 0,
     "logo": "ok",
-    "checkedAt": "2026-11-30T03:11:27Z",
+    "checkedAt": "2026-11-30T04:42:25Z",
     "nightly": false
    }
   },
@@ -1131,13 +1131,13 @@
    "country": "MX",
    "genre": "Ballads",
    "streamURL": "https://playerservices.streamtheworld.com/api/livestream-redirect/XEFRAMAAC.aac",
-   "logoURL": "https://kaansibay.github.io/radio-catalogue/logos/radio-felicidad.png",
+   "logoURL": "https://kaansibay.github.io/radio-catalogue/logos/radio-felicidad.png?v=29e989ae2a89",
    "note": null,
    "health": {
     "status": "ok",
     "consecutiveFailures": 0,
     "logo": "ok",
-    "checkedAt": "2026-11-30T03:11:27Z",
+    "checkedAt": "2026-11-30T04:42:25Z",
     "nightly": false
    }
   },
@@ -1147,13 +1147,13 @@
    "country": "MX",
    "genre": "Grupera",
    "streamURL": "https://playerservices.streamtheworld.com/api/livestream-redirect/XELAMAAC.aac",
-   "logoURL": "https://kaansibay.github.io/radio-catalogue/logos/la-comadre.png",
+   "logoURL": "https://kaansibay.github.io/radio-catalogue/logos/la-comadre.png?v=2012debb6f39",
    "note": null,
    "health": {
     "status": "ok",
     "consecutiveFailures": 0,
     "logo": "ok",
-    "checkedAt": "2026-11-30T03:11:27Z",
+    "checkedAt": "2026-11-30T04:42:25Z",
     "nightly": false
    }
   },
@@ -1163,13 +1163,13 @@
    "country": "MX",
    "genre": "Hip-hop",
    "streamURL": "https://stream.radio.co/s938b68214/listen",
-   "logoURL": "https://kaansibay.github.io/radio-catalogue/logos/chilango-radio.png",
+   "logoURL": "https://kaansibay.github.io/radio-catalogue/logos/chilango-radio.png?v=87cbb63b0950",
    "note": null,
    "health": {
     "status": "ok",
     "consecutiveFailures": 0,
     "logo": "ok",
-    "checkedAt": "2026-11-30T03:11:27Z",
+    "checkedAt": "2026-11-30T04:42:25Z",
     "nightly": false
    }
   },
@@ -1179,13 +1179,13 @@
    "country": "MX",
    "genre": "Hip-hop",
    "streamURL": "https://miledmusic9-cybertec.radioca.st/stream",
-   "logoURL": "https://kaansibay.github.io/radio-catalogue/logos/miled-music-hip-hop.png",
+   "logoURL": "https://kaansibay.github.io/radio-catalogue/logos/miled-music-hip-hop.png?v=d5d4877d4352",
    "note": null,
    "health": {
     "status": "ok",
     "consecutiveFailures": 0,
     "logo": "ok",
-    "checkedAt": "2026-11-30T03:11:27Z",
+    "checkedAt": "2026-11-30T04:42:25Z",
     "nightly": false
    }
   },
@@ -1195,13 +1195,13 @@
    "country": "MX",
    "genre": "Alternative",
    "streamURL": "https://noasrv.caster.fm:10182/stream",
-   "logoURL": "https://kaansibay.github.io/radio-catalogue/logos/ibero-90-9.png",
+   "logoURL": "https://kaansibay.github.io/radio-catalogue/logos/ibero-90-9.png?v=ef858da6d916",
    "note": null,
    "health": {
     "status": "ok",
     "consecutiveFailures": 0,
     "logo": "ok",
-    "checkedAt": "2026-11-30T03:11:27Z",
+    "checkedAt": "2026-11-30T04:42:25Z",
     "nightly": false
    }
   }
