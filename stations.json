@@ -1,7 +1,7 @@
 {
  "schemaVersion": 1,
- "version": "2026-11-30T01:39:16Z",
- "generatedAt": "2026-11-30T01:39:16Z",
+ "version": "2026-11-30T03:11:27Z",
+ "generatedAt": "2026-11-30T03:11:27Z",
  "stations": [
   {
    "id": "bbc-radio-1",
@@ -15,7 +15,7 @@
     "status": "ok",
     "consecutiveFailures": 0,
     "logo": "ok",
-    "checkedAt": "2026-11-30T01:39:16Z",
+    "checkedAt": "2026-11-30T03:11:27Z",
     "nightly": false
    }
   },
@@ -31,7 +31,7 @@
     "status": "ok",
     "consecutiveFailures": 0,
     "logo": "ok",
-    "checkedAt": "2026-11-30T01:39:16Z",
+    "checkedAt": "2026-11-30T03:11:27Z",
     "nightly": false
    }
   },
@@ -47,7 +47,7 @@
     "status": "ok",
     "consecutiveFailures": 0,
     "logo": "ok",
-    "checkedAt": "2026-11-30T01:39:16Z",
+    "checkedAt": "2026-11-30T03:11:27Z",
     "nightly": false
    }
   },
@@ -63,7 +63,7 @@
     "status": "warn",
     "consecutiveFailures": 1,
     "logo": "ok",
-    "checkedAt": "2026-11-30T01:39:16Z",
+    "checkedAt": "2026-11-30T03:11:27Z",
     "nightly": false
    }
   },
@@ -79,7 +79,7 @@
     "status": "ok",
     "consecutiveFailures": 0,
     "logo": "ok",
-    "checkedAt": "2026-11-30T01:39:16Z",
+    "checkedAt": "2026-11-30T03:11:27Z",
     "nightly": false
    }
   },
@@ -95,7 +95,7 @@
     "status": "ok",
     "consecutiveFailures": 0,
     "logo": "ok",
-    "checkedAt": "2026-11-30T01:39:16Z",
+    "checkedAt": "2026-11-30T03:11:27Z",
     "nightly": false
    }
   },
@@ -111,7 +111,7 @@
     "status": "ok",
     "consecutiveFailures": 0,
     "logo": "ok",
-    "checkedAt": "2026-11-30T01:39:16Z",
+    "checkedAt": "2026-11-30T03:11:27Z",
     "nightly": false
    }
   },
@@ -127,7 +127,7 @@
     "status": "ok",
     "consecutiveFailures": 0,
     "logo": "ok",
-    "checkedAt": "2026-11-30T01:39:16Z",
+    "checkedAt": "2026-11-30T03:11:27Z",
     "nightly": false
    }
   },
@@ -143,7 +143,7 @@
     "status": "ok",
     "consecutiveFailures": 0,
     "logo": "ok",
-    "checkedAt": "2026-11-30T01:39:16Z",
+    "checkedAt": "2026-11-30T03:11:27Z",
     "nightly": false
    }
   },
@@ -159,7 +159,7 @@
     "status": "ok",
     "consecutiveFailures": 0,
     "logo": "ok",
-    "checkedAt": "2026-11-30T01:39:16Z",
+    "checkedAt": "2026-11-30T03:11:27Z",
     "nightly": false
    }
   },
@@ -175,7 +175,7 @@
     "status": "ok",
     "consecutiveFailures": 0,
     "logo": "ok",
-    "checkedAt": "2026-11-30T01:39:16Z",
+    "checkedAt": "2026-11-30T03:11:27Z",
     "nightly": false
    }
   },
@@ -191,7 +191,7 @@
     "status": "ok",
     "consecutiveFailures": 0,
     "logo": "ok",
-    "checkedAt": "2026-11-30T01:39:16Z",
+    "checkedAt": "2026-11-30T03:11:27Z",
     "nightly": false
    }
   },
@@ -207,7 +207,7 @@
     "status": "ok",
     "consecutiveFailures": 0,
     "logo": "ok",
-    "checkedAt": "2026-11-30T01:39:16Z",
+    "checkedAt": "2026-11-30T03:11:27Z",
     "nightly": false
    }
   },
@@ -223,7 +223,7 @@
     "status": "ok",
     "consecutiveFailures": 0,
     "logo": "ok",
-    "checkedAt": "2026-11-30T01:39:16Z",
+    "checkedAt": "2026-11-30T03:11:27Z",
     "nightly": false
    }
   },
@@ -239,7 +239,7 @@
     "status": "ok",
     "consecutiveFailures": 0,
     "logo": "ok",
-    "checkedAt": "2026-11-30T01:39:16Z",
+    "checkedAt": "2026-11-30T03:11:27Z",
     "nightly": false
    }
   },
@@ -255,7 +255,7 @@
     "status": "ok",
     "consecutiveFailures": 0,
     "logo": "ok",
-    "checkedAt": "2026-11-30T01:39:16Z",
+    "checkedAt": "2026-11-30T03:11:27Z",
     "nightly": false
    }
   },
@@ -271,7 +271,7 @@
     "status": "ok",
     "consecutiveFailures": 0,
     "logo": "ok",
-    "checkedAt": "2026-11-30T01:39:16Z",
+    "checkedAt": "2026-11-30T03:11:27Z",
     "nightly": false
    }
   },
@@ -287,7 +287,7 @@
     "status": "ok",
     "consecutiveFailures": 0,
     "logo": "ok",
-    "checkedAt": "2026-11-30T01:39:16Z",
+    "checkedAt": "2026-11-30T03:11:27Z",
     "nightly": false
    }
   },
@@ -303,7 +303,7 @@
     "status": "ok",
     "consecutiveFailures": 0,
     "logo": "ok",
-    "checkedAt": "2026-11-30T01:39:16Z",
+    "checkedAt": "2026-11-30T03:11:27Z",
     "nightly": false
    }
   },
@@ -319,7 +319,7 @@
     "status": "ok",
     "consecutiveFailures": 0,
     "logo": "ok",
-    "checkedAt": "2026-11-30T01:39:16Z",
+    "checkedAt": "2026-11-30T03:11:27Z",
     "nightly": false
    }
   },
@@ -335,7 +335,7 @@
     "status": "ok",
     "consecutiveFailures": 0,
     "logo": "ok",
-    "checkedAt": "2026-11-30T01:39:16Z",
+    "checkedAt": "2026-11-30T03:11:27Z",
     "nightly": false
    }
   },
@@ -351,7 +351,7 @@
     "status": "ok",
     "consecutiveFailures": 0,
     "logo": "ok",
-    "checkedAt": "2026-11-30T01:39:16Z",
+    "checkedAt": "2026-11-30T03:11:27Z",
     "nightly": false
    }
   },
@@ -367,7 +367,7 @@
     "status": "ok",
     "consecutiveFailures": 0,
     "logo": "ok",
-    "checkedAt": "2026-11-30T01:39:16Z",
+    "checkedAt": "2026-11-30T03:11:27Z",
     "nightly": false
    }
   },
@@ -383,7 +383,7 @@
     "status": "ok",
     "consecutiveFailures": 0,
     "logo": "ok",
-    "checkedAt": "2026-11-30T01:39:16Z",
+    "checkedAt": "2026-11-30T03:11:27Z",
     "nightly": false
    }
   },
@@ -399,7 +399,7 @@
     "status": "ok",
     "consecutiveFailures": 0,
     "logo": "ok",
-    "checkedAt": "2026-11-30T01:39:16Z",
+    "checkedAt": "2026-11-30T03:11:27Z",
     "nightly": false
    }
   },
@@ -415,7 +415,7 @@
     "status": "ok",
     "consecutiveFailures": 0,
     "logo": "ok",
-    "checkedAt": "2026-11-30T01:39:16Z",
+    "checkedAt": "2026-11-30T03:11:27Z",
     "nightly": false
    }
   },
@@ -431,7 +431,7 @@
     "status": "ok",
     "consecutiveFailures": 0,
     "logo": "ok",
-    "checkedAt": "2026-11-30T01:39:16Z",
+    "checkedAt": "2026-11-30T03:11:27Z",
     "nightly": false
    }
   },
@@ -447,7 +447,7 @@
     "status": "ok",
     "consecutiveFailures": 0,
     "logo": "ok",
-    "checkedAt": "2026-11-30T01:39:16Z",
+    "checkedAt": "2026-11-30T03:11:27Z",
     "nightly": false
    }
   },
@@ -463,7 +463,7 @@
     "status": "ok",
     "consecutiveFailures": 0,
     "logo": "ok",
-    "checkedAt": "2026-11-30T01:39:16Z",
+    "checkedAt": "2026-11-30T03:11:27Z",
     "nightly": false
    }
   },
@@ -479,7 +479,55 @@
     "status": "warn",
     "consecutiveFailures": 1,
     "logo": "ok",
-    "checkedAt": "2026-11-30T01:39:16Z",
+    "checkedAt": "2026-11-30T03:11:27Z",
+    "nightly": false
+   }
+  },
+  {
+   "id": "los40-urban",
+   "name": "LOS40 Urban",
+   "country": "ES",
+   "genre": "Urbano",
+   "streamURL": "https://playerservices.streamtheworld.com/api/livestream-redirect/LOS40_URBAN.mp3",
+   "logoURL": "https://kaansibay.github.io/radio-catalogue/logos/los40-urban.png",
+   "note": null,
+   "health": {
+    "status": "ok",
+    "consecutiveFailures": 0,
+    "logo": "broken",
+    "checkedAt": "2026-11-30T03:11:27Z",
+    "nightly": false
+   }
+  },
+  {
+   "id": "flaix-fm",
+   "name": "Flaix FM",
+   "country": "ES",
+   "genre": "Urbano",
+   "streamURL": "https://stream.flaixfm.cat/icecast",
+   "logoURL": "https://kaansibay.github.io/radio-catalogue/logos/flaix-fm.png",
+   "note": "Redirects to a tokenised CDN URL: keep this one",
+   "health": {
+    "status": "ok",
+    "consecutiveFailures": 0,
+    "logo": "broken",
+    "checkedAt": "2026-11-30T03:11:27Z",
+    "nightly": false
+   }
+  },
+  {
+   "id": "radio-flow",
+   "name": "Radio Flow Santander",
+   "country": "ES",
+   "genre": "Rap",
+   "streamURL": "https://topradio.uno:8018/live",
+   "logoURL": "https://kaansibay.github.io/radio-catalogue/logos/radio-flow.png",
+   "note": "No now-playing titles",
+   "health": {
+    "status": "ok",
+    "consecutiveFailures": 0,
+    "logo": "broken",
+    "checkedAt": "2026-11-30T03:11:27Z",
     "nightly": false
    }
   },
@@ -495,7 +543,7 @@
     "status": "ok",
     "consecutiveFailures": 0,
     "logo": "ok",
-    "checkedAt": "2026-11-30T01:39:16Z",
+    "checkedAt": "2026-11-30T03:11:27Z",
     "nightly": false
    }
   },
@@ -511,7 +559,7 @@
     "status": "ok",
     "consecutiveFailures": 0,
     "logo": "ok",
-    "checkedAt": "2026-11-30T01:39:16Z",
+    "checkedAt": "2026-11-30T03:11:27Z",
     "nightly": false
    }
   },
@@ -527,7 +575,7 @@
     "status": "ok",
     "consecutiveFailures": 0,
     "logo": "ok",
-    "checkedAt": "2026-11-30T01:39:16Z",
+    "checkedAt": "2026-11-30T03:11:27Z",
     "nightly": false
    }
   },
@@ -543,7 +591,7 @@
     "status": "ok",
     "consecutiveFailures": 0,
     "logo": "ok",
-    "checkedAt": "2026-11-30T01:39:16Z",
+    "checkedAt": "2026-11-30T03:11:27Z",
     "nightly": false
    }
   },
@@ -559,7 +607,7 @@
     "status": "ok",
     "consecutiveFailures": 0,
     "logo": "ok",
-    "checkedAt": "2026-11-30T01:39:16Z",
+    "checkedAt": "2026-11-30T03:11:27Z",
     "nightly": false
    }
   },
@@ -575,7 +623,7 @@
     "status": "ok",
     "consecutiveFailures": 0,
     "logo": "ok",
-    "checkedAt": "2026-11-30T01:39:16Z",
+    "checkedAt": "2026-11-30T03:11:27Z",
     "nightly": false
    }
   },
@@ -591,7 +639,7 @@
     "status": "ok",
     "consecutiveFailures": 0,
     "logo": "ok",
-    "checkedAt": "2026-11-30T01:39:16Z",
+    "checkedAt": "2026-11-30T03:11:27Z",
     "nightly": false
    }
   },
@@ -607,7 +655,7 @@
     "status": "ok",
     "consecutiveFailures": 0,
     "logo": "ok",
-    "checkedAt": "2026-11-30T01:39:16Z",
+    "checkedAt": "2026-11-30T03:11:27Z",
     "nightly": false
    }
   },
@@ -623,7 +671,7 @@
     "status": "ok",
     "consecutiveFailures": 0,
     "logo": "ok",
-    "checkedAt": "2026-11-30T01:39:16Z",
+    "checkedAt": "2026-11-30T03:11:27Z",
     "nightly": false
    }
   },
@@ -639,7 +687,7 @@
     "status": "ok",
     "consecutiveFailures": 0,
     "logo": "ok",
-    "checkedAt": "2026-11-30T01:39:16Z",
+    "checkedAt": "2026-11-30T03:11:27Z",
     "nightly": false
    }
   },
@@ -655,7 +703,7 @@
     "status": "ok",
     "consecutiveFailures": 0,
     "logo": "ok",
-    "checkedAt": "2026-11-30T01:39:16Z",
+    "checkedAt": "2026-11-30T03:11:27Z",
     "nightly": false
    }
   },
@@ -671,7 +719,7 @@
     "status": "ok",
     "consecutiveFailures": 0,
     "logo": "ok",
-    "checkedAt": "2026-11-30T01:39:16Z",
+    "checkedAt": "2026-11-30T03:11:27Z",
     "nightly": false
    }
   },
@@ -687,7 +735,7 @@
     "status": "ok",
     "consecutiveFailures": 0,
     "logo": "ok",
-    "checkedAt": "2026-11-30T01:39:16Z",
+    "checkedAt": "2026-11-30T03:11:27Z",
     "nightly": false
    }
   },
@@ -703,7 +751,7 @@
     "status": "ok",
     "consecutiveFailures": 0,
     "logo": "ok",
-    "checkedAt": "2026-11-30T01:39:16Z",
+    "checkedAt": "2026-11-30T03:11:27Z",
     "nightly": false
    }
   },
@@ -719,7 +767,7 @@
     "status": "ok",
     "consecutiveFailures": 0,
     "logo": "ok",
-    "checkedAt": "2026-11-30T01:39:16Z",
+    "checkedAt": "2026-11-30T03:11:27Z",
     "nightly": false
    }
   },
@@ -735,7 +783,7 @@
     "status": "ok",
     "consecutiveFailures": 0,
     "logo": "ok",
-    "checkedAt": "2026-11-30T01:39:16Z",
+    "checkedAt": "2026-11-30T03:11:27Z",
     "nightly": false
    }
   },
@@ -751,7 +799,7 @@
     "status": "ok",
     "consecutiveFailures": 0,
     "logo": "ok",
-    "checkedAt": "2026-11-30T01:39:16Z",
+    "checkedAt": "2026-11-30T03:11:27Z",
     "nightly": false
    }
   },
@@ -767,7 +815,7 @@
     "status": "ok",
     "consecutiveFailures": 0,
     "logo": "ok",
-    "checkedAt": "2026-11-30T01:39:16Z",
+    "checkedAt": "2026-11-30T03:11:27Z",
     "nightly": false
    }
   },
@@ -783,7 +831,7 @@
     "status": "ok",
     "consecutiveFailures": 0,
     "logo": "ok",
-    "checkedAt": "2026-11-30T01:39:16Z",
+    "checkedAt": "2026-11-30T03:11:27Z",
     "nightly": false
    }
   },
@@ -799,7 +847,7 @@
     "status": "ok",
     "consecutiveFailures": 0,
     "logo": "ok",
-    "checkedAt": "2026-11-30T01:39:16Z",
+    "checkedAt": "2026-11-30T03:11:27Z",
     "nightly": false
    }
   },
@@ -815,7 +863,7 @@
     "status": "ok",
     "consecutiveFailures": 0,
     "logo": "ok",
-    "checkedAt": "2026-11-30T01:39:16Z",
+    "checkedAt": "2026-11-30T03:11:27Z",
     "nightly": false
    }
   },
@@ -832,7 +880,7 @@
     "status": "ok",
     "consecutiveFailures": 0,
     "logo": "generated",
-    "checkedAt": "2026-11-30T01:39:16Z",
+    "checkedAt": "2026-11-30T03:11:27Z",
     "nightly": false
    }
   },
@@ -849,7 +897,7 @@
     "status": "ok",
     "consecutiveFailures": 0,
     "logo": "generated",
-    "checkedAt": "2026-11-30T01:39:16Z",
+    "checkedAt": "2026-11-30T03:11:27Z",
     "nightly": false
    }
   },
@@ -865,7 +913,7 @@
     "status": "ok",
     "consecutiveFailures": 0,
     "logo": "ok",
-    "checkedAt": "2026-11-30T01:39:16Z",
+    "checkedAt": "2026-11-30T03:11:27Z",
     "nightly": false
    }
   },
@@ -881,7 +929,7 @@
     "status": "ok",
     "consecutiveFailures": 0,
     "logo": "ok",
-    "checkedAt": "2026-11-30T01:39:16Z",
+    "checkedAt": "2026-11-30T03:11:27Z",
     "nightly": false
    }
   },
@@ -897,7 +945,7 @@
     "status": "ok",
     "consecutiveFailures": 0,
     "logo": "ok",
-    "checkedAt": "2026-11-30T01:39:16Z",
+    "checkedAt": "2026-11-30T03:11:27Z",
     "nightly": false
    }
   },
@@ -913,7 +961,7 @@
     "status": "ok",
     "consecutiveFailures": 0,
     "logo": "ok",
-    "checkedAt": "2026-11-30T01:39:16Z",
+    "checkedAt": "2026-11-30T03:11:27Z",
     "nightly": false
    }
   },
@@ -929,7 +977,7 @@
     "status": "ok",
     "consecutiveFailures": 0,
     "logo": "ok",
-    "checkedAt": "2026-11-30T01:39:16Z",
+    "checkedAt": "2026-11-30T03:11:27Z",
     "nightly": false
    }
   },
@@ -945,7 +993,7 @@
     "status": "ok",
     "consecutiveFailures": 0,
     "logo": "ok",
-    "checkedAt": "2026-11-30T01:39:16Z",
+    "checkedAt": "2026-11-30T03:11:27Z",
     "nightly": false
    }
   },
@@ -961,7 +1009,7 @@
     "status": "ok",
     "consecutiveFailures": 0,
     "logo": "ok",
-    "checkedAt": "2026-11-30T01:39:16Z",
+    "checkedAt": "2026-11-30T03:11:27Z",
     "nightly": false
    }
   },
@@ -977,7 +1025,7 @@
     "status": "ok",
     "consecutiveFailures": 0,
     "logo": "ok",
-    "checkedAt": "2026-11-30T01:39:16Z",
+    "checkedAt": "2026-11-30T03:11:27Z",
     "nightly": false
    }
   },
@@ -993,7 +1041,7 @@
     "status": "ok",
     "consecutiveFailures": 0,
     "logo": "ok",
-    "checkedAt": "2026-11-30T01:39:16Z",
+    "checkedAt": "2026-11-30T03:11:27Z",
     "nightly": false
    }
   },
@@ -1009,7 +1057,7 @@
     "status": "ok",
     "consecutiveFailures": 0,
     "logo": "ok",
-    "checkedAt": "2026-11-30T01:39:16Z",
+    "checkedAt": "2026-11-30T03:11:27Z",
     "nightly": false
    }
   },
@@ -1025,7 +1073,7 @@
     "status": "ok",
     "consecutiveFailures": 0,
     "logo": "ok",
-    "checkedAt": "2026-11-30T01:39:16Z",
+    "checkedAt": "2026-11-30T03:11:27Z",
     "nightly": false
    }
   },
@@ -1041,7 +1089,7 @@
     "status": "ok",
     "consecutiveFailures": 0,
     "logo": "ok",
-    "checkedAt": "2026-11-30T01:39:16Z",
+    "checkedAt": "2026-11-30T03:11:27Z",
     "nightly": false
    }
   },
@@ -1057,7 +1105,7 @@
     "status": "ok",
     "consecutiveFailures": 0,
     "logo": "ok",
-    "checkedAt": "2026-11-30T01:39:16Z",
+    "checkedAt": "2026-11-30T03:11:27Z",
     "nightly": false
    }
   },
@@ -1073,7 +1121,7 @@
     "status": "ok",
     "consecutiveFailures": 0,
     "logo": "ok",
-    "checkedAt": "2026-11-30T01:39:16Z",
+    "checkedAt": "2026-11-30T03:11:27Z",
     "nightly": false
    }
   },
@@ -1089,7 +1137,7 @@
     "status": "ok",
     "consecutiveFailures": 0,
     "logo": "ok",
-    "checkedAt": "2026-11-30T01:39:16Z",
+    "checkedAt": "2026-11-30T03:11:27Z",
     "nightly": false
    }
   },
@@ -1105,7 +1153,7 @@
     "status": "ok",
     "consecutiveFailures": 0,
     "logo": "ok",
-    "checkedAt": "2026-11-30T01:39:16Z",
+    "checkedAt": "2026-11-30T03:11:27Z",
     "nightly": false
    }
   },
@@ -1121,7 +1169,7 @@
     "status": "ok",
     "consecutiveFailures": 0,
     "logo": "ok",
-    "checkedAt": "2026-11-30T01:39:16Z",
+    "checkedAt": "2026-11-30T03:11:27Z",
     "nightly": false
    }
   },
@@ -1137,7 +1185,7 @@
     "status": "ok",
     "consecutiveFailures": 0,
     "logo": "ok",
-    "checkedAt": "2026-11-30T01:39:16Z",
+    "checkedAt": "2026-11-30T03:11:27Z",
     "nightly": false
    }
   },
@@ -1153,7 +1201,7 @@
     "status": "ok",
     "consecutiveFailures": 0,
     "logo": "ok",
-    "checkedAt": "2026-11-30T01:39:16Z",
+    "checkedAt": "2026-11-30T03:11:27Z",
     "nightly": false
    }
   }
