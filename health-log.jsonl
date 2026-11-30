@@ -9,3 +9,43 @@
 {"time": "2026-11-29T11:07:54Z", "id": "radio-paradise", "name": "Radio Paradise", "event": "back", "reason": "new rule: hidden only after 3 failed nights; counter starts at 0", "consecutiveFailures": 0, "nightly": false, "backfilled": true}
 {"time": "2026-11-29T11:07:54Z", "id": "rne-radio-3", "name": "RNE Radio 3", "event": "back", "reason": "new rule: hidden only after 3 failed nights; counter starts at 0", "consecutiveFailures": 0, "nightly": false, "backfilled": true}
 {"time": "2026-11-29T22:53:52Z", "id": "radio-paradise", "name": "Radio Paradise", "event": "warn cleared", "reason": "passed", "consecutiveFailures": 0, "nightly": false}
+{"time": "2026-11-30T01:39:16Z", "id": "nostalgie", "name": "Nostalgie", "event": "logo fixed", "reason": "logo loads", "consecutiveFailures": 0, "nightly": false}
+{"time": "2026-11-30T01:39:16Z", "id": "cherie-fm", "name": "Chérie FM", "event": "logo fixed", "reason": "logo loads", "consecutiveFailures": 0, "nightly": false}
+{"time": "2026-11-30T01:39:16Z", "id": "rfm", "name": "RFM", "event": "logo fixed", "reason": "logo loads", "consecutiveFailures": 0, "nightly": false}
+{"time": "2026-11-30T01:39:16Z", "id": "fip", "name": "FIP", "event": "logo fixed", "reason": "logo loads", "consecutiveFailures": 0, "nightly": false}
+{"time": "2026-11-30T01:39:16Z", "id": "nrj", "name": "NRJ", "event": "logo fixed", "reason": "logo loads", "consecutiveFailures": 0, "nightly": false}
+{"time": "2026-11-30T01:39:16Z", "id": "radio-nova", "name": "Radio Nova", "event": "logo fixed", "reason": "logo loads", "consecutiveFailures": 0, "nightly": false}
+{"time": "2026-11-30T01:39:16Z", "id": "chante-france", "name": "Chante France", "event": "logo fixed", "reason": "logo loads", "consecutiveFailures": 0, "nightly": false}
+{"time": "2026-11-30T01:39:16Z", "id": "skyrock", "name": "Skyrock", "event": "logo fixed", "reason": "logo loads", "consecutiveFailures": 0, "nightly": false}
+{"time": "2026-11-30T01:39:16Z", "id": "mouv", "name": "Mouv'", "event": "logo fixed", "reason": "logo loads", "consecutiveFailures": 0, "nightly": false}
+{"time": "2026-11-30T01:39:16Z", "id": "generations", "name": "Generations", "event": "logo fixed", "reason": "logo loads", "consecutiveFailures": 0, "nightly": false}
+{"time": "2026-11-30T01:39:16Z", "id": "rtl-102-5", "name": "RTL 102.5", "event": "logo fixed", "reason": "logo loads", "consecutiveFailures": 0, "nightly": false}
+{"time": "2026-11-30T01:39:16Z", "id": "radio-italia", "name": "Radio Italia", "event": "logo fixed", "reason": "logo loads", "consecutiveFailures": 0, "nightly": false}
+{"time": "2026-11-30T01:39:16Z", "id": "rds", "name": "RDS", "event": "logo fixed", "reason": "logo loads", "consecutiveFailures": 0, "nightly": false}
+{"time": "2026-11-30T01:39:16Z", "id": "rai-radio-2", "name": "Rai Radio 2", "event": "logo fixed", "reason": "logo loads", "consecutiveFailures": 0, "nightly": false}
+{"time": "2026-11-30T01:39:16Z", "id": "radio-kiss-kiss", "name": "Radio Kiss Kiss", "event": "logo fixed", "reason": "logo loads", "consecutiveFailures": 0, "nightly": false}
+{"time": "2026-11-30T01:39:16Z", "id": "radio-subasio", "name": "Radio Subasio", "event": "logo fixed", "reason": "logo loads", "consecutiveFailures": 0, "nightly": false}
+{"time": "2026-11-30T01:39:16Z", "id": "radio-bruno", "name": "Radio Bruno", "event": "logo fixed", "reason": "logo loads", "consecutiveFailures": 0, "nightly": false}
+{"time": "2026-11-30T01:39:16Z", "id": "105-rap-italia", "name": "Radio 105 Rap Italia", "event": "logo fixed", "reason": "logo loads", "consecutiveFailures": 0, "nightly": false}
+{"time": "2026-11-30T01:39:16Z", "id": "deejay-one-two-one-two", "name": "Deejay One Two One Two", "event": "logo fixed", "reason": "logo loads", "consecutiveFailures": 0, "nightly": false}
+{"time": "2026-11-30T01:39:16Z", "id": "105-hiphop-rnb", "name": "Radio 105 HipHop & RnB", "event": "logo fixed", "reason": "logo loads", "consecutiveFailures": 0, "nightly": false}
+{"time": "2026-11-30T01:39:16Z", "id": "nova-brasil-fm", "name": "Nova Brasil FM", "event": "logo fixed", "reason": "logo loads", "consecutiveFailures": 0, "nightly": false}
+{"time": "2026-11-30T01:39:16Z", "id": "hunter-fm-pagode", "name": "Hunter.FM Pagode", "event": "logo fixed", "reason": "logo loads", "consecutiveFailures": 0, "nightly": false}
+{"time": "2026-11-30T01:39:16Z", "id": "alpha-fm-mpb", "name": "Alpha FM MPB", "event": "logo fixed", "reason": "logo loads", "consecutiveFailures": 0, "nightly": false}
+{"time": "2026-11-30T01:39:16Z", "id": "fm-o-dia", "name": "FM O Dia", "event": "logo fixed", "reason": "logo loads", "consecutiveFailures": 0, "nightly": false}
+{"time": "2026-11-30T01:39:16Z", "id": "massa-fm", "name": "Massa FM", "event": "logo fixed", "reason": "logo loads", "consecutiveFailures": 0, "nightly": false}
+{"time": "2026-11-30T01:39:16Z", "id": "radio-liberdade", "name": "Rádio Liberdade", "event": "logo fixed", "reason": "logo loads", "consecutiveFailures": 0, "nightly": false}
+{"time": "2026-11-30T01:39:16Z", "id": "hunter-fm-sertanejo", "name": "Hunter.FM Sertanejo", "event": "logo fixed", "reason": "logo loads", "consecutiveFailures": 0, "nightly": false}
+{"time": "2026-11-30T01:39:16Z", "id": "105-fm", "name": "105 FM", "event": "logo fixed", "reason": "logo loads", "consecutiveFailures": 0, "nightly": false}
+{"time": "2026-11-30T01:39:16Z", "id": "radio-rap-brasil", "name": "Rádio Rap Brasil", "event": "logo fixed", "reason": "logo loads", "consecutiveFailures": 0, "nightly": false}
+{"time": "2026-11-30T01:39:16Z", "id": "soul-one", "name": "Soul One", "event": "logo fixed", "reason": "logo loads", "consecutiveFailures": 0, "nightly": false}
+{"time": "2026-11-30T01:39:16Z", "id": "la-mejor", "name": "La Mejor", "event": "logo fixed", "reason": "logo loads", "consecutiveFailures": 0, "nightly": false}
+{"time": "2026-11-30T01:39:16Z", "id": "la-ke-buena", "name": "La Ke Buena", "event": "logo fixed", "reason": "logo loads", "consecutiveFailures": 0, "nightly": false}
+{"time": "2026-11-30T01:39:16Z", "id": "la-z", "name": "La Z", "event": "logo fixed", "reason": "logo loads", "consecutiveFailures": 0, "nightly": false}
+{"time": "2026-11-30T01:39:16Z", "id": "exa-fm", "name": "Exa FM", "event": "logo fixed", "reason": "logo loads", "consecutiveFailures": 0, "nightly": false}
+{"time": "2026-11-30T01:39:16Z", "id": "los40-mexico", "name": "Los 40 México", "event": "logo fixed", "reason": "logo loads", "consecutiveFailures": 0, "nightly": false}
+{"time": "2026-11-30T01:39:16Z", "id": "radio-felicidad", "name": "Radio Felicidad", "event": "logo fixed", "reason": "logo loads", "consecutiveFailures": 0, "nightly": false}
+{"time": "2026-11-30T01:39:16Z", "id": "la-comadre", "name": "La Comadre", "event": "logo fixed", "reason": "logo loads", "consecutiveFailures": 0, "nightly": false}
+{"time": "2026-11-30T01:39:16Z", "id": "chilango-radio", "name": "Chilango Radio", "event": "logo fixed", "reason": "logo loads", "consecutiveFailures": 0, "nightly": false}
+{"time": "2026-11-30T01:39:16Z", "id": "miled-music-hip-hop", "name": "Miled Music Hip-Hop", "event": "logo fixed", "reason": "logo loads", "consecutiveFailures": 0, "nightly": false}
+{"time": "2026-11-30T01:39:16Z", "id": "ibero-90-9", "name": "Ibero 90.9", "event": "logo fixed", "reason": "logo loads", "consecutiveFailures": 0, "nightly": false}
