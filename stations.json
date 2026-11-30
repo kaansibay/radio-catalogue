@@ -1,7 +1,7 @@
 {
  "schemaVersion": 1,
- "version": "2026-11-30T09:46:36Z",
- "generatedAt": "2026-11-30T09:46:36Z",
+ "version": "2026-11-30T10:56:03Z",
+ "generatedAt": "2026-11-30T10:56:03Z",
  "stations": [
   {
    "id": "bbc-radio-1",
@@ -200,7 +200,7 @@
    "name": "Radio Paradise",
    "country": "US",
    "genre": "Eclectic",
-   "streamURL": "https://stream-uk1.radioparadise.com/aac-320",
+   "streamURL": "https://stream.radioparadise.com/aac-320",
    "logoURL": "https://kaansibay.github.io/radio-catalogue/logos/radio-paradise.png?v=f0bf853d1c34",
    "note": null,
    "health": {
