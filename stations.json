@@ -1,7 +1,7 @@
 {
  "schemaVersion": 1,
- "version": "2026-11-30T09:07:41Z",
- "generatedAt": "2026-11-30T09:07:41Z",
+ "version": "2026-11-30T09:14:17Z",
+ "generatedAt": "2026-11-30T09:14:17Z",
  "stations": [
   {
    "id": "bbc-radio-1",
@@ -1186,7 +1186,7 @@
    "moods": [
     "drive"
    ],
-   "curatorNote": "Two DJs have hand-built this rock flow for decades: classic and new rock that keeps moving for hours, with no ads."
+   "curatorNote": "Hand-built rock flow, no ads"
   },
   {
    "id": "fip-rock",
@@ -1199,7 +1199,7 @@
    "moods": [
     "drive"
    ],
-   "curatorNote": "The rock channel of FIP, the French station famous for its seamless mixes: from the Stones to new indie, with no presenter."
+   "curatorNote": "Stones to new indie, no host"
   },
   {
    "id": "fip-groove",
@@ -1212,7 +1212,7 @@
    "moods": [
     "drive"
    ],
-   "curatorNote": "Funk, soul, disco and Afro-grooves chosen by FIP programmers: warm, rhythmic and good for a long road."
+   "curatorNote": "Funk, soul and Afro-grooves"
   },
   {
    "id": "kcrw-eclectic-24",
@@ -1225,7 +1225,7 @@
    "moods": [
     "drive"
    ],
-   "curatorNote": "The famous KCRW taste, 24 hours a day and without hosts: indie, soul, electronic and world music, mixed by the station's DJs."
+   "curatorNote": "Indie, soul, world, no hosts"
   },
   {
    "id": "double-j",
@@ -1238,7 +1238,7 @@
    "moods": [
     "drive"
    ],
-   "curatorNote": "The grown-up sister of triple j: new and classic alternative music with Australian hosts who really know the records."
+   "curatorNote": "Alternative with Aussie hosts"
   },
   {
    "id": "nightride-fm",
@@ -1251,7 +1251,7 @@
    "moods": [
     "drive"
    ],
-   "curatorNote": "Synthwave and retro electronics for night driving: neon, analog synths and steady beats."
+   "curatorNote": "Synthwave for night driving"
   },
   {
    "id": "nts-memory-lane",
@@ -1265,7 +1265,7 @@
    "moods": [
     "drive"
    ],
-   "curatorNote": "An NTS \"infinite mixtape\" of psychedelic rock, folk and soul from the 60s and 70s: perfect for an open road."
+   "curatorNote": "60s and 70s psych, folk, soul"
   },
   {
    "id": "fm4",
@@ -1278,7 +1278,7 @@
    "moods": [
     "drive"
    ],
-   "curatorNote": "Austria's cult youth station: indie, hip-hop and electronic, presented mostly in English. Loved by listeners all over Europe."
+   "curatorNote": "Austria's cult indie station"
   },
   {
    "id": "bytefm",
@@ -1291,7 +1291,7 @@
    "moods": [
     "drive"
    ],
-   "curatorNote": "A radio station made by music journalists: every show is curated by a real person, with no playlist rotation and no ads."
+   "curatorNote": "Curated by music journalists"
   },
   {
    "id": "radio-meuh",
@@ -1304,7 +1304,7 @@
    "moods": [
     "drive"
    ],
-   "curatorNote": "A small non-profit station from a ski village: grooves, soul, chillout and hidden gems, chosen by ear."
+   "curatorNote": "Grooves from a ski village"
   },
   {
    "id": "fip-hip-hop",
@@ -1317,7 +1317,7 @@
    "moods": [
     "workout"
    ],
-   "curatorNote": "Hip-hop picked by FIP: classics, French rap and new names, beat after beat with no host to slow you down."
+   "curatorNote": "Hip-hop classics and new names"
   },
   {
    "id": "bassdrive",
@@ -1331,7 +1331,7 @@
    "moods": [
     "workout"
    ],
-   "curatorNote": "The home of drum and bass since the early 2000s: live DJ shows from around the world at 170+ BPM, ideal for running."
+   "curatorNote": "Drum and bass at 170+ BPM"
   },
   {
    "id": "nts-4-to-the-floor",
@@ -1344,7 +1344,7 @@
    "moods": [
     "workout"
    ],
-   "curatorNote": "House and techno from past to present, mixed by NTS: a steady four-on-the-floor pulse for the whole workout."
+   "curatorNote": "House and techno, steady pulse"
   },
   {
    "id": "nts-sweat",
@@ -1357,7 +1357,7 @@
    "moods": [
     "workout"
    ],
-   "curatorNote": "A new wave of international party music: baile funk, amapiano, gqom, reggaeton and club sounds from every continent."
+   "curatorNote": "Baile funk, amapiano, club"
   },
   {
    "id": "nightride-fm-darksynth",
@@ -1370,7 +1370,7 @@
    "moods": [
     "workout"
    ],
-   "curatorNote": "The hard edge of synthwave: heavy basses and fast, dark synths, like a cyberpunk movie soundtrack."
+   "curatorNote": "Dark, fast cyberpunk synths"
   },
   {
    "id": "radio-fg",
@@ -1383,7 +1383,7 @@
    "moods": [
     "workout"
    ],
-   "curatorNote": "The Paris house station since the 80s: club hits and new dance music, the energy of a French dancefloor."
+   "curatorNote": "Paris house since the 80s"
   },
   {
    "id": "rinse-fm",
@@ -1396,7 +1396,7 @@
    "moods": [
     "workout"
    ],
-   "curatorNote": "The London station that grew up with garage, grime and dubstep: live DJs and MCs with real club energy."
+   "curatorNote": "London garage, grime, club"
   },
   {
    "id": "ibiza-global-radio",
@@ -1409,7 +1409,7 @@
    "moods": [
     "workout"
    ],
-   "curatorNote": "The island's own house and techno station: DJ sets and residents from the Ibiza clubs, all year round."
+   "curatorNote": "Ibiza house and techno sets"
   },
   {
    "id": "technobase-fm",
@@ -1422,7 +1422,7 @@
    "moods": [
     "workout"
    ],
-   "curatorNote": "Non-stop hands-up, hardstyle and dance at high tempo: pure energy for the hardest part of the workout."
+   "curatorNote": "Hands-up and hardstyle"
   },
   {
    "id": "intergalactic-fm-disco-fetish",
@@ -1435,7 +1435,7 @@
    "moods": [
     "workout"
    ],
-   "curatorNote": "Italo disco, boogie and electro-funk from the legendary Dutch underground station: fun, fast and full of surprises."
+   "curatorNote": "Italo disco and boogie"
   },
   {
    "id": "nts-slow-focus",
@@ -1448,7 +1448,7 @@
    "moods": [
     "focus"
    ],
-   "curatorNote": "Meditative and beatless: ambient, drone and Indian ragas that hold your attention without asking for it."
+   "curatorNote": "Beatless ambient and ragas"
   },
   {
    "id": "fip-electro",
@@ -1461,7 +1461,7 @@
    "moods": [
     "focus"
    ],
-   "curatorNote": "Electronic music with taste: downtempo, deep house and experimental, mostly without vocals."
+   "curatorNote": "Downtempo and deep house"
   },
   {
    "id": "nightride-fm-chillsynth",
@@ -1474,7 +1474,7 @@
    "moods": [
     "focus"
    ],
-   "curatorNote": "The soft side of synthwave: warm pads and slow retro beats for long work sessions."
+   "curatorNote": "Warm, slow retro synths"
   },
   {
    "id": "nts-low-key",
@@ -1488,7 +1488,7 @@
    "moods": [
     "focus"
    ],
-   "curatorNote": "Lo-fi hip-hop and smooth R&B: the classic \"beats to study to\", chosen by NTS instead of an algorithm."
+   "curatorNote": "Lo-fi beats and smooth R&B"
   },
   {
    "id": "fluxfm-chillhop",
@@ -1501,7 +1501,7 @@
    "moods": [
     "focus"
    ],
-   "curatorNote": "Chill beats and lo-fi hip-hop from the Berlin station, curated with the ChillHop label."
+   "curatorNote": "Chill beats from Berlin"
   },
   {
    "id": "intergalactic-fm-the-dream-machine",
@@ -1514,7 +1514,7 @@
    "moods": [
     "focus"
    ],
-   "curatorNote": "Film scores, library music, ambient and cosmic electronics: during the test it was playing the main title of The Shining."
+   "curatorNote": "Film scores and library music"
   },
   {
    "id": "nightwave-plaza",
@@ -1527,7 +1527,7 @@
    "moods": [
     "focus"
    ],
-   "curatorNote": "Vaporwave and future funk built on 80s Japanese city pop: dreamy, nostalgic and steady."
+   "curatorNote": "Vaporwave and city pop"
   },
   {
    "id": "post-rock-nation-radio",
@@ -1540,7 +1540,7 @@
    "moods": [
     "focus"
    ],
-   "curatorNote": "Instrumental post-rock: long build-ups and guitars that carry you through deep work without words."
+   "curatorNote": "Instrumental post-rock"
   },
   {
    "id": "ambient-modern",
@@ -1553,7 +1553,7 @@
    "moods": [
     "focus"
    ],
-   "curatorNote": "Modern ambient, electronica and neo-classical from the people behind Ambient Sleeping Pill: calm but not sleepy."
+   "curatorNote": "Ambient and neo-classical"
   },
   {
    "id": "fluxfm-chillout-radio",
@@ -1566,7 +1566,7 @@
    "moods": [
     "focus"
    ],
-   "curatorNote": "Chillout and downtempo from FluxFM."
+   "curatorNote": "Chillout and downtempo"
   },
   {
    "id": "radio-swiss-classic",
@@ -1579,7 +1579,7 @@
    "moods": [
     "reading"
    ],
-   "curatorNote": "Classical music without talk and without ads, chosen to be listened to all day: the calmest public radio in Europe."
+   "curatorNote": "Classical, no talk, no ads"
   },
   {
    "id": "venice-classic-radio",
@@ -1592,7 +1592,7 @@
    "moods": [
     "reading"
    ],
-   "curatorNote": "Classical music from Venice, from Baroque to the 19th century: chamber music and concertos that suit a book."
+   "curatorNote": "Chamber music from Venice"
   },
   {
    "id": "abc-classic-2",
@@ -1605,7 +1605,7 @@
    "moods": [
     "reading"
    ],
-   "curatorNote": "The ABC's classical stream with no presenters: just music, one piece after another."
+   "curatorNote": "Classical, no presenters"
   },
   {
    "id": "france-musique-la-baroque",
@@ -1619,7 +1619,7 @@
    "moods": [
     "reading"
    ],
-   "curatorNote": "Bach, Vivaldi, Handel and their world, chosen by France Musique: Baroque music all day."
+   "curatorNote": "Bach, Vivaldi, Handel"
   },
   {
    "id": "france-musique-classique-easy",
@@ -1633,7 +1633,7 @@
    "moods": [
     "reading"
    ],
-   "curatorNote": "Gentle, well-known classical pieces: the easiest way into classical music while you read."
+   "curatorNote": "Gentle, well-known classics"
   },
   {
    "id": "nrk-klassisk",
@@ -1646,7 +1646,7 @@
    "moods": [
     "reading"
    ],
-   "curatorNote": "Norway's classical channel: Grieg, Nordic composers and the great repertoire, with a Scandinavian calm."
+   "curatorNote": "Grieg and the Nordic calm"
   },
   {
    "id": "nts-sheet-music",
@@ -1659,7 +1659,7 @@
    "moods": [
     "reading"
    ],
-   "curatorNote": "The best of classical and contemporary composition: Satie next to Arvo Pärt next to new minimalism."
+   "curatorNote": "Satie to Arvo Pärt"
   },
   {
    "id": "radio-batuta-classicos",
@@ -1673,7 +1673,7 @@
    "moods": [
     "reading"
    ],
-   "curatorNote": "The classical channel of a Brazilian cultural institute: during the test, Glenn Gould's Goldberg Variations."
+   "curatorNote": "Classical from a Rio archive"
   },
   {
    "id": "wcpe-the-classical-station",
@@ -1686,7 +1686,7 @@
    "moods": [
     "reading"
    ],
-   "curatorNote": "A listener-supported classical station that has broadcast around the clock for decades, with warm announcers and no ads."
+   "curatorNote": "Classical day and night"
   },
   {
    "id": "france-musique-ocora-musiques-du-monde",
@@ -1700,7 +1700,7 @@
    "moods": [
     "reading"
    ],
-   "curatorNote": "Traditional music of the world from the Ocora archive: a real gem, but not always calm (drums, chants)."
+   "curatorNote": "Traditional music of the world"
   },
   {
    "id": "radio-swiss-jazz",
@@ -1713,7 +1713,7 @@
    "moods": [
     "cafe"
    ],
-   "curatorNote": "Jazz, soul and blues all day with no talk and no ads: Swiss public radio at its most relaxed."
+   "curatorNote": "Jazz and soul, no talk"
   },
   {
    "id": "tsf-jazz",
@@ -1726,7 +1726,7 @@
    "moods": [
     "cafe"
    ],
-   "curatorNote": "The Paris jazz station: classics, new jazz and soul, with the feel of a café on the Left Bank."
+   "curatorNote": "Paris jazz, a Left Bank café"
   },
   {
    "id": "radio-batuta-mpb",
@@ -1740,7 +1740,7 @@
    "moods": [
     "cafe"
    ],
-   "curatorNote": "Brazilian music from the archive of a cultural institute: samba, bossa nova, choro and MPB, from old records to today."
+   "curatorNote": "Samba and bossa, Rio archive"
   },
   {
    "id": "nts-poolside",
@@ -1753,11 +1753,11 @@
    "moods": [
     "cafe"
    ],
-   "curatorNote": "Balearic, boogie and sophisti-pop for sunny afternoons: a terrace café in sound."
+   "curatorNote": "Balearic for sunny afternoons"
   },
   {
    "id": "fip-monde-fip-world",
-   "name": "FIP Monde (FIP World)",
+   "name": "FIP Monde",
    "country": "FR",
    "genre": "World",
    "streamURL": "https://icecast.radiofrance.fr/fipworld-hifi.aac",
@@ -1766,7 +1766,7 @@
    "moods": [
     "cafe"
    ],
-   "curatorNote": "FIP's world music channel: Malian guitars, Brazilian grooves, Ethiopian jazz and Arabic soul in one gentle flow."
+   "curatorNote": "World music in one gentle flow"
   },
   {
    "id": "radio-alhara",
@@ -1780,7 +1780,7 @@
    "moods": [
     "cafe"
    ],
-   "curatorNote": "\"The neighbourhood\" in Arabic: a community radio from Bethlehem that shares Arab music, dabke, folk and new sounds with the world."
+   "curatorNote": "Arab music and dabke, Bethlehem"
   },
   {
    "id": "dr-p8-jazz",
@@ -1794,11 +1794,11 @@
    "moods": [
     "cafe"
    ],
-   "curatorNote": "Danish public jazz radio: Copenhagen has a deep jazz history, and this channel plays it with care."
+   "curatorNote": "Danish jazz, played with care"
   },
   {
    "id": "radio-paradise-global-mix",
-   "name": "Radio Paradise: Global Mix",
+   "name": "Radio Paradise: Global",
    "country": "US",
    "genre": "World / Eclectic",
    "streamURL": "https://stream.radioparadise.com/global-320",
@@ -1807,7 +1807,7 @@
    "moods": [
     "cafe"
    ],
-   "curatorNote": "Radio Paradise's world mix: songs from every continent, blended so well that the borders disappear."
+   "curatorNote": "Songs from every continent"
   },
   {
    "id": "worldwide-fm",
@@ -1820,7 +1820,7 @@
    "moods": [
     "cafe"
    ],
-   "curatorNote": "Gilles Peterson's global station: jazz, soul, Brazilian, African and electronic music from hosts around the world."
+   "curatorNote": "Gilles Peterson's global soul"
   },
   {
    "id": "jazz-sakura",
@@ -1834,7 +1834,7 @@
    "moods": [
     "cafe"
    ],
-   "curatorNote": "Japanese jazz from the Showa years to today: the sound of a Tokyo kissaten (jazz café)."
+   "curatorNote": "Showa-era jazz, Tokyo café"
   },
   {
    "id": "ambient-sleeping-pill",
@@ -1847,7 +1847,7 @@
    "moods": [
     "sleep"
    ],
-   "curatorNote": "Made for sleep: slow, beatless ambient with no sudden sounds, no talk and no ads."
+   "curatorNote": "Slow ambient made for sleep"
   },
   {
    "id": "radio-paradise-serenity",
@@ -1860,7 +1860,7 @@
    "moods": [
     "sleep"
    ],
-   "curatorNote": "Radio Paradise's quietest channel: ambient music and nature sounds, with nothing to wake you."
+   "curatorNote": "Ambient and nature sounds"
   },
   {
    "id": "nts-field-recordings",
@@ -1873,7 +1873,7 @@
    "moods": [
     "sleep"
    ],
-   "curatorNote": "Natural sound recorded by NTS listeners around the world: rain, forests, harbours and night insects."
+   "curatorNote": "Rain, forests, night insects"
   },
   {
    "id": "ambiland-spatial",
@@ -1886,7 +1886,7 @@
    "moods": [
     "sleep"
    ],
-   "curatorNote": "A small European ambient station with a deep-space feel: soft, wide and slow."
+   "curatorNote": "Soft, wide deep-space ambient"
   },
   {
    "id": "ambient-fm",
@@ -1899,7 +1899,7 @@
    "moods": [
     "sleep"
    ],
-   "curatorNote": "\"Made by humans\": long ambient sessions chosen by people, not by a playlist engine."
+   "curatorNote": "Long ambient sessions"
   },
   {
    "id": "cafe-del-mar-calm",
@@ -1912,7 +1912,7 @@
    "moods": [
     "sleep"
    ],
-   "curatorNote": "The quiet channel of the Ibiza sunset bar: during the test it played Hiroshi Yoshimura, a Japanese ambient pioneer."
+   "curatorNote": "The Ibiza sunset, quiet side"
   },
   {
    "id": "ambiland-live",
@@ -1925,7 +1925,7 @@
    "moods": [
     "sleep"
    ],
-   "curatorNote": "The main channel of Ambiland: soft ambient, a little brighter than Spatial."
+   "curatorNote": "Soft ambient, a little brighter"
   }
  ]
 }
