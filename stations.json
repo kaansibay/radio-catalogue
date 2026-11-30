@@ -1,7 +1,7 @@
 {
  "schemaVersion": 1,
- "version": "2026-11-30T04:42:25Z",
- "generatedAt": "2026-11-30T04:42:25Z",
+ "version": "2026-11-30T08:54:59Z",
+ "generatedAt": "2026-11-30T08:54:59Z",
  "stations": [
   {
    "id": "bbc-radio-1",
@@ -46,22 +46,6 @@
    "health": {
     "status": "ok",
     "consecutiveFailures": 0,
-    "logo": "ok",
-    "checkedAt": "2026-11-30T04:42:25Z",
-    "nightly": false
-   }
-  },
-  {
-   "id": "bbc-radio-5-sports-extra",
-   "name": "BBC Radio 5 Sports Extra",
-   "country": "UK",
-   "genre": "Sport",
-   "streamURL": "https://a.files.bbci.co.uk/ms6/live/3441A116-B12E-4D2F-ACA8-C1984642FA4B/audio/simulcast/hls/uk/audio_syndication_med_sbr_v1/aks/bbc_radio_five_live_sports_extra.m3u8",
-   "logoURL": "https://kaansibay.github.io/radio-catalogue/logos/bbc-radio-5-sports-extra.png?v=5cfbecc263e1",
-   "note": "UK only: geo test",
-   "health": {
-    "status": "warn",
-    "consecutiveFailures": 1,
     "logo": "ok",
     "checkedAt": "2026-11-30T04:42:25Z",
     "nightly": false
@@ -462,22 +446,6 @@
    "health": {
     "status": "ok",
     "consecutiveFailures": 0,
-    "logo": "ok",
-    "checkedAt": "2026-11-30T04:42:25Z",
-    "nightly": false
-   }
-  },
-  {
-   "id": "rne-radio-3",
-   "name": "RNE Radio 3",
-   "country": "ES",
-   "genre": "Alternative",
-   "streamURL": "https://rtvelivestream.rtve.es/rtvesec/rne/rne_r3_main.m3u8",
-   "logoURL": "https://kaansibay.github.io/radio-catalogue/logos/rne-radio-3.png?v=278bc689a749",
-   "note": "rtve: timeout test",
-   "health": {
-    "status": "warn",
-    "consecutiveFailures": 1,
     "logo": "ok",
     "checkedAt": "2026-11-30T04:42:25Z",
     "nightly": false
