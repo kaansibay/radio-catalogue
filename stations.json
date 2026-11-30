@@ -1,7 +1,7 @@
 {
  "schemaVersion": 1,
- "version": "2026-11-30T09:14:17Z",
- "generatedAt": "2026-11-30T09:14:17Z",
+ "version": "2026-11-30T09:46:36Z",
+ "generatedAt": "2026-11-30T09:46:36Z",
  "stations": [
   {
    "id": "bbc-radio-1",
@@ -1926,6 +1926,45 @@
     "sleep"
    ],
    "curatorNote": "Soft ambient, a little brighter"
+  },
+  {
+   "id": "fluxfm-traumerei",
+   "name": "FluxFM: Träumerei",
+   "country": "DE",
+   "genre": "Ambient",
+   "streamURL": "https://fluxmusic.api.radiosphere.io/channels/traumerei/stream.mp3?quality=10",
+   "logoURL": "https://kaansibay.github.io/radio-catalogue/logos/fluxfm-traumerei.png?v=f1c7afcb6566",
+   "note": null,
+   "moods": [
+    "sleep"
+   ],
+   "curatorNote": "Dr. Atmo's dreamy ambient"
+  },
+  {
+   "id": "mynoise-pure-nature",
+   "name": "myNoise: Pure Nature",
+   "country": "BE",
+   "genre": "Nature sounds",
+   "streamURL": "https://purenature-mynoise.radioca.st/stream",
+   "logoURL": "https://kaansibay.github.io/radio-catalogue/logos/mynoise-pure-nature.png?v=4605e35568a6",
+   "note": null,
+   "moods": [
+    "sleep"
+   ],
+   "curatorNote": "Rain, rivers and forest sounds"
+  },
+  {
+   "id": "isekoi-radio-non-stop-ambient",
+   "name": "ISEKOI Radio: Non-Stop Ambient",
+   "country": "FR",
+   "genre": "Ambient",
+   "streamURL": "https://public.isekoi-radio.com/listen/ambient/ambientradio.mp3",
+   "logoURL": "https://kaansibay.github.io/radio-catalogue/logos/isekoi-radio-non-stop-ambient.png?v=c0f4ace28c87",
+   "note": null,
+   "moods": [
+    "sleep"
+   ],
+   "curatorNote": "Non-stop ambient, 320 kbps"
   }
  ]
 }
