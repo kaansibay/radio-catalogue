@@ -1,7 +1,7 @@
 {
  "schemaVersion": 1,
- "version": "2026-11-30T08:54:59Z",
- "generatedAt": "2026-11-30T08:54:59Z",
+ "version": "2026-11-30T09:07:41Z",
+ "generatedAt": "2026-11-30T09:07:41Z",
  "stations": [
   {
    "id": "bbc-radio-1",
@@ -1172,6 +1172,760 @@
     "checkedAt": "2026-11-30T04:42:25Z",
     "nightly": false
    }
+  }
+ ],
+ "moodStations": [
+  {
+   "id": "radio-paradise-rock-mix",
+   "name": "Radio Paradise: Rock Mix",
+   "country": "US",
+   "genre": "Rock",
+   "streamURL": "https://stream.radioparadise.com/rock-320",
+   "logoURL": "https://kaansibay.github.io/radio-catalogue/logos/radio-paradise-rock-mix.png?v=42e6fda95eb6",
+   "note": null,
+   "moods": [
+    "drive"
+   ],
+   "curatorNote": "Two DJs have hand-built this rock flow for decades: classic and new rock that keeps moving for hours, with no ads."
+  },
+  {
+   "id": "fip-rock",
+   "name": "FIP Rock",
+   "country": "FR",
+   "genre": "Rock",
+   "streamURL": "https://icecast.radiofrance.fr/fiprock-hifi.aac",
+   "logoURL": "https://kaansibay.github.io/radio-catalogue/logos/fip-rock.png?v=ef1ef7d70929",
+   "note": null,
+   "moods": [
+    "drive"
+   ],
+   "curatorNote": "The rock channel of FIP, the French station famous for its seamless mixes: from the Stones to new indie, with no presenter."
+  },
+  {
+   "id": "fip-groove",
+   "name": "FIP Groove",
+   "country": "FR",
+   "genre": "Funk / Soul",
+   "streamURL": "https://icecast.radiofrance.fr/fipgroove-hifi.aac",
+   "logoURL": "https://kaansibay.github.io/radio-catalogue/logos/fip-groove.png?v=ef1ef7d70929",
+   "note": null,
+   "moods": [
+    "drive"
+   ],
+   "curatorNote": "Funk, soul, disco and Afro-grooves chosen by FIP programmers: warm, rhythmic and good for a long road."
+  },
+  {
+   "id": "kcrw-eclectic-24",
+   "name": "KCRW Eclectic 24",
+   "country": "US",
+   "genre": "Eclectic",
+   "streamURL": "https://streams.kcrw.com/e24_mp3",
+   "logoURL": "https://kaansibay.github.io/radio-catalogue/logos/kcrw-eclectic-24.png?v=a54b185dd1e8",
+   "note": null,
+   "moods": [
+    "drive"
+   ],
+   "curatorNote": "The famous KCRW taste, 24 hours a day and without hosts: indie, soul, electronic and world music, mixed by the station's DJs."
+  },
+  {
+   "id": "double-j",
+   "name": "Double J",
+   "country": "AU",
+   "genre": "Alternative",
+   "streamURL": "https://mediaserviceslive.akamaized.net/hls/live/2038342/doublejnsw/index.m3u8",
+   "logoURL": "https://kaansibay.github.io/radio-catalogue/logos/double-j.png?v=b53073d3496f",
+   "note": null,
+   "moods": [
+    "drive"
+   ],
+   "curatorNote": "The grown-up sister of triple j: new and classic alternative music with Australian hosts who really know the records."
+  },
+  {
+   "id": "nightride-fm",
+   "name": "Nightride FM",
+   "country": "INT",
+   "genre": "Synthwave",
+   "streamURL": "https://stream.nightride.fm/nightride.mp3",
+   "logoURL": "https://kaansibay.github.io/radio-catalogue/logos/nightride-fm.png?v=19250e489509",
+   "note": null,
+   "moods": [
+    "drive"
+   ],
+   "curatorNote": "Synthwave and retro electronics for night driving: neon, analog synths and steady beats."
+  },
+  {
+   "id": "nts-memory-lane",
+   "name": "NTS: Memory Lane",
+   "country": "UK",
+   "genre": "Psych / Rock",
+   "streamURL": "https://stream-mixtape-geo.ntslive.net/mixtape6",
+   "logoURL": null,
+   "note": null,
+   "logoStyle": "generated",
+   "moods": [
+    "drive"
+   ],
+   "curatorNote": "An NTS \"infinite mixtape\" of psychedelic rock, folk and soul from the 60s and 70s: perfect for an open road."
+  },
+  {
+   "id": "fm4",
+   "name": "FM4",
+   "country": "AT",
+   "genre": "Alternative",
+   "streamURL": "https://orf-live.ors-shoutcast.at/fm4-q2a",
+   "logoURL": "https://kaansibay.github.io/radio-catalogue/logos/fm4.png?v=f1a077aeb0cf",
+   "note": null,
+   "moods": [
+    "drive"
+   ],
+   "curatorNote": "Austria's cult youth station: indie, hip-hop and electronic, presented mostly in English. Loved by listeners all over Europe."
+  },
+  {
+   "id": "bytefm",
+   "name": "ByteFM",
+   "country": "DE",
+   "genre": "Eclectic",
+   "streamURL": "https://streams.byte.fm/live/mp3-128/",
+   "logoURL": "https://kaansibay.github.io/radio-catalogue/logos/bytefm.png?v=e5a053260b4e",
+   "note": null,
+   "moods": [
+    "drive"
+   ],
+   "curatorNote": "A radio station made by music journalists: every show is curated by a real person, with no playlist rotation and no ads."
+  },
+  {
+   "id": "radio-meuh",
+   "name": "Radio Meuh",
+   "country": "FR",
+   "genre": "Eclectic groove",
+   "streamURL": "https://radiomeuh.ice.infomaniak.ch/radiomeuh-128.mp3",
+   "logoURL": "https://kaansibay.github.io/radio-catalogue/logos/radio-meuh.png?v=12bdd8028e1d",
+   "note": null,
+   "moods": [
+    "drive"
+   ],
+   "curatorNote": "A small non-profit station from a ski village: grooves, soul, chillout and hidden gems, chosen by ear."
+  },
+  {
+   "id": "fip-hip-hop",
+   "name": "FIP Hip-Hop",
+   "country": "FR",
+   "genre": "Hip-hop",
+   "streamURL": "https://icecast.radiofrance.fr/fiphiphop-hifi.aac",
+   "logoURL": "https://kaansibay.github.io/radio-catalogue/logos/fip-hip-hop.png?v=ef1ef7d70929",
+   "note": null,
+   "moods": [
+    "workout"
+   ],
+   "curatorNote": "Hip-hop picked by FIP: classics, French rap and new names, beat after beat with no host to slow you down."
+  },
+  {
+   "id": "bassdrive",
+   "name": "Bassdrive",
+   "country": "INT",
+   "genre": "Drum & bass",
+   "streamURL": "https://bassdrive.radioca.st/stream",
+   "logoURL": null,
+   "note": null,
+   "logoStyle": "generated",
+   "moods": [
+    "workout"
+   ],
+   "curatorNote": "The home of drum and bass since the early 2000s: live DJ shows from around the world at 170+ BPM, ideal for running."
+  },
+  {
+   "id": "nts-4-to-the-floor",
+   "name": "NTS: 4 To The Floor",
+   "country": "UK",
+   "genre": "House / Techno",
+   "streamURL": "https://stream-mixtape-geo.ntslive.net/mixtape5",
+   "logoURL": "https://kaansibay.github.io/radio-catalogue/logos/nts-4-to-the-floor.png?v=2c1600264504",
+   "note": null,
+   "moods": [
+    "workout"
+   ],
+   "curatorNote": "House and techno from past to present, mixed by NTS: a steady four-on-the-floor pulse for the whole workout."
+  },
+  {
+   "id": "nts-sweat",
+   "name": "NTS: Sweat",
+   "country": "UK",
+   "genre": "Global club",
+   "streamURL": "https://stream-mixtape-geo.ntslive.net/mixtape24",
+   "logoURL": "https://kaansibay.github.io/radio-catalogue/logos/nts-sweat.png?v=8ab0689d737c",
+   "note": null,
+   "moods": [
+    "workout"
+   ],
+   "curatorNote": "A new wave of international party music: baile funk, amapiano, gqom, reggaeton and club sounds from every continent."
+  },
+  {
+   "id": "nightride-fm-darksynth",
+   "name": "Nightride FM: Darksynth",
+   "country": "INT",
+   "genre": "Darksynth",
+   "streamURL": "https://stream.nightride.fm/darksynth.mp3",
+   "logoURL": "https://kaansibay.github.io/radio-catalogue/logos/nightride-fm-darksynth.png?v=19250e489509",
+   "note": null,
+   "moods": [
+    "workout"
+   ],
+   "curatorNote": "The hard edge of synthwave: heavy basses and fast, dark synths, like a cyberpunk movie soundtrack."
+  },
+  {
+   "id": "radio-fg",
+   "name": "Radio FG",
+   "country": "FR",
+   "genre": "House / Dance",
+   "streamURL": "https://radiofg.impek.com/fg",
+   "logoURL": "https://kaansibay.github.io/radio-catalogue/logos/radio-fg.png?v=2d06c4d8594c",
+   "note": null,
+   "moods": [
+    "workout"
+   ],
+   "curatorNote": "The Paris house station since the 80s: club hits and new dance music, the energy of a French dancefloor."
+  },
+  {
+   "id": "rinse-fm",
+   "name": "Rinse FM",
+   "country": "UK",
+   "genre": "Garage / Grime / Club",
+   "streamURL": "https://admin.stream.rinse.fm/proxy/rinse_uk/stream",
+   "logoURL": "https://kaansibay.github.io/radio-catalogue/logos/rinse-fm.png?v=39ace1bce2b1",
+   "note": null,
+   "moods": [
+    "workout"
+   ],
+   "curatorNote": "The London station that grew up with garage, grime and dubstep: live DJs and MCs with real club energy."
+  },
+  {
+   "id": "ibiza-global-radio",
+   "name": "Ibiza Global Radio",
+   "country": "ES",
+   "genre": "House / Techno",
+   "streamURL": "https://listenssl.ibizaglobalradio.com:8024/ibizaglobalradio.mp3",
+   "logoURL": "https://kaansibay.github.io/radio-catalogue/logos/ibiza-global-radio.png?v=433b420cf120",
+   "note": null,
+   "moods": [
+    "workout"
+   ],
+   "curatorNote": "The island's own house and techno station: DJ sets and residents from the Ibiza clubs, all year round."
+  },
+  {
+   "id": "technobase-fm",
+   "name": "TechnoBase.FM",
+   "country": "DE",
+   "genre": "Hands-up / Hardstyle",
+   "streamURL": "https://listener3.mp3.tb-group.fm/tb.mp3",
+   "logoURL": "https://kaansibay.github.io/radio-catalogue/logos/technobase-fm.png?v=b39c8e53c97b",
+   "note": null,
+   "moods": [
+    "workout"
+   ],
+   "curatorNote": "Non-stop hands-up, hardstyle and dance at high tempo: pure energy for the hardest part of the workout."
+  },
+  {
+   "id": "intergalactic-fm-disco-fetish",
+   "name": "Intergalactic FM: Disco Fetish",
+   "country": "NL",
+   "genre": "Italo disco / Boogie",
+   "streamURL": "https://radio.intergalactic.fm/2",
+   "logoURL": "https://kaansibay.github.io/radio-catalogue/logos/intergalactic-fm-disco-fetish.png?v=f245a4f59dba",
+   "note": null,
+   "moods": [
+    "workout"
+   ],
+   "curatorNote": "Italo disco, boogie and electro-funk from the legendary Dutch underground station: fun, fast and full of surprises."
+  },
+  {
+   "id": "nts-slow-focus",
+   "name": "NTS: Slow Focus",
+   "country": "UK",
+   "genre": "Ambient",
+   "streamURL": "https://stream-mixtape-geo.ntslive.net/mixtape",
+   "logoURL": "https://kaansibay.github.io/radio-catalogue/logos/nts-slow-focus.png?v=f41fca563d44",
+   "note": null,
+   "moods": [
+    "focus"
+   ],
+   "curatorNote": "Meditative and beatless: ambient, drone and Indian ragas that hold your attention without asking for it."
+  },
+  {
+   "id": "fip-electro",
+   "name": "FIP Electro",
+   "country": "FR",
+   "genre": "Electronic",
+   "streamURL": "https://icecast.radiofrance.fr/fipelectro-hifi.aac",
+   "logoURL": "https://kaansibay.github.io/radio-catalogue/logos/fip-electro.png?v=ef1ef7d70929",
+   "note": null,
+   "moods": [
+    "focus"
+   ],
+   "curatorNote": "Electronic music with taste: downtempo, deep house and experimental, mostly without vocals."
+  },
+  {
+   "id": "nightride-fm-chillsynth",
+   "name": "Nightride FM: Chillsynth",
+   "country": "INT",
+   "genre": "Chillsynth",
+   "streamURL": "https://stream.nightride.fm/chillsynth.mp3",
+   "logoURL": "https://kaansibay.github.io/radio-catalogue/logos/nightride-fm-chillsynth.png?v=19250e489509",
+   "note": null,
+   "moods": [
+    "focus"
+   ],
+   "curatorNote": "The soft side of synthwave: warm pads and slow retro beats for long work sessions."
+  },
+  {
+   "id": "nts-low-key",
+   "name": "NTS: Low Key",
+   "country": "UK",
+   "genre": "Lo-fi hip-hop",
+   "streamURL": "https://stream-mixtape-geo.ntslive.net/mixtape2",
+   "logoURL": null,
+   "note": null,
+   "logoStyle": "generated",
+   "moods": [
+    "focus"
+   ],
+   "curatorNote": "Lo-fi hip-hop and smooth R&B: the classic \"beats to study to\", chosen by NTS instead of an algorithm."
+  },
+  {
+   "id": "fluxfm-chillhop",
+   "name": "FluxFM: ChillHop",
+   "country": "DE",
+   "genre": "Lo-fi / Chillhop",
+   "streamURL": "https://streams.fluxfm.de/Chillhop/mp3-320/streams.fluxfm.de/",
+   "logoURL": "https://kaansibay.github.io/radio-catalogue/logos/fluxfm-chillhop.png?v=f1c7afcb6566",
+   "note": null,
+   "moods": [
+    "focus"
+   ],
+   "curatorNote": "Chill beats and lo-fi hip-hop from the Berlin station, curated with the ChillHop label."
+  },
+  {
+   "id": "intergalactic-fm-the-dream-machine",
+   "name": "Intergalactic FM: The Dream Machine",
+   "country": "NL",
+   "genre": "Soundtrack / Ambient",
+   "streamURL": "https://radio.intergalactic.fm/3",
+   "logoURL": "https://kaansibay.github.io/radio-catalogue/logos/intergalactic-fm-the-dream-machine.png?v=f245a4f59dba",
+   "note": null,
+   "moods": [
+    "focus"
+   ],
+   "curatorNote": "Film scores, library music, ambient and cosmic electronics: during the test it was playing the main title of The Shining."
+  },
+  {
+   "id": "nightwave-plaza",
+   "name": "Nightwave Plaza",
+   "country": "INT",
+   "genre": "Vaporwave",
+   "streamURL": "https://radio.plaza.one/mp3",
+   "logoURL": "https://kaansibay.github.io/radio-catalogue/logos/nightwave-plaza.png?v=280a3584035d",
+   "note": null,
+   "moods": [
+    "focus"
+   ],
+   "curatorNote": "Vaporwave and future funk built on 80s Japanese city pop: dreamy, nostalgic and steady."
+  },
+  {
+   "id": "post-rock-nation-radio",
+   "name": "Post-Rock Nation Radio",
+   "country": "DE",
+   "genre": "Post-rock",
+   "streamURL": "https://radio.postrocknation.com/listen/radio/radio.mp3",
+   "logoURL": "https://kaansibay.github.io/radio-catalogue/logos/post-rock-nation-radio.png?v=c3190f8bd5d0",
+   "note": null,
+   "moods": [
+    "focus"
+   ],
+   "curatorNote": "Instrumental post-rock: long build-ups and guitars that carry you through deep work without words."
+  },
+  {
+   "id": "ambient-modern",
+   "name": "Ambient Modern",
+   "country": "US",
+   "genre": "Modern ambient",
+   "streamURL": "https://radio.stereoscenic.com/mod-h",
+   "logoURL": "https://kaansibay.github.io/radio-catalogue/logos/ambient-modern.png?v=e2dede7c21b2",
+   "note": null,
+   "moods": [
+    "focus"
+   ],
+   "curatorNote": "Modern ambient, electronica and neo-classical from the people behind Ambient Sleeping Pill: calm but not sleepy."
+  },
+  {
+   "id": "fluxfm-chillout-radio",
+   "name": "FluxFM: Chillout Radio",
+   "country": "DE",
+   "genre": "Chillout",
+   "streamURL": "https://fluxmusic.api.radiosphere.io/channels/chillout-radio/stream.aac?quality=10",
+   "logoURL": "https://kaansibay.github.io/radio-catalogue/logos/fluxfm-chillout-radio.png?v=f1c7afcb6566",
+   "note": null,
+   "moods": [
+    "focus"
+   ],
+   "curatorNote": "Chillout and downtempo from FluxFM."
+  },
+  {
+   "id": "radio-swiss-classic",
+   "name": "Radio Swiss Classic",
+   "country": "CH",
+   "genre": "Classical",
+   "streamURL": "https://stream.srg-ssr.ch/srgssr/rsc_de/aac/192",
+   "logoURL": "https://kaansibay.github.io/radio-catalogue/logos/radio-swiss-classic.png?v=5c2e850414f5",
+   "note": null,
+   "moods": [
+    "reading"
+   ],
+   "curatorNote": "Classical music without talk and without ads, chosen to be listened to all day: the calmest public radio in Europe."
+  },
+  {
+   "id": "venice-classic-radio",
+   "name": "Venice Classic Radio",
+   "country": "IT",
+   "genre": "Classical",
+   "streamURL": "https://uk2.streamingpulse.com/ssl/vcr1",
+   "logoURL": "https://kaansibay.github.io/radio-catalogue/logos/venice-classic-radio.png?v=3b121dc654c6",
+   "note": null,
+   "moods": [
+    "reading"
+   ],
+   "curatorNote": "Classical music from Venice, from Baroque to the 19th century: chamber music and concertos that suit a book."
+  },
+  {
+   "id": "abc-classic-2",
+   "name": "ABC Classic 2",
+   "country": "AU",
+   "genre": "Classical",
+   "streamURL": "https://mediaserviceslive.akamaized.net/hls/live/2038317/classic2/index.m3u8",
+   "logoURL": "https://kaansibay.github.io/radio-catalogue/logos/abc-classic-2.png?v=15c25ee794ae",
+   "note": null,
+   "moods": [
+    "reading"
+   ],
+   "curatorNote": "The ABC's classical stream with no presenters: just music, one piece after another."
+  },
+  {
+   "id": "france-musique-la-baroque",
+   "name": "France Musique: La Baroque",
+   "country": "FR",
+   "genre": "Baroque",
+   "streamURL": "https://icecast.radiofrance.fr/francemusiquebaroque-hifi.aac",
+   "logoURL": null,
+   "note": null,
+   "logoStyle": "generated",
+   "moods": [
+    "reading"
+   ],
+   "curatorNote": "Bach, Vivaldi, Handel and their world, chosen by France Musique: Baroque music all day."
+  },
+  {
+   "id": "france-musique-classique-easy",
+   "name": "France Musique: Classique Easy",
+   "country": "FR",
+   "genre": "Classical",
+   "streamURL": "https://icecast.radiofrance.fr/francemusiqueeasyclassique-hifi.aac",
+   "logoURL": null,
+   "note": null,
+   "logoStyle": "generated",
+   "moods": [
+    "reading"
+   ],
+   "curatorNote": "Gentle, well-known classical pieces: the easiest way into classical music while you read."
+  },
+  {
+   "id": "nrk-klassisk",
+   "name": "NRK Klassisk",
+   "country": "NO",
+   "genre": "Classical",
+   "streamURL": "https://cdn0-47115-liveicecast0.dna.contentdelivery.net/klassisk_mp3_h",
+   "logoURL": "https://kaansibay.github.io/radio-catalogue/logos/nrk-klassisk.png?v=e37391eefb35",
+   "note": null,
+   "moods": [
+    "reading"
+   ],
+   "curatorNote": "Norway's classical channel: Grieg, Nordic composers and the great repertoire, with a Scandinavian calm."
+  },
+  {
+   "id": "nts-sheet-music",
+   "name": "NTS: Sheet Music",
+   "country": "UK",
+   "genre": "Contemporary classical",
+   "streamURL": "https://stream-mixtape-geo.ntslive.net/mixtape35",
+   "logoURL": "https://kaansibay.github.io/radio-catalogue/logos/nts-sheet-music.png?v=fe4e531de079",
+   "note": null,
+   "moods": [
+    "reading"
+   ],
+   "curatorNote": "The best of classical and contemporary composition: Satie next to Arvo Pärt next to new minimalism."
+  },
+  {
+   "id": "radio-batuta-classicos",
+   "name": "Rádio Batuta: Clássicos",
+   "country": "BR",
+   "genre": "Classical",
+   "streamURL": "https://classicoims.out.airtime.pro/classicoims_a",
+   "logoURL": null,
+   "note": null,
+   "logoStyle": "generated",
+   "moods": [
+    "reading"
+   ],
+   "curatorNote": "The classical channel of a Brazilian cultural institute: during the test, Glenn Gould's Goldberg Variations."
+  },
+  {
+   "id": "wcpe-the-classical-station",
+   "name": "WCPE The Classical Station",
+   "country": "US",
+   "genre": "Classical",
+   "streamURL": "https://audio-mp3.ibiblio.org/wcpe.mp3",
+   "logoURL": "https://kaansibay.github.io/radio-catalogue/logos/wcpe-the-classical-station.png?v=69513fdd5743",
+   "note": null,
+   "moods": [
+    "reading"
+   ],
+   "curatorNote": "A listener-supported classical station that has broadcast around the clock for decades, with warm announcers and no ads."
+  },
+  {
+   "id": "france-musique-ocora-musiques-du-monde",
+   "name": "France Musique: Ocora Musiques du monde",
+   "country": "FR",
+   "genre": "World traditional",
+   "streamURL": "https://icecast.radiofrance.fr/francemusiqueocoramonde-hifi.aac",
+   "logoURL": null,
+   "note": null,
+   "logoStyle": "generated",
+   "moods": [
+    "reading"
+   ],
+   "curatorNote": "Traditional music of the world from the Ocora archive: a real gem, but not always calm (drums, chants)."
+  },
+  {
+   "id": "radio-swiss-jazz",
+   "name": "Radio Swiss Jazz",
+   "country": "CH",
+   "genre": "Jazz",
+   "streamURL": "https://stream.srg-ssr.ch/srgssr/rsj/aac/192",
+   "logoURL": "https://kaansibay.github.io/radio-catalogue/logos/radio-swiss-jazz.png?v=1d1a7b390f42",
+   "note": null,
+   "moods": [
+    "cafe"
+   ],
+   "curatorNote": "Jazz, soul and blues all day with no talk and no ads: Swiss public radio at its most relaxed."
+  },
+  {
+   "id": "tsf-jazz",
+   "name": "TSF Jazz",
+   "country": "FR",
+   "genre": "Jazz",
+   "streamURL": "https://tsfjazz.ice.infomaniak.ch/tsfjazz-high.mp3",
+   "logoURL": "https://kaansibay.github.io/radio-catalogue/logos/tsf-jazz.png?v=27becc3925d6",
+   "note": null,
+   "moods": [
+    "cafe"
+   ],
+   "curatorNote": "The Paris jazz station: classics, new jazz and soul, with the feel of a café on the Left Bank."
+  },
+  {
+   "id": "radio-batuta-mpb",
+   "name": "Rádio Batuta: MPB",
+   "country": "BR",
+   "genre": "MPB / Samba",
+   "streamURL": "https://radioims.out.airtime.pro/radioims_a",
+   "logoURL": null,
+   "note": null,
+   "logoStyle": "generated",
+   "moods": [
+    "cafe"
+   ],
+   "curatorNote": "Brazilian music from the archive of a cultural institute: samba, bossa nova, choro and MPB, from old records to today."
+  },
+  {
+   "id": "nts-poolside",
+   "name": "NTS: Poolside",
+   "country": "UK",
+   "genre": "Balearic",
+   "streamURL": "https://stream-mixtape-geo.ntslive.net/mixtape4",
+   "logoURL": "https://kaansibay.github.io/radio-catalogue/logos/nts-poolside.png?v=240d9fd630db",
+   "note": null,
+   "moods": [
+    "cafe"
+   ],
+   "curatorNote": "Balearic, boogie and sophisti-pop for sunny afternoons: a terrace café in sound."
+  },
+  {
+   "id": "fip-monde-fip-world",
+   "name": "FIP Monde (FIP World)",
+   "country": "FR",
+   "genre": "World",
+   "streamURL": "https://icecast.radiofrance.fr/fipworld-hifi.aac",
+   "logoURL": "https://kaansibay.github.io/radio-catalogue/logos/fip-monde-fip-world.png?v=ef1ef7d70929",
+   "note": null,
+   "moods": [
+    "cafe"
+   ],
+   "curatorNote": "FIP's world music channel: Malian guitars, Brazilian grooves, Ethiopian jazz and Arabic soul in one gentle flow."
+  },
+  {
+   "id": "radio-alhara",
+   "name": "Radio alHara",
+   "country": "PS",
+   "genre": "Arabic / Eclectic",
+   "streamURL": "https://stream.radioalhara.net/ra",
+   "logoURL": null,
+   "note": null,
+   "logoStyle": "generated",
+   "moods": [
+    "cafe"
+   ],
+   "curatorNote": "\"The neighbourhood\" in Arabic: a community radio from Bethlehem that shares Arab music, dabke, folk and new sounds with the world."
+  },
+  {
+   "id": "dr-p8-jazz",
+   "name": "DR P8 Jazz",
+   "country": "DK",
+   "genre": "Jazz",
+   "streamURL": "https://live-icy.dr.dk/A/A22H.mp3",
+   "logoURL": null,
+   "note": null,
+   "logoStyle": "generated",
+   "moods": [
+    "cafe"
+   ],
+   "curatorNote": "Danish public jazz radio: Copenhagen has a deep jazz history, and this channel plays it with care."
+  },
+  {
+   "id": "radio-paradise-global-mix",
+   "name": "Radio Paradise: Global Mix",
+   "country": "US",
+   "genre": "World / Eclectic",
+   "streamURL": "https://stream.radioparadise.com/global-320",
+   "logoURL": "https://kaansibay.github.io/radio-catalogue/logos/radio-paradise-global-mix.png?v=42e6fda95eb6",
+   "note": null,
+   "moods": [
+    "cafe"
+   ],
+   "curatorNote": "Radio Paradise's world mix: songs from every continent, blended so well that the borders disappear."
+  },
+  {
+   "id": "worldwide-fm",
+   "name": "Worldwide FM",
+   "country": "UK",
+   "genre": "Global soul / Jazz",
+   "streamURL": "https://worldwide-fm.radiocult.fm/stream",
+   "logoURL": "https://kaansibay.github.io/radio-catalogue/logos/worldwide-fm.png?v=a767ce55f3b5",
+   "note": null,
+   "moods": [
+    "cafe"
+   ],
+   "curatorNote": "Gilles Peterson's global station: jazz, soul, Brazilian, African and electronic music from hosts around the world."
+  },
+  {
+   "id": "jazz-sakura",
+   "name": "Jazz Sakura",
+   "country": "JP",
+   "genre": "Japanese jazz",
+   "streamURL": "https://kathy.torontocast.com:3330/;",
+   "logoURL": null,
+   "note": null,
+   "logoStyle": "generated",
+   "moods": [
+    "cafe"
+   ],
+   "curatorNote": "Japanese jazz from the Showa years to today: the sound of a Tokyo kissaten (jazz café)."
+  },
+  {
+   "id": "ambient-sleeping-pill",
+   "name": "Ambient Sleeping Pill",
+   "country": "US",
+   "genre": "Ambient",
+   "streamURL": "https://radio.stereoscenic.com/asp-h",
+   "logoURL": "https://kaansibay.github.io/radio-catalogue/logos/ambient-sleeping-pill.png?v=e3c27e940ceb",
+   "note": null,
+   "moods": [
+    "sleep"
+   ],
+   "curatorNote": "Made for sleep: slow, beatless ambient with no sudden sounds, no talk and no ads."
+  },
+  {
+   "id": "radio-paradise-serenity",
+   "name": "Radio Paradise: Serenity",
+   "country": "US",
+   "genre": "Ambient",
+   "streamURL": "https://stream.radioparadise.com/serenity",
+   "logoURL": "https://kaansibay.github.io/radio-catalogue/logos/radio-paradise-serenity.png?v=42e6fda95eb6",
+   "note": null,
+   "moods": [
+    "sleep"
+   ],
+   "curatorNote": "Radio Paradise's quietest channel: ambient music and nature sounds, with nothing to wake you."
+  },
+  {
+   "id": "nts-field-recordings",
+   "name": "NTS: Field Recordings",
+   "country": "UK",
+   "genre": "Field recordings",
+   "streamURL": "https://stream-mixtape-geo.ntslive.net/mixtape23",
+   "logoURL": "https://kaansibay.github.io/radio-catalogue/logos/nts-field-recordings.png?v=e620784225aa",
+   "note": null,
+   "moods": [
+    "sleep"
+   ],
+   "curatorNote": "Natural sound recorded by NTS listeners around the world: rain, forests, harbours and night insects."
+  },
+  {
+   "id": "ambiland-spatial",
+   "name": "Ambiland: Spatial",
+   "country": "SI",
+   "genre": "Ambient",
+   "streamURL": "https://radio.ambiland.space/spatial.mp3",
+   "logoURL": "https://kaansibay.github.io/radio-catalogue/logos/ambiland-spatial.png?v=2c3e5a359d21",
+   "note": null,
+   "moods": [
+    "sleep"
+   ],
+   "curatorNote": "A small European ambient station with a deep-space feel: soft, wide and slow."
+  },
+  {
+   "id": "ambient-fm",
+   "name": "ambient.fm",
+   "country": "US",
+   "genre": "Ambient",
+   "streamURL": "https://ambient.fm/live/",
+   "logoURL": "https://kaansibay.github.io/radio-catalogue/logos/ambient-fm.png?v=7e169f9359c4",
+   "note": null,
+   "moods": [
+    "sleep"
+   ],
+   "curatorNote": "\"Made by humans\": long ambient sessions chosen by people, not by a playlist engine."
+  },
+  {
+   "id": "cafe-del-mar-calm",
+   "name": "Café del Mar: Calm",
+   "country": "ES",
+   "genre": "Ambient / Calm",
+   "streamURL": "https://streamer.radio.co/sb748f24ad/listen",
+   "logoURL": "https://kaansibay.github.io/radio-catalogue/logos/cafe-del-mar-calm.png?v=bb1f461204d7",
+   "note": null,
+   "moods": [
+    "sleep"
+   ],
+   "curatorNote": "The quiet channel of the Ibiza sunset bar: during the test it played Hiroshi Yoshimura, a Japanese ambient pioneer."
+  },
+  {
+   "id": "ambiland-live",
+   "name": "Ambiland: Live",
+   "country": "SI",
+   "genre": "Ambient",
+   "streamURL": "https://radio.ambiland.space/live.mp3",
+   "logoURL": "https://kaansibay.github.io/radio-catalogue/logos/ambiland-live.png?v=2c3e5a359d21",
+   "note": null,
+   "moods": [
+    "sleep"
+   ],
+   "curatorNote": "The main channel of Ambiland: soft ambient, a little brighter than Spatial."
   }
  ]
 }
