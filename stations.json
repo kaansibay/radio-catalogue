@@ -1,197 +1,21 @@
 {
  "schemaVersion": 1,
- "version": "2026-12-01T06:56:55Z",
- "generatedAt": "2026-12-01T06:56:55Z",
+ "version": "2026-12-01T18:39:46Z",
+ "generatedAt": "2026-12-01T18:39:46Z",
  "stations": [
-  {
-   "id": "bbc-radio-1",
-   "name": "BBC Radio 1",
-   "country": "UK",
-   "genre": "Pop",
-   "streamURL": "https://as-hls-ww-live.akamaized.net/pool_01505109/live/ww/bbc_radio_one/bbc_radio_one.isml/bbc_radio_one-audio%3d128000.norewind.m3u8",
-   "logoURL": "https://kaansibay.github.io/radio-catalogue/logos/bbc-radio-1.png?v=8fb695c2f5e0",
-   "note": "HLS",
-   "health": {
-    "status": "ok",
-    "consecutiveFailures": 0,
-    "logo": "ok",
-    "checkedAt": "2026-11-30T04:42:25Z",
-    "nightly": false
-   }
-  },
-  {
-   "id": "bbc-radio-4",
-   "name": "BBC Radio 4",
-   "country": "UK",
-   "genre": "Talk",
-   "streamURL": "https://as-hls-ww-live.akamaized.net/pool_55057080/live/ww/bbc_radio_fourfm/bbc_radio_fourfm.isml/bbc_radio_fourfm-audio=320000.norewind.m3u8",
-   "logoURL": "https://kaansibay.github.io/radio-catalogue/logos/bbc-radio-4.png?v=37c2639fa1b4",
-   "note": "HLS",
-   "health": {
-    "status": "ok",
-    "consecutiveFailures": 0,
-    "logo": "ok",
-    "checkedAt": "2026-11-30T04:42:25Z",
-    "nightly": false
-   }
-  },
-  {
-   "id": "bbc-world-service",
-   "name": "BBC World Service",
-   "country": "UK",
-   "genre": "News",
-   "streamURL": "https://stream.live.vc.bbcmedia.co.uk/bbc_world_service",
-   "logoURL": "https://kaansibay.github.io/radio-catalogue/logos/bbc-world-service.png?v=8e8fda36eafd",
-   "note": null,
-   "health": {
-    "status": "ok",
-    "consecutiveFailures": 0,
-    "logo": "ok",
-    "checkedAt": "2026-11-30T04:42:25Z",
-    "nightly": false
-   }
-  },
-  {
-   "id": "capital",
-   "name": "Capital",
-   "country": "UK",
-   "genre": "Hits",
-   "streamURL": "https://media-ssl.musicradio.com/CapitalUK",
-   "logoURL": "https://kaansibay.github.io/radio-catalogue/logos/capital.png?v=99a86bdee37a",
-   "note": null,
-   "health": {
-    "status": "ok",
-    "consecutiveFailures": 0,
-    "logo": "ok",
-    "checkedAt": "2026-11-30T04:42:25Z",
-    "nightly": false
-   }
-  },
-  {
-   "id": "heart-80s",
-   "name": "Heart 80s",
-   "country": "UK",
-   "genre": "80s",
-   "streamURL": "https://media-ssl.musicradio.com/Heart80sMP3",
-   "logoURL": "https://kaansibay.github.io/radio-catalogue/logos/heart-80s.png?v=755b55079a03",
-   "note": null,
-   "health": {
-    "status": "ok",
-    "consecutiveFailures": 0,
-    "logo": "ok",
-    "checkedAt": "2026-11-30T04:42:25Z",
-    "nightly": false
-   }
-  },
-  {
-   "id": "classic-fm",
-   "name": "Classic FM",
-   "country": "UK",
-   "genre": "Classical",
-   "streamURL": "https://ice-sov.musicradio.com/ClassicFMHD?hdauth=:2000000000:a290d4b39a16153061d4c743008b9fe8d424a7e5ec6469d40acf51fdcd336e80",
-   "logoURL": "https://kaansibay.github.io/radio-catalogue/logos/classic-fm.png?v=b6ab6ad5bb10",
-   "note": null,
-   "health": {
-    "status": "ok",
-    "consecutiveFailures": 0,
-    "logo": "ok",
-    "checkedAt": "2026-11-30T04:42:25Z",
-    "nightly": false
-   }
-  },
-  {
-   "id": "lbc",
-   "name": "LBC",
-   "country": "UK",
-   "genre": "Talk",
-   "streamURL": "https://media-sov.musicradio.com/LBC973MP3Low",
-   "logoURL": "https://kaansibay.github.io/radio-catalogue/logos/lbc.png?v=baadcd9d4759",
-   "note": null,
-   "health": {
-    "status": "ok",
-    "consecutiveFailures": 0,
-    "logo": "ok",
-    "checkedAt": "2026-11-30T04:42:25Z",
-    "nightly": false
-   }
-  },
-  {
-   "id": "radio-x",
-   "name": "Radio X",
-   "country": "UK",
-   "genre": "Indie",
-   "streamURL": "https://media-the.musicradio.com/RadioXUK",
-   "logoURL": "https://kaansibay.github.io/radio-catalogue/logos/radio-x.png?v=d7299c91fce7",
-   "note": null,
-   "health": {
-    "status": "ok",
-    "consecutiveFailures": 0,
-    "logo": "ok",
-    "checkedAt": "2026-11-30T04:42:25Z",
-    "nightly": false
-   }
-  },
-  {
-   "id": "planet-rock",
-   "name": "Planet Rock",
-   "country": "UK",
-   "genre": "Rock",
-   "streamURL": "https://stream-mz.hellorayo.co.uk/planetrock.aac?direct=true&aw_0_1st.playerid=BMUK_Airable&aw_0_1st.skey=6778249992",
-   "logoURL": "https://kaansibay.github.io/radio-catalogue/logos/planet-rock.png?v=2bf69299a46a",
-   "note": null,
-   "health": {
-    "status": "ok",
-    "consecutiveFailures": 0,
-    "logo": "ok",
-    "checkedAt": "2026-11-30T04:42:25Z",
-    "nightly": false
-   }
-  },
-  {
-   "id": "npr",
-   "name": "NPR",
-   "country": "US",
-   "genre": "News",
-   "streamURL": "https://npr-ice.streamguys1.com/live.mp3",
-   "logoURL": "https://kaansibay.github.io/radio-catalogue/logos/npr.png?v=db23a272df9a",
-   "note": null,
-   "health": {
-    "status": "ok",
-    "consecutiveFailures": 0,
-    "logo": "ok",
-    "checkedAt": "2026-11-30T04:42:25Z",
-    "nightly": false
-   }
-  },
   {
    "id": "kexp",
    "name": "KEXP",
    "country": "US",
    "genre": "Alternative",
-   "streamURL": "https://kexp.streamguys1.com/kexp160.aac?listenerid=f4bcb5c771d830fbdd4195088a946ea6&awparams=companionAds%3Atrue",
+   "streamURL": "https://kexp.streamguys1.com/kexp160.aac",
    "logoURL": "https://kaansibay.github.io/radio-catalogue/logos/kexp.png?v=cddc472614d5",
    "note": null,
    "health": {
     "status": "ok",
     "consecutiveFailures": 0,
     "logo": "ok",
-    "checkedAt": "2026-11-30T04:42:25Z",
-    "nightly": false
-   }
-  },
-  {
-   "id": "wnyc-93-9",
-   "name": "WNYC 93.9",
-   "country": "US",
-   "genre": "News",
-   "streamURL": "https://fm939.wnyc.org/wnycfm.aac",
-   "logoURL": "https://kaansibay.github.io/radio-catalogue/logos/wnyc-93-9.png?v=d533240ffa40",
-   "note": null,
-   "health": {
-    "status": "ok",
-    "consecutiveFailures": 0,
-    "logo": "ok",
-    "checkedAt": "2026-11-30T04:42:25Z",
+    "checkedAt": "2026-12-01T18:39:46Z",
     "nightly": false
    }
   },
@@ -207,87 +31,7 @@
     "status": "ok",
     "consecutiveFailures": 0,
     "logo": "ok",
-    "checkedAt": "2026-11-30T04:42:25Z",
-    "nightly": false
-   }
-  },
-  {
-   "id": "somafm-groove-salad",
-   "name": "SomaFM Groove Salad",
-   "country": "US",
-   "genre": "Chillout",
-   "streamURL": "https://ice2.somafm.com/groovesalad-128-mp3",
-   "logoURL": "https://kaansibay.github.io/radio-catalogue/logos/somafm-groove-salad.png?v=5a285a563ca3",
-   "note": null,
-   "health": {
-    "status": "ok",
-    "consecutiveFailures": 0,
-    "logo": "ok",
-    "checkedAt": "2026-11-30T04:42:25Z",
-    "nightly": false
-   }
-  },
-  {
-   "id": "102-7-kiis-fm",
-   "name": "102.7 KIIS FM",
-   "country": "US",
-   "genre": "Hits",
-   "streamURL": "https://stream.revma.ihrhls.com/zc185",
-   "logoURL": "https://kaansibay.github.io/radio-catalogue/logos/102-7-kiis-fm.png?v=cb0090f93ca1",
-   "note": null,
-   "health": {
-    "status": "ok",
-    "consecutiveFailures": 0,
-    "logo": "ok",
-    "checkedAt": "2026-11-30T04:42:25Z",
-    "nightly": false
-   }
-  },
-  {
-   "id": "977-country",
-   "name": ".977 Country",
-   "country": "US",
-   "genre": "Country",
-   "streamURL": "https://24293.live.streamtheworld.com/977_COUNTRY_SC",
-   "logoURL": "https://kaansibay.github.io/radio-catalogue/logos/977-country.png?v=89f2126c63ac",
-   "note": null,
-   "health": {
-    "status": "ok",
-    "consecutiveFailures": 0,
-    "logo": "ok",
-    "checkedAt": "2026-11-30T04:42:25Z",
-    "nightly": false
-   }
-  },
-  {
-   "id": "fox-news-radio",
-   "name": "Fox News Radio",
-   "country": "US",
-   "genre": "News",
-   "streamURL": "https://live.amperwave.net/direct/foxnewsradio-foxnewsradioaac-imc?source=fnr.web",
-   "logoURL": "https://kaansibay.github.io/radio-catalogue/logos/fox-news-radio.png?v=4378ff1a959e",
-   "note": null,
-   "health": {
-    "status": "ok",
-    "consecutiveFailures": 0,
-    "logo": "ok",
-    "checkedAt": "2026-11-30T04:42:25Z",
-    "nightly": false
-   }
-  },
-  {
-   "id": "101-smooth-jazz",
-   "name": "101 Smooth Jazz",
-   "country": "US",
-   "genre": "Jazz",
-   "streamURL": "https://jking.cdnstream1.com/b22139_128mp3",
-   "logoURL": "https://kaansibay.github.io/radio-catalogue/logos/101-smooth-jazz.png?v=933b83152c41",
-   "note": null,
-   "health": {
-    "status": "ok",
-    "consecutiveFailures": 0,
-    "logo": "ok",
-    "checkedAt": "2026-11-30T04:42:25Z",
+    "checkedAt": "2026-12-01T18:39:46Z",
     "nightly": false
    }
   },
@@ -296,190 +40,14 @@
    "name": "Chilltrax",
    "country": "US",
    "genre": "Chillout",
-   "streamURL": "http://server1.chilltrax.com:9000/",
+   "streamURL": "https://streamssl.chilltrax.com/stream",
    "logoURL": "https://kaansibay.github.io/radio-catalogue/logos/chilltrax.png?v=4cb0a66c68d0",
    "note": "Old Shoutcast, http only (ATS domain exception)",
    "health": {
     "status": "ok",
     "consecutiveFailures": 0,
     "logo": "ok",
-    "checkedAt": "2026-11-30T04:42:25Z",
-    "nightly": false
-   }
-  },
-  {
-   "id": "los40",
-   "name": "LOS40",
-   "country": "ES",
-   "genre": "Hits",
-   "streamURL": "https://20103.live.streamtheworld.com/LOS40_SC",
-   "logoURL": "https://kaansibay.github.io/radio-catalogue/logos/los40.png?v=d79c66914838",
-   "note": null,
-   "health": {
-    "status": "ok",
-    "consecutiveFailures": 0,
-    "logo": "ok",
-    "checkedAt": "2026-11-30T04:42:25Z",
-    "nightly": false
-   }
-  },
-  {
-   "id": "cadena-ser",
-   "name": "Cadena SER",
-   "country": "ES",
-   "genre": "Talk",
-   "streamURL": "http://server7.20comunicacion.com:8040/",
-   "logoURL": "https://kaansibay.github.io/radio-catalogue/logos/cadena-ser.png?v=264b7c906e5e",
-   "note": "http only (ATS domain exception)",
-   "health": {
-    "status": "ok",
-    "consecutiveFailures": 0,
-    "logo": "ok",
-    "checkedAt": "2026-11-30T04:42:25Z",
-    "nightly": false
-   }
-  },
-  {
-   "id": "cope",
-   "name": "COPE",
-   "country": "ES",
-   "genre": "Talk",
-   "streamURL": "https://net1-cope-rrcast.flumotion.com/cope/net1-low.mp3",
-   "logoURL": "https://kaansibay.github.io/radio-catalogue/logos/cope.png?v=a53fff869750",
-   "note": null,
-   "health": {
-    "status": "ok",
-    "consecutiveFailures": 0,
-    "logo": "ok",
-    "checkedAt": "2026-11-30T04:42:25Z",
-    "nightly": false
-   }
-  },
-  {
-   "id": "cadena-100",
-   "name": "Cadena 100",
-   "country": "ES",
-   "genre": "Pop",
-   "streamURL": "https://cadena100-streamers-mp3.flumotion.com/cope/cadena100.mp3",
-   "logoURL": "https://kaansibay.github.io/radio-catalogue/logos/cadena-100.png?v=c78ca06badb8",
-   "note": null,
-   "health": {
-    "status": "ok",
-    "consecutiveFailures": 0,
-    "logo": "ok",
-    "checkedAt": "2026-11-30T04:42:25Z",
-    "nightly": false
-   }
-  },
-  {
-   "id": "cadena-dial",
-   "name": "Cadena Dial",
-   "country": "ES",
-   "genre": "Spanish pop",
-   "streamURL": "https://playerservices.streamtheworld.com/api/livestream-redirect/CADENADIAL.mp3",
-   "logoURL": "https://kaansibay.github.io/radio-catalogue/logos/cadena-dial.png?v=66fca07465db",
-   "note": null,
-   "health": {
-    "status": "ok",
-    "consecutiveFailures": 0,
-    "logo": "ok",
-    "checkedAt": "2026-11-30T04:42:25Z",
-    "nightly": false
-   }
-  },
-  {
-   "id": "rock-fm",
-   "name": "Rock FM",
-   "country": "ES",
-   "genre": "Rock",
-   "streamURL": "https://rockfm-cope-rrcast.flumotion.com/cope/rockfm-low.mp3",
-   "logoURL": "https://kaansibay.github.io/radio-catalogue/logos/rock-fm.png?v=49e84b3780b4",
-   "note": null,
-   "health": {
-    "status": "ok",
-    "consecutiveFailures": 0,
-    "logo": "ok",
-    "checkedAt": "2026-11-30T04:42:25Z",
-    "nightly": false
-   }
-  },
-  {
-   "id": "radio-marca",
-   "name": "Radio Marca",
-   "country": "ES",
-   "genre": "Sport",
-   "streamURL": "https://www.marca.com/radio/geoblock/getSrcApp.php?dial=Nacional&dist=radiomarcaweb",
-   "logoURL": "https://kaansibay.github.io/radio-catalogue/logos/radio-marca.png?v=d0e341c80d1d",
-   "note": null,
-   "health": {
-    "status": "ok",
-    "consecutiveFailures": 0,
-    "logo": "ok",
-    "checkedAt": "2026-11-30T04:42:25Z",
-    "nightly": false
-   }
-  },
-  {
-   "id": "rac1",
-   "name": "RAC1",
-   "country": "ES",
-   "genre": "Talk",
-   "streamURL": "https://playerservices.streamtheworld.com/api/livestream-redirect/RAC_MES_1.mp3",
-   "logoURL": "https://kaansibay.github.io/radio-catalogue/logos/rac1.png?v=fa4e7cf25612",
-   "note": null,
-   "health": {
-    "status": "ok",
-    "consecutiveFailures": 0,
-    "logo": "ok",
-    "checkedAt": "2026-11-30T04:42:25Z",
-    "nightly": false
-   }
-  },
-  {
-   "id": "onda-cero",
-   "name": "Onda Cero",
-   "country": "ES",
-   "genre": "Talk",
-   "streamURL": "https://atres-live.ondacero.es/live/ondacero/bitrate_1.m3u8",
-   "logoURL": "https://kaansibay.github.io/radio-catalogue/logos/onda-cero.png?v=d82fb8dd7cc9",
-   "note": null,
-   "health": {
-    "status": "ok",
-    "consecutiveFailures": 0,
-    "logo": "ok",
-    "checkedAt": "2026-11-30T04:42:25Z",
-    "nightly": false
-   }
-  },
-  {
-   "id": "los40-urban",
-   "name": "LOS40 Urban",
-   "country": "ES",
-   "genre": "Urbano",
-   "streamURL": "https://playerservices.streamtheworld.com/api/livestream-redirect/LOS40_URBAN.mp3",
-   "logoURL": "https://kaansibay.github.io/radio-catalogue/logos/los40-urban.png?v=ba87a5be849b",
-   "note": null,
-   "health": {
-    "status": "ok",
-    "consecutiveFailures": 0,
-    "logo": "ok",
-    "checkedAt": "2026-11-30T04:42:25Z",
-    "nightly": false
-   }
-  },
-  {
-   "id": "flaix-fm",
-   "name": "Flaix FM",
-   "country": "ES",
-   "genre": "Urbano",
-   "streamURL": "https://stream.flaixfm.cat/icecast",
-   "logoURL": "https://kaansibay.github.io/radio-catalogue/logos/flaix-fm.png?v=43f27b9b0040",
-   "note": "Redirects to a tokenised CDN URL: keep this one",
-   "health": {
-    "status": "ok",
-    "consecutiveFailures": 0,
-    "logo": "ok",
-    "checkedAt": "2026-11-30T04:42:25Z",
+    "checkedAt": "2026-12-01T18:39:46Z",
     "nightly": false
    }
   },
@@ -495,55 +63,7 @@
     "status": "ok",
     "consecutiveFailures": 0,
     "logo": "ok",
-    "checkedAt": "2026-11-30T04:42:25Z",
-    "nightly": false
-   }
-  },
-  {
-   "id": "nostalgie",
-   "name": "Nostalgie",
-   "country": "FR",
-   "genre": "Oldies",
-   "streamURL": "https://streaming.nrjaudio.fm/oua8a3w2dqao",
-   "logoURL": "https://kaansibay.github.io/radio-catalogue/logos/nostalgie.png?v=47b99a6c68c9",
-   "note": null,
-   "health": {
-    "status": "ok",
-    "consecutiveFailures": 0,
-    "logo": "ok",
-    "checkedAt": "2026-11-30T04:42:25Z",
-    "nightly": false
-   }
-  },
-  {
-   "id": "cherie-fm",
-   "name": "Chérie FM",
-   "country": "FR",
-   "genre": "Pop",
-   "streamURL": "https://streaming.nrjaudio.fm/ouuku85n3nje",
-   "logoURL": "https://kaansibay.github.io/radio-catalogue/logos/cherie-fm.png?v=594d1679686c",
-   "note": null,
-   "health": {
-    "status": "ok",
-    "consecutiveFailures": 0,
-    "logo": "ok",
-    "checkedAt": "2026-11-30T04:42:25Z",
-    "nightly": false
-   }
-  },
-  {
-   "id": "rfm",
-   "name": "RFM",
-   "country": "FR",
-   "genre": "Pop",
-   "streamURL": "https://stream.rfm.fr/rfm.mp3",
-   "logoURL": "https://kaansibay.github.io/radio-catalogue/logos/rfm.png?v=a5d805fda410",
-   "note": null,
-   "health": {
-    "status": "ok",
-    "consecutiveFailures": 0,
-    "logo": "ok",
-    "checkedAt": "2026-11-30T04:42:25Z",
+    "checkedAt": "2026-12-01T18:39:46Z",
     "nightly": false
    }
   },
@@ -559,23 +79,7 @@
     "status": "ok",
     "consecutiveFailures": 0,
     "logo": "ok",
-    "checkedAt": "2026-11-30T04:42:25Z",
-    "nightly": false
-   }
-  },
-  {
-   "id": "nrj",
-   "name": "NRJ",
-   "country": "FR",
-   "genre": "Hits",
-   "streamURL": "https://streaming.nrjaudio.fm/ou5k6tirv93h",
-   "logoURL": "https://kaansibay.github.io/radio-catalogue/logos/nrj.png?v=bb0c566d2aee",
-   "note": null,
-   "health": {
-    "status": "ok",
-    "consecutiveFailures": 0,
-    "logo": "ok",
-    "checkedAt": "2026-11-30T04:42:25Z",
+    "checkedAt": "2026-12-01T18:39:46Z",
     "nightly": false
    }
   },
@@ -591,231 +95,7 @@
     "status": "ok",
     "consecutiveFailures": 0,
     "logo": "ok",
-    "checkedAt": "2026-11-30T04:42:25Z",
-    "nightly": false
-   }
-  },
-  {
-   "id": "chante-france",
-   "name": "Chante France",
-   "country": "FR",
-   "genre": "Chanson",
-   "streamURL": "https://stream.chantefrance.com/Chante_France",
-   "logoURL": "https://kaansibay.github.io/radio-catalogue/logos/chante-france.png?v=cdb525fc8c18",
-   "note": null,
-   "health": {
-    "status": "ok",
-    "consecutiveFailures": 0,
-    "logo": "ok",
-    "checkedAt": "2026-11-30T04:42:25Z",
-    "nightly": false
-   }
-  },
-  {
-   "id": "skyrock",
-   "name": "Skyrock",
-   "country": "FR",
-   "genre": "Rap",
-   "streamURL": "https://icecast.skyrock.net/s/natio_mp3_128k",
-   "logoURL": "https://kaansibay.github.io/radio-catalogue/logos/skyrock.png?v=fabedcf785a3",
-   "note": null,
-   "health": {
-    "status": "ok",
-    "consecutiveFailures": 0,
-    "logo": "ok",
-    "checkedAt": "2026-11-30T04:42:25Z",
-    "nightly": false
-   }
-  },
-  {
-   "id": "mouv",
-   "name": "Mouv'",
-   "country": "FR",
-   "genre": "Hip-hop",
-   "streamURL": "https://stream.radiofrance.fr/mouv/mouv.m3u8",
-   "logoURL": "https://kaansibay.github.io/radio-catalogue/logos/mouv.png?v=7e8a61521b88",
-   "note": "HLS",
-   "health": {
-    "status": "ok",
-    "consecutiveFailures": 0,
-    "logo": "ok",
-    "checkedAt": "2026-11-30T04:42:25Z",
-    "nightly": false
-   }
-  },
-  {
-   "id": "generations",
-   "name": "Generations",
-   "country": "FR",
-   "genre": "Rap",
-   "streamURL": "https://generationfm.ice.infomaniak.ch/generationfm-high.mp3",
-   "logoURL": "https://kaansibay.github.io/radio-catalogue/logos/generations.png?v=58c2b4148ab2",
-   "note": null,
-   "health": {
-    "status": "ok",
-    "consecutiveFailures": 0,
-    "logo": "ok",
-    "checkedAt": "2026-11-30T04:42:25Z",
-    "nightly": false
-   }
-  },
-  {
-   "id": "rtl-102-5",
-   "name": "RTL 102.5",
-   "country": "IT",
-   "genre": "Hits",
-   "streamURL": "https://dd782ed59e2a4e86aabf6fc508674b59.msvdn.net/live/S97044836/tbbP8T1ZRPBL/playlist_audio.m3u8",
-   "logoURL": "https://kaansibay.github.io/radio-catalogue/logos/rtl-102-5.png?v=dfc6b1599808",
-   "note": "HLS",
-   "health": {
-    "status": "ok",
-    "consecutiveFailures": 0,
-    "logo": "ok",
-    "checkedAt": "2026-11-30T04:42:25Z",
-    "nightly": false
-   }
-  },
-  {
-   "id": "radio-italia",
-   "name": "Radio Italia",
-   "country": "IT",
-   "genre": "Italian pop",
-   "streamURL": "https://radioitaliasmi.akamaized.net/hls/live/2093120/RISMI/master.m3u8",
-   "logoURL": "https://kaansibay.github.io/radio-catalogue/logos/radio-italia.png?v=da6a99392624",
-   "note": "HLS",
-   "health": {
-    "status": "ok",
-    "consecutiveFailures": 0,
-    "logo": "ok",
-    "checkedAt": "2026-11-30T04:42:25Z",
-    "nightly": false
-   }
-  },
-  {
-   "id": "rds",
-   "name": "RDS",
-   "country": "IT",
-   "genre": "Pop",
-   "streamURL": "https://stream.rds.radio/audio/rds.stream_aac/playlist.m3u8",
-   "logoURL": "https://kaansibay.github.io/radio-catalogue/logos/rds.png?v=78627d45c46c",
-   "note": "HLS",
-   "health": {
-    "status": "ok",
-    "consecutiveFailures": 0,
-    "logo": "ok",
-    "checkedAt": "2026-11-30T04:42:25Z",
-    "nightly": false
-   }
-  },
-  {
-   "id": "rai-radio-2",
-   "name": "Rai Radio 2",
-   "country": "IT",
-   "genre": "Pop",
-   "streamURL": "https://icestreaming.rai.it/2.mp3",
-   "logoURL": "https://kaansibay.github.io/radio-catalogue/logos/rai-radio-2.png?v=ee08bb36a660",
-   "note": null,
-   "health": {
-    "status": "ok",
-    "consecutiveFailures": 0,
-    "logo": "ok",
-    "checkedAt": "2026-11-30T04:42:25Z",
-    "nightly": false
-   }
-  },
-  {
-   "id": "radio-kiss-kiss",
-   "name": "Radio Kiss Kiss",
-   "country": "IT",
-   "genre": "Pop",
-   "streamURL": "https://ice08.fluidstream.net/KissKiss.aac",
-   "logoURL": "https://kaansibay.github.io/radio-catalogue/logos/radio-kiss-kiss.png?v=823d72b9986c",
-   "note": null,
-   "health": {
-    "status": "ok",
-    "consecutiveFailures": 0,
-    "logo": "ok",
-    "checkedAt": "2026-11-30T04:42:25Z",
-    "nightly": false
-   }
-  },
-  {
-   "id": "radio-subasio",
-   "name": "Radio Subasio",
-   "country": "IT",
-   "genre": "Italian pop",
-   "streamURL": "https://icy.unitedradio.it/Subasio.mp3",
-   "logoURL": "https://kaansibay.github.io/radio-catalogue/logos/radio-subasio.png?v=d088965811e1",
-   "note": null,
-   "health": {
-    "status": "ok",
-    "consecutiveFailures": 0,
-    "logo": "ok",
-    "checkedAt": "2026-11-30T04:42:25Z",
-    "nightly": false
-   }
-  },
-  {
-   "id": "radio-bruno",
-   "name": "Radio Bruno",
-   "country": "IT",
-   "genre": "Italian pop",
-   "streamURL": "https://stream2.xdevel.com/audio1s975355-54/stream/icecast.audio",
-   "logoURL": "https://kaansibay.github.io/radio-catalogue/logos/radio-bruno.png?v=4a3b876ad3f5",
-   "note": null,
-   "health": {
-    "status": "ok",
-    "consecutiveFailures": 0,
-    "logo": "ok",
-    "checkedAt": "2026-11-30T04:42:25Z",
-    "nightly": false
-   }
-  },
-  {
-   "id": "105-rap-italia",
-   "name": "Radio 105 Rap Italia",
-   "country": "IT",
-   "genre": "Rap",
-   "streamURL": "https://icy.unitedradio.it/105RapItalia.mp3",
-   "logoURL": "https://kaansibay.github.io/radio-catalogue/logos/105-rap-italia.png?v=8fe091333deb",
-   "note": null,
-   "health": {
-    "status": "ok",
-    "consecutiveFailures": 0,
-    "logo": "ok",
-    "checkedAt": "2026-11-30T04:42:25Z",
-    "nightly": false
-   }
-  },
-  {
-   "id": "deejay-one-two-one-two",
-   "name": "Deejay One Two One Two",
-   "country": "IT",
-   "genre": "Hip-hop",
-   "streamURL": "https://4c4b867c89244861ac216426883d1ad0.msvdn.net/webradio/deejayonetwoonetwo/playlist.m3u8",
-   "logoURL": "https://kaansibay.github.io/radio-catalogue/logos/deejay-one-two-one-two.png?v=47fdb234b44e",
-   "note": "HLS",
-   "health": {
-    "status": "ok",
-    "consecutiveFailures": 0,
-    "logo": "ok",
-    "checkedAt": "2026-11-30T04:42:25Z",
-    "nightly": false
-   }
-  },
-  {
-   "id": "105-hiphop-rnb",
-   "name": "Radio 105 HipHop & RnB",
-   "country": "IT",
-   "genre": "Hip-hop",
-   "streamURL": "https://icy.unitedradio.it/105HipHopRnB.mp3",
-   "logoURL": "https://kaansibay.github.io/radio-catalogue/logos/105-hiphop-rnb.png?v=8fe091333deb",
-   "note": null,
-   "health": {
-    "status": "ok",
-    "consecutiveFailures": 0,
-    "logo": "ok",
-    "checkedAt": "2026-11-30T04:42:25Z",
+    "checkedAt": "2026-12-01T18:39:46Z",
     "nightly": false
    }
   },
@@ -831,329 +111,7 @@
     "status": "ok",
     "consecutiveFailures": 0,
     "logo": "ok",
-    "checkedAt": "2026-11-30T04:42:25Z",
-    "nightly": false
-   }
-  },
-  {
-   "id": "nativa-fm",
-   "name": "Nativa FM",
-   "country": "BR",
-   "genre": "Sertanejo",
-   "streamURL": "https://playerservices.streamtheworld.com/api/livestream-redirect/NATIVA_SPAAC.aac",
-   "logoURL": null,
-   "logoStyle": "generated",
-   "note": null,
-   "health": {
-    "status": "ok",
-    "consecutiveFailures": 0,
-    "logo": "generated",
-    "checkedAt": "2026-11-30T04:42:25Z",
-    "nightly": false
-   }
-  },
-  {
-   "id": "band-fm",
-   "name": "Band FM",
-   "country": "BR",
-   "genre": "Sertanejo",
-   "streamURL": "https://playerservices.streamtheworld.com/api/livestream-redirect/BANDFM_SPAAC.aac",
-   "logoURL": null,
-   "logoStyle": "generated",
-   "note": null,
-   "health": {
-    "status": "ok",
-    "consecutiveFailures": 0,
-    "logo": "generated",
-    "checkedAt": "2026-11-30T04:42:25Z",
-    "nightly": false
-   }
-  },
-  {
-   "id": "hunter-fm-pagode",
-   "name": "Hunter.FM Pagode",
-   "country": "BR",
-   "genre": "Pagode",
-   "streamURL": "https://live.hunter.fm/pagode_normal",
-   "logoURL": "https://kaansibay.github.io/radio-catalogue/logos/hunter-fm-pagode.png?v=6a7b3e8fcd96",
-   "note": null,
-   "health": {
-    "status": "ok",
-    "consecutiveFailures": 0,
-    "logo": "ok",
-    "checkedAt": "2026-11-30T04:42:25Z",
-    "nightly": false
-   }
-  },
-  {
-   "id": "alpha-fm-mpb",
-   "name": "Alpha FM MPB",
-   "country": "BR",
-   "genre": "MPB",
-   "streamURL": "https://playerservices.streamtheworld.com/api/livestream-redirect/ALPHAMPBAAC.aac",
-   "logoURL": "https://kaansibay.github.io/radio-catalogue/logos/alpha-fm-mpb.png?v=3153a395639b",
-   "note": null,
-   "health": {
-    "status": "ok",
-    "consecutiveFailures": 0,
-    "logo": "ok",
-    "checkedAt": "2026-11-30T04:42:25Z",
-    "nightly": false
-   }
-  },
-  {
-   "id": "fm-o-dia",
-   "name": "FM O Dia",
-   "country": "BR",
-   "genre": "Pagode",
-   "streamURL": "https://streaming.livespanel.com:20000/live",
-   "logoURL": "https://kaansibay.github.io/radio-catalogue/logos/fm-o-dia.png?v=35d4fa2870b6",
-   "note": null,
-   "health": {
-    "status": "ok",
-    "consecutiveFailures": 0,
-    "logo": "ok",
-    "checkedAt": "2026-11-30T04:42:25Z",
-    "nightly": false
-   }
-  },
-  {
-   "id": "massa-fm",
-   "name": "Massa FM",
-   "country": "BR",
-   "genre": "Sertanejo",
-   "streamURL": "https://stm01.virtualcast.com.br:8000/massasaopaulo",
-   "logoURL": "https://kaansibay.github.io/radio-catalogue/logos/massa-fm.png?v=4c043734f3ff",
-   "note": null,
-   "health": {
-    "status": "ok",
-    "consecutiveFailures": 0,
-    "logo": "ok",
-    "checkedAt": "2026-11-30T04:42:25Z",
-    "nightly": false
-   }
-  },
-  {
-   "id": "radio-liberdade",
-   "name": "Rádio Liberdade",
-   "country": "BR",
-   "genre": "Sertanejo",
-   "streamURL": "https://8335.brasilstream.com.br/stream",
-   "logoURL": "https://kaansibay.github.io/radio-catalogue/logos/radio-liberdade.png?v=4142a3042186",
-   "note": null,
-   "health": {
-    "status": "ok",
-    "consecutiveFailures": 0,
-    "logo": "ok",
-    "checkedAt": "2026-11-30T04:42:25Z",
-    "nightly": false
-   }
-  },
-  {
-   "id": "hunter-fm-sertanejo",
-   "name": "Hunter.FM Sertanejo",
-   "country": "BR",
-   "genre": "Sertanejo",
-   "streamURL": "https://live.hunter.fm/sertanejo_normal",
-   "logoURL": "https://kaansibay.github.io/radio-catalogue/logos/hunter-fm-sertanejo.png?v=6a7b3e8fcd96",
-   "note": null,
-   "health": {
-    "status": "ok",
-    "consecutiveFailures": 0,
-    "logo": "ok",
-    "checkedAt": "2026-11-30T04:42:25Z",
-    "nightly": false
-   }
-  },
-  {
-   "id": "105-fm",
-   "name": "105 FM",
-   "country": "BR",
-   "genre": "Rap",
-   "streamURL": "https://wz7.servidoresbrasil.com:8070/stream",
-   "logoURL": "https://kaansibay.github.io/radio-catalogue/logos/105-fm.png?v=7e02c220e02a",
-   "note": null,
-   "health": {
-    "status": "ok",
-    "consecutiveFailures": 0,
-    "logo": "ok",
-    "checkedAt": "2026-11-30T04:42:25Z",
-    "nightly": false
-   }
-  },
-  {
-   "id": "radio-rap-brasil",
-   "name": "Rádio Rap Brasil",
-   "country": "BR",
-   "genre": "Rap",
-   "streamURL": "https://stream.zeno.fm/7c83b37e32quv",
-   "logoURL": "https://kaansibay.github.io/radio-catalogue/logos/radio-rap-brasil.png?v=41c55b90d5e1",
-   "note": null,
-   "health": {
-    "status": "ok",
-    "consecutiveFailures": 0,
-    "logo": "ok",
-    "checkedAt": "2026-11-30T04:42:25Z",
-    "nightly": false
-   }
-  },
-  {
-   "id": "soul-one",
-   "name": "Soul One",
-   "country": "BR",
-   "genre": "Hip-hop",
-   "streamURL": "https://stream.soulone.com.br/listen/soulone/externo",
-   "logoURL": "https://kaansibay.github.io/radio-catalogue/logos/soul-one.png?v=bb2f02e0c700",
-   "note": null,
-   "health": {
-    "status": "ok",
-    "consecutiveFailures": 0,
-    "logo": "ok",
-    "checkedAt": "2026-11-30T04:42:25Z",
-    "nightly": false
-   }
-  },
-  {
-   "id": "la-mejor",
-   "name": "La Mejor",
-   "country": "MX",
-   "genre": "Regional Mexican",
-   "streamURL": "https://playerservices.streamtheworld.com/api/livestream-redirect/XERCFM_SC",
-   "logoURL": "https://kaansibay.github.io/radio-catalogue/logos/la-mejor.png?v=c5b43c4fb2ef",
-   "note": null,
-   "health": {
-    "status": "ok",
-    "consecutiveFailures": 0,
-    "logo": "ok",
-    "checkedAt": "2026-11-30T04:42:25Z",
-    "nightly": false
-   }
-  },
-  {
-   "id": "la-ke-buena",
-   "name": "La Ke Buena",
-   "country": "MX",
-   "genre": "Grupera",
-   "streamURL": "https://playerservices.streamtheworld.com/api/livestream-redirect/KEBUENA_SC",
-   "logoURL": "https://kaansibay.github.io/radio-catalogue/logos/la-ke-buena.png?v=c55903a26dfa",
-   "note": null,
-   "health": {
-    "status": "ok",
-    "consecutiveFailures": 0,
-    "logo": "ok",
-    "checkedAt": "2026-11-30T04:42:25Z",
-    "nightly": false
-   }
-  },
-  {
-   "id": "la-z",
-   "name": "La Z",
-   "country": "MX",
-   "genre": "Regional Mexican",
-   "streamURL": "https://playerservices.streamtheworld.com/api/livestream-redirect/XEQR_FMAAC.aac",
-   "logoURL": "https://kaansibay.github.io/radio-catalogue/logos/la-z.png?v=d8fe11d06bc9",
-   "note": null,
-   "health": {
-    "status": "ok",
-    "consecutiveFailures": 0,
-    "logo": "ok",
-    "checkedAt": "2026-11-30T04:42:25Z",
-    "nightly": false
-   }
-  },
-  {
-   "id": "exa-fm",
-   "name": "Exa FM",
-   "country": "MX",
-   "genre": "Pop",
-   "streamURL": "https://playerservices.streamtheworld.com/api/livestream-redirect/XHEXA_SC",
-   "logoURL": "https://kaansibay.github.io/radio-catalogue/logos/exa-fm.png?v=972848b7c1c4",
-   "note": null,
-   "health": {
-    "status": "ok",
-    "consecutiveFailures": 0,
-    "logo": "ok",
-    "checkedAt": "2026-11-30T04:42:25Z",
-    "nightly": false
-   }
-  },
-  {
-   "id": "los40-mexico",
-   "name": "Los 40 México",
-   "country": "MX",
-   "genre": "Pop",
-   "streamURL": "https://playerservices.streamtheworld.com/api/livestream-redirect/LOS40_MEXICO_SC",
-   "logoURL": "https://kaansibay.github.io/radio-catalogue/logos/los40-mexico.png?v=6633370fe5cf",
-   "note": null,
-   "health": {
-    "status": "ok",
-    "consecutiveFailures": 0,
-    "logo": "ok",
-    "checkedAt": "2026-11-30T04:42:25Z",
-    "nightly": false
-   }
-  },
-  {
-   "id": "radio-felicidad",
-   "name": "Radio Felicidad",
-   "country": "MX",
-   "genre": "Ballads",
-   "streamURL": "https://playerservices.streamtheworld.com/api/livestream-redirect/XEFRAMAAC.aac",
-   "logoURL": "https://kaansibay.github.io/radio-catalogue/logos/radio-felicidad.png?v=29e989ae2a89",
-   "note": null,
-   "health": {
-    "status": "ok",
-    "consecutiveFailures": 0,
-    "logo": "ok",
-    "checkedAt": "2026-11-30T04:42:25Z",
-    "nightly": false
-   }
-  },
-  {
-   "id": "la-comadre",
-   "name": "La Comadre",
-   "country": "MX",
-   "genre": "Grupera",
-   "streamURL": "https://playerservices.streamtheworld.com/api/livestream-redirect/XELAMAAC.aac",
-   "logoURL": "https://kaansibay.github.io/radio-catalogue/logos/la-comadre.png?v=2012debb6f39",
-   "note": null,
-   "health": {
-    "status": "ok",
-    "consecutiveFailures": 0,
-    "logo": "ok",
-    "checkedAt": "2026-11-30T04:42:25Z",
-    "nightly": false
-   }
-  },
-  {
-   "id": "chilango-radio",
-   "name": "Chilango Radio",
-   "country": "MX",
-   "genre": "Hip-hop",
-   "streamURL": "https://stream.radio.co/s938b68214/listen",
-   "logoURL": "https://kaansibay.github.io/radio-catalogue/logos/chilango-radio.png?v=87cbb63b0950",
-   "note": null,
-   "health": {
-    "status": "ok",
-    "consecutiveFailures": 0,
-    "logo": "ok",
-    "checkedAt": "2026-11-30T04:42:25Z",
-    "nightly": false
-   }
-  },
-  {
-   "id": "miled-music-hip-hop",
-   "name": "Miled Music Hip-Hop",
-   "country": "MX",
-   "genre": "Hip-hop",
-   "streamURL": "https://miledmusic9-cybertec.radioca.st/stream",
-   "logoURL": "https://kaansibay.github.io/radio-catalogue/logos/miled-music-hip-hop.png?v=d5d4877d4352",
-   "note": null,
-   "health": {
-    "status": "ok",
-    "consecutiveFailures": 0,
-    "logo": "ok",
-    "checkedAt": "2026-11-30T04:42:25Z",
+    "checkedAt": "2026-12-01T18:39:46Z",
     "nightly": false
    }
   },
@@ -1169,7 +127,423 @@
     "status": "ok",
     "consecutiveFailures": 0,
     "logo": "ok",
-    "checkedAt": "2026-11-30T04:42:25Z",
+    "checkedAt": "2026-12-01T18:39:46Z",
+    "nightly": false
+   }
+  },
+  {
+   "id": "bbc-radio-6-music",
+   "name": "BBC Radio 6 Music",
+   "country": "UK",
+   "genre": "Alternative",
+   "streamURL": "https://as-hls-ww-live.akamaized.net/pool_81827798/live/ww/bbc_6music/bbc_6music.isml/bbc_6music-audio%3d320000.norewind.m3u8",
+   "logoURL": "https://kaansibay.github.io/radio-catalogue/logos/bbc-radio-6-music.png?v=b47e46b7932a",
+   "note": null,
+   "curatorNote": "BBC's alternative music station",
+   "health": {
+    "status": "ok",
+    "consecutiveFailures": 0,
+    "logo": "broken",
+    "checkedAt": "2026-12-01T18:39:46Z",
+    "nightly": false
+   }
+  },
+  {
+   "id": "bbc-radio-3",
+   "name": "BBC Radio 3",
+   "country": "UK",
+   "genre": "Classical",
+   "streamURL": "https://as-hls-ww-live.akamaized.net/pool_23461179/live/ww/bbc_radio_three/bbc_radio_three.isml/bbc_radio_three-audio%3d320000.norewind.m3u8",
+   "logoURL": "https://kaansibay.github.io/radio-catalogue/logos/bbc-radio-3.png?v=139757f5dc9b",
+   "note": null,
+   "curatorNote": "Concerts and new music, live",
+   "health": {
+    "status": "ok",
+    "consecutiveFailures": 0,
+    "logo": "broken",
+    "checkedAt": "2026-12-01T18:39:46Z",
+    "nightly": false
+   }
+  },
+  {
+   "id": "nts-1",
+   "name": "NTS 1",
+   "country": "UK",
+   "genre": "Freeform",
+   "streamURL": "https://stream-relay-geo.ntslive.net/stream",
+   "logoURL": "https://kaansibay.github.io/radio-catalogue/logos/nts-1.png?v=e42e3cb57659",
+   "note": null,
+   "curatorNote": "London's freeform DJ radio",
+   "health": {
+    "status": "ok",
+    "consecutiveFailures": 0,
+    "logo": "broken",
+    "checkedAt": "2026-12-01T18:39:46Z",
+    "nightly": false
+   }
+  },
+  {
+   "id": "nts-2",
+   "name": "NTS 2",
+   "country": "UK",
+   "genre": "Freeform",
+   "streamURL": "https://stream-relay-geo.ntslive.net/stream2",
+   "logoURL": "https://kaansibay.github.io/radio-catalogue/logos/nts-2.png?v=e42e3cb57659",
+   "note": null,
+   "curatorNote": "NTS's second live channel",
+   "health": {
+    "status": "ok",
+    "consecutiveFailures": 0,
+    "logo": "broken",
+    "checkedAt": "2026-12-01T18:39:46Z",
+    "nightly": false
+   }
+  },
+  {
+   "id": "noods-radio",
+   "name": "Noods Radio",
+   "country": "UK",
+   "genre": "Freeform",
+   "streamURL": "https://noods-radio.radiocult.fm/stream",
+   "logoURL": "https://kaansibay.github.io/radio-catalogue/logos/noods-radio.png?v=c0625ee3a443",
+   "note": null,
+   "curatorNote": "Bristol's DIY selector radio",
+   "health": {
+    "status": "ok",
+    "consecutiveFailures": 0,
+    "logo": "broken",
+    "checkedAt": "2026-12-01T18:39:46Z",
+    "nightly": false
+   }
+  },
+  {
+   "id": "netil-radio",
+   "name": "Netil Radio",
+   "country": "UK",
+   "genre": "Freeform",
+   "streamURL": "https://netilradio.out.airtime.pro/netilradio_a",
+   "logoURL": "https://kaansibay.github.io/radio-catalogue/logos/netil-radio.png?v=f3c49769e37c",
+   "note": null,
+   "curatorNote": "Hackney DJs, all genres",
+   "health": {
+    "status": "ok",
+    "consecutiveFailures": 0,
+    "logo": "broken",
+    "checkedAt": "2026-12-01T18:39:46Z",
+    "nightly": false
+   }
+  },
+  {
+   "id": "dandelion-radio",
+   "name": "Dandelion Radio",
+   "country": "UK",
+   "genre": "Alternative",
+   "streamURL": "https://solid41.streamupsolutions.com/proxy/bqbyzdhi?mp=/stream",
+   "logoURL": "https://kaansibay.github.io/radio-catalogue/logos/dandelion-radio.png?v=c31c41d054ae",
+   "note": null,
+   "moods": [
+    "drive"
+   ],
+   "curatorNote": "In the spirit of John Peel",
+   "health": {
+    "status": "ok",
+    "consecutiveFailures": 0,
+    "logo": "broken",
+    "checkedAt": "2026-12-01T18:39:46Z",
+    "nightly": false
+   }
+  },
+  {
+   "id": "solar-radio",
+   "name": "Solar Radio",
+   "country": "UK",
+   "genre": "Soul & jazz-funk",
+   "streamURL": "https://listen-msmn.sharp-stream.com/solarhigh.mp3",
+   "logoURL": "https://kaansibay.github.io/radio-catalogue/logos/solar-radio.png?v=af19aafdba9f",
+   "note": null,
+   "curatorNote": "London's soul station",
+   "health": {
+    "status": "ok",
+    "consecutiveFailures": 0,
+    "logo": "broken",
+    "checkedAt": "2026-12-01T18:39:46Z",
+    "nightly": false
+   }
+  },
+  {
+   "id": "wfmu",
+   "name": "WFMU",
+   "country": "US",
+   "genre": "Freeform",
+   "streamURL": "https://stream0.wfmu.org/freeform-128k",
+   "logoURL": "https://kaansibay.github.io/radio-catalogue/logos/wfmu.png?v=92ad23ddf10f",
+   "note": null,
+   "curatorNote": "Freeform radio since 1958",
+   "health": {
+    "status": "ok",
+    "consecutiveFailures": 0,
+    "logo": "broken",
+    "checkedAt": "2026-12-01T18:39:46Z",
+    "nightly": false
+   }
+  },
+  {
+   "id": "dublab",
+   "name": "dublab",
+   "country": "US",
+   "genre": "Freeform",
+   "streamURL": "https://dublab.out.airtime.pro/dublab_a",
+   "logoURL": "https://kaansibay.github.io/radio-catalogue/logos/dublab.png?v=3d3dab84ee6b",
+   "note": null,
+   "curatorNote": "LA's DJ collective since 1999",
+   "health": {
+    "status": "ok",
+    "consecutiveFailures": 0,
+    "logo": "broken",
+    "checkedAt": "2026-12-01T18:39:46Z",
+    "nightly": false
+   }
+  },
+  {
+   "id": "the-lot-radio",
+   "name": "The Lot Radio",
+   "country": "US",
+   "genre": "Freeform",
+   "streamURL": "https://live-test.thelotradio.com/live/vaudio/index.m3u8",
+   "logoURL": "https://kaansibay.github.io/radio-catalogue/logos/the-lot-radio.png?v=319ca69eb38a",
+   "note": null,
+   "curatorNote": "DJs live from a NYC lot",
+   "health": {
+    "status": "ok",
+    "consecutiveFailures": 0,
+    "logo": "broken",
+    "checkedAt": "2026-12-01T18:39:46Z",
+    "nightly": false
+   }
+  },
+  {
+   "id": "kalx",
+   "name": "KALX",
+   "country": "US",
+   "genre": "Freeform",
+   "streamURL": "https://stream.kalx.berkeley.edu:8443/kalx-320.aac",
+   "logoURL": "https://kaansibay.github.io/radio-catalogue/logos/kalx.png?v=5fdeaf935792",
+   "note": null,
+   "curatorNote": "Berkeley's volunteer DJs",
+   "health": {
+    "status": "ok",
+    "consecutiveFailures": 0,
+    "logo": "broken",
+    "checkedAt": "2026-12-01T18:39:46Z",
+    "nightly": false
+   }
+  },
+  {
+   "id": "wwoz",
+   "name": "WWOZ",
+   "country": "US",
+   "genre": "Jazz & roots",
+   "streamURL": "https://wwoz-sc.streamguys1.com/wwoz-hi.mp3",
+   "logoURL": "https://kaansibay.github.io/radio-catalogue/logos/wwoz.png?v=2bff6881c62c",
+   "note": null,
+   "curatorNote": "New Orleans jazz and roots",
+   "health": {
+    "status": "ok",
+    "consecutiveFailures": 0,
+    "logo": "broken",
+    "checkedAt": "2026-12-01T18:39:46Z",
+    "nightly": false
+   }
+  },
+  {
+   "id": "jazz24",
+   "name": "Jazz24",
+   "country": "US",
+   "genre": "Jazz",
+   "streamURL": "https://knkx-live-a.edge.audiocdn.com/6285_256k",
+   "logoURL": "https://kaansibay.github.io/radio-catalogue/logos/jazz24.png?v=d3e89d729a49",
+   "note": null,
+   "curatorNote": "Jazz classics, 24 hours",
+   "health": {
+    "status": "ok",
+    "consecutiveFailures": 0,
+    "logo": "broken",
+    "checkedAt": "2026-12-01T18:39:46Z",
+    "nightly": false
+   }
+  },
+  {
+   "id": "new-sounds",
+   "name": "New Sounds",
+   "country": "US",
+   "genre": "New music",
+   "streamURL": "https://q2stream.wqxr.org/q2",
+   "logoURL": "https://kaansibay.github.io/radio-catalogue/logos/new-sounds.png?v=cf3a0e9b1d4c",
+   "note": null,
+   "moods": [
+    "focus"
+   ],
+   "curatorNote": "Genre-free listening from NYC",
+   "health": {
+    "status": "ok",
+    "consecutiveFailures": 0,
+    "logo": "broken",
+    "checkedAt": "2026-12-01T18:39:46Z",
+    "nightly": false
+   }
+  },
+  {
+   "id": "radio-paradise-mellow-mix",
+   "name": "Radio Paradise: Mellow Mix",
+   "country": "US",
+   "genre": "Mellow / Chill",
+   "streamURL": "https://stream.radioparadise.com/mellow-320",
+   "logoURL": "https://kaansibay.github.io/radio-catalogue/logos/radio-paradise-mellow-mix.png?v=a25aa2d23d99",
+   "note": null,
+   "curatorNote": "Radio Paradise, slow and soft",
+   "health": {
+    "status": "ok",
+    "consecutiveFailures": 0,
+    "logo": "broken",
+    "checkedAt": "2026-12-01T18:39:46Z",
+    "nightly": false
+   }
+  },
+  {
+   "id": "radio-relativa",
+   "name": "Radio Relativa",
+   "country": "ES",
+   "genre": "Freeform",
+   "streamURL": "https://streamer.radio.co/sd6131729c/listen",
+   "logoURL": "https://kaansibay.github.io/radio-catalogue/logos/radio-relativa.png?v=e51f2677e72c",
+   "note": null,
+   "curatorNote": "Madrid's eclectic selectors",
+   "health": {
+    "status": "ok",
+    "consecutiveFailures": 0,
+    "logo": "broken",
+    "checkedAt": "2026-12-01T18:39:46Z",
+    "nightly": false
+   }
+  },
+  {
+   "id": "gladys-palmera",
+   "name": "Gladys Palmera",
+   "country": "ES",
+   "genre": "Latin / World",
+   "streamURL": "https://streamer.radio.co/sb28a7fb81/listen",
+   "logoURL": "https://kaansibay.github.io/radio-catalogue/logos/gladys-palmera.png?v=380d43fa847f",
+   "note": null,
+   "curatorNote": "Madrid's Latin record vault",
+   "health": {
+    "status": "ok",
+    "consecutiveFailures": 0,
+    "logo": "broken",
+    "checkedAt": "2026-12-01T18:39:46Z",
+    "nightly": false
+   }
+  },
+  {
+   "id": "fip-jazz",
+   "name": "FIP Jazz",
+   "country": "FR",
+   "genre": "Jazz",
+   "streamURL": "https://icecast.radiofrance.fr/fipjazz-hifi.aac",
+   "logoURL": "https://kaansibay.github.io/radio-catalogue/logos/fip-jazz.png?v=8344eb8ff5cd",
+   "note": null,
+   "curatorNote": "FIP's hand-picked jazz flow",
+   "health": {
+    "status": "ok",
+    "consecutiveFailures": 0,
+    "logo": "broken",
+    "checkedAt": "2026-12-01T18:39:46Z",
+    "nightly": false
+   }
+  },
+  {
+   "id": "fip-reggae",
+   "name": "FIP Reggae",
+   "country": "FR",
+   "genre": "Reggae",
+   "streamURL": "https://icecast.radiofrance.fr/fipreggae-hifi.aac",
+   "logoURL": "https://kaansibay.github.io/radio-catalogue/logos/fip-reggae.png?v=df1a57392e6f",
+   "note": null,
+   "curatorNote": "Roots to dub, no talk",
+   "health": {
+    "status": "ok",
+    "consecutiveFailures": 0,
+    "logo": "broken",
+    "checkedAt": "2026-12-01T18:39:46Z",
+    "nightly": false
+   }
+  },
+  {
+   "id": "france-musique-la-jazz",
+   "name": "France Musique: La Jazz",
+   "country": "FR",
+   "genre": "Jazz",
+   "streamURL": "https://icecast.radiofrance.fr/francemusiquelajazz-hifi.aac",
+   "logoURL": null,
+   "note": null,
+   "logoStyle": "generated",
+   "curatorNote": "France Musique's jazz channel",
+   "health": {
+    "status": "ok",
+    "consecutiveFailures": 0,
+    "logo": "generated",
+    "checkedAt": "2026-12-01T18:39:46Z",
+    "nightly": false
+   }
+  },
+  {
+   "id": "france-musique-la-contemporaine",
+   "name": "France Musique: La Contemporaine",
+   "country": "FR",
+   "genre": "Contemporary classical",
+   "streamURL": "https://icecast.radiofrance.fr/francemusiquelacontemporaine-hifi.aac",
+   "logoURL": null,
+   "note": null,
+   "logoStyle": "generated",
+   "curatorNote": "Living composers, nonstop",
+   "health": {
+    "status": "ok",
+    "consecutiveFailures": 0,
+    "logo": "generated",
+    "checkedAt": "2026-12-01T18:39:46Z",
+    "nightly": false
+   }
+  },
+  {
+   "id": "lyl-radio",
+   "name": "LYL Radio",
+   "country": "FR",
+   "genre": "Freeform",
+   "streamURL": "https://icecast.lyl.live/live",
+   "logoURL": "https://kaansibay.github.io/radio-catalogue/logos/lyl-radio.png?v=223943adc6ab",
+   "note": null,
+   "curatorNote": "Lyon's free-spirited DJ radio",
+   "health": {
+    "status": "ok",
+    "consecutiveFailures": 0,
+    "logo": "broken",
+    "checkedAt": "2026-12-01T18:39:46Z",
+    "nightly": false
+   }
+  },
+  {
+   "id": "le-mellotron",
+   "name": "Le Mellotron",
+   "country": "FR",
+   "genre": "Jazz & beats",
+   "streamURL": "https://www.lemellotron.com/stream",
+   "logoURL": "https://kaansibay.github.io/radio-catalogue/logos/le-mellotron.png?v=dc6541446560",
+   "note": null,
+   "curatorNote": "Paris jazz-to-beats selectors",
+   "health": {
+    "status": "ok",
+    "consecutiveFailures": 0,
+    "logo": "broken",
+    "checkedAt": "2026-12-01T18:39:46Z",
     "nightly": false
    }
   }
@@ -1186,7 +560,14 @@
    "moods": [
     "drive"
    ],
-   "curatorNote": "Hand-built rock flow, no ads"
+   "curatorNote": "Hand-built rock flow, no ads",
+   "health": {
+    "status": "ok",
+    "consecutiveFailures": 0,
+    "logo": "ok",
+    "checkedAt": "2026-12-01T18:39:46Z",
+    "nightly": false
+   }
   },
   {
    "id": "fip-rock",
@@ -1199,7 +580,14 @@
    "moods": [
     "drive"
    ],
-   "curatorNote": "Stones to new indie, no host"
+   "curatorNote": "Stones to new indie, no host",
+   "health": {
+    "status": "ok",
+    "consecutiveFailures": 0,
+    "logo": "ok",
+    "checkedAt": "2026-12-01T18:39:46Z",
+    "nightly": false
+   }
   },
   {
    "id": "fip-groove",
@@ -1212,7 +600,14 @@
    "moods": [
     "drive"
    ],
-   "curatorNote": "Funk, soul and Afro-grooves"
+   "curatorNote": "Funk, soul and Afro-grooves",
+   "health": {
+    "status": "ok",
+    "consecutiveFailures": 0,
+    "logo": "ok",
+    "checkedAt": "2026-12-01T18:39:46Z",
+    "nightly": false
+   }
   },
   {
    "id": "kcrw-eclectic-24",
@@ -1225,7 +620,14 @@
    "moods": [
     "drive"
    ],
-   "curatorNote": "Indie, soul, world, no hosts"
+   "curatorNote": "Indie, soul, world, no hosts",
+   "health": {
+    "status": "ok",
+    "consecutiveFailures": 0,
+    "logo": "ok",
+    "checkedAt": "2026-12-01T18:39:46Z",
+    "nightly": false
+   }
   },
   {
    "id": "double-j",
@@ -1238,7 +640,14 @@
    "moods": [
     "drive"
    ],
-   "curatorNote": "Alternative with Aussie hosts"
+   "curatorNote": "Alternative with Aussie hosts",
+   "health": {
+    "status": "ok",
+    "consecutiveFailures": 0,
+    "logo": "ok",
+    "checkedAt": "2026-12-01T18:39:46Z",
+    "nightly": false
+   }
   },
   {
    "id": "nightride-fm",
@@ -1251,7 +660,14 @@
    "moods": [
     "drive"
    ],
-   "curatorNote": "Synthwave for night driving"
+   "curatorNote": "Synthwave for night driving",
+   "health": {
+    "status": "ok",
+    "consecutiveFailures": 0,
+    "logo": "ok",
+    "checkedAt": "2026-12-01T18:39:46Z",
+    "nightly": false
+   }
   },
   {
    "id": "nts-memory-lane",
@@ -1265,20 +681,14 @@
    "moods": [
     "drive"
    ],
-   "curatorNote": "60s and 70s psych, folk, soul"
-  },
-  {
-   "id": "fm4",
-   "name": "FM4",
-   "country": "AT",
-   "genre": "Alternative",
-   "streamURL": "https://orf-live.ors-shoutcast.at/fm4-q2a",
-   "logoURL": "https://kaansibay.github.io/radio-catalogue/logos/fm4.png?v=f1a077aeb0cf",
-   "note": null,
-   "moods": [
-    "drive"
-   ],
-   "curatorNote": "Austria's cult indie station"
+   "curatorNote": "60s and 70s psych, folk, soul",
+   "health": {
+    "status": "ok",
+    "consecutiveFailures": 0,
+    "logo": "generated",
+    "checkedAt": "2026-12-01T18:39:46Z",
+    "nightly": false
+   }
   },
   {
    "id": "bytefm",
@@ -1291,7 +701,14 @@
    "moods": [
     "drive"
    ],
-   "curatorNote": "Curated by music journalists"
+   "curatorNote": "Curated by music journalists",
+   "health": {
+    "status": "ok",
+    "consecutiveFailures": 0,
+    "logo": "ok",
+    "checkedAt": "2026-12-01T18:39:46Z",
+    "nightly": false
+   }
   },
   {
    "id": "radio-meuh",
@@ -1304,7 +721,14 @@
    "moods": [
     "drive"
    ],
-   "curatorNote": "Grooves from a ski village"
+   "curatorNote": "Grooves from a ski village",
+   "health": {
+    "status": "ok",
+    "consecutiveFailures": 0,
+    "logo": "ok",
+    "checkedAt": "2026-12-01T18:39:46Z",
+    "nightly": false
+   }
   },
   {
    "id": "fip-hip-hop",
@@ -1317,7 +741,14 @@
    "moods": [
     "workout"
    ],
-   "curatorNote": "Hip-hop classics and new names"
+   "curatorNote": "Hip-hop classics and new names",
+   "health": {
+    "status": "ok",
+    "consecutiveFailures": 0,
+    "logo": "ok",
+    "checkedAt": "2026-12-01T18:39:46Z",
+    "nightly": false
+   }
   },
   {
    "id": "bassdrive",
@@ -1331,7 +762,14 @@
    "moods": [
     "workout"
    ],
-   "curatorNote": "Drum and bass at 170+ BPM"
+   "curatorNote": "Drum and bass at 170+ BPM",
+   "health": {
+    "status": "ok",
+    "consecutiveFailures": 0,
+    "logo": "generated",
+    "checkedAt": "2026-12-01T18:39:46Z",
+    "nightly": false
+   }
   },
   {
    "id": "nts-4-to-the-floor",
@@ -1344,7 +782,14 @@
    "moods": [
     "workout"
    ],
-   "curatorNote": "House and techno, steady pulse"
+   "curatorNote": "House and techno, steady pulse",
+   "health": {
+    "status": "ok",
+    "consecutiveFailures": 0,
+    "logo": "ok",
+    "checkedAt": "2026-12-01T18:39:46Z",
+    "nightly": false
+   }
   },
   {
    "id": "nts-sweat",
@@ -1357,7 +802,14 @@
    "moods": [
     "workout"
    ],
-   "curatorNote": "Baile funk, amapiano, club"
+   "curatorNote": "Baile funk, amapiano, club",
+   "health": {
+    "status": "ok",
+    "consecutiveFailures": 0,
+    "logo": "ok",
+    "checkedAt": "2026-12-01T18:39:46Z",
+    "nightly": false
+   }
   },
   {
    "id": "nightride-fm-darksynth",
@@ -1370,20 +822,14 @@
    "moods": [
     "workout"
    ],
-   "curatorNote": "Dark, fast cyberpunk synths"
-  },
-  {
-   "id": "radio-fg",
-   "name": "Radio FG",
-   "country": "FR",
-   "genre": "House / Dance",
-   "streamURL": "https://radiofg.impek.com/fg",
-   "logoURL": "https://kaansibay.github.io/radio-catalogue/logos/radio-fg.png?v=2d06c4d8594c",
-   "note": null,
-   "moods": [
-    "workout"
-   ],
-   "curatorNote": "Paris house since the 80s"
+   "curatorNote": "Dark, fast cyberpunk synths",
+   "health": {
+    "status": "ok",
+    "consecutiveFailures": 0,
+    "logo": "ok",
+    "checkedAt": "2026-12-01T18:39:46Z",
+    "nightly": false
+   }
   },
   {
    "id": "rinse-fm",
@@ -1396,7 +842,14 @@
    "moods": [
     "workout"
    ],
-   "curatorNote": "London garage, grime, club"
+   "curatorNote": "London garage, grime, club",
+   "health": {
+    "status": "ok",
+    "consecutiveFailures": 0,
+    "logo": "ok",
+    "checkedAt": "2026-12-01T18:39:46Z",
+    "nightly": false
+   }
   },
   {
    "id": "ibiza-global-radio",
@@ -1409,20 +862,14 @@
    "moods": [
     "workout"
    ],
-   "curatorNote": "Ibiza house and techno sets"
-  },
-  {
-   "id": "technobase-fm",
-   "name": "TechnoBase.FM",
-   "country": "DE",
-   "genre": "Hands-up / Hardstyle",
-   "streamURL": "https://listener3.mp3.tb-group.fm/tb.mp3",
-   "logoURL": "https://kaansibay.github.io/radio-catalogue/logos/technobase-fm.png?v=b39c8e53c97b",
-   "note": null,
-   "moods": [
-    "workout"
-   ],
-   "curatorNote": "Hands-up and hardstyle"
+   "curatorNote": "Ibiza house and techno sets",
+   "health": {
+    "status": "ok",
+    "consecutiveFailures": 0,
+    "logo": "ok",
+    "checkedAt": "2026-12-01T18:39:46Z",
+    "nightly": false
+   }
   },
   {
    "id": "intergalactic-fm-disco-fetish",
@@ -1435,7 +882,14 @@
    "moods": [
     "workout"
    ],
-   "curatorNote": "Italo disco and boogie"
+   "curatorNote": "Italo disco and boogie",
+   "health": {
+    "status": "ok",
+    "consecutiveFailures": 0,
+    "logo": "ok",
+    "checkedAt": "2026-12-01T18:39:46Z",
+    "nightly": false
+   }
   },
   {
    "id": "nts-slow-focus",
@@ -1448,7 +902,14 @@
    "moods": [
     "focus"
    ],
-   "curatorNote": "Beatless ambient and ragas"
+   "curatorNote": "Beatless ambient and ragas",
+   "health": {
+    "status": "ok",
+    "consecutiveFailures": 0,
+    "logo": "ok",
+    "checkedAt": "2026-12-01T18:39:46Z",
+    "nightly": false
+   }
   },
   {
    "id": "fip-electro",
@@ -1461,7 +922,14 @@
    "moods": [
     "focus"
    ],
-   "curatorNote": "Downtempo and deep house"
+   "curatorNote": "Downtempo and deep house",
+   "health": {
+    "status": "ok",
+    "consecutiveFailures": 0,
+    "logo": "ok",
+    "checkedAt": "2026-12-01T18:39:46Z",
+    "nightly": false
+   }
   },
   {
    "id": "nightride-fm-chillsynth",
@@ -1474,7 +942,14 @@
    "moods": [
     "focus"
    ],
-   "curatorNote": "Warm, slow retro synths"
+   "curatorNote": "Warm, slow retro synths",
+   "health": {
+    "status": "ok",
+    "consecutiveFailures": 0,
+    "logo": "ok",
+    "checkedAt": "2026-12-01T18:39:46Z",
+    "nightly": false
+   }
   },
   {
    "id": "nts-low-key",
@@ -1488,20 +963,14 @@
    "moods": [
     "focus"
    ],
-   "curatorNote": "Lo-fi beats and smooth R&B"
-  },
-  {
-   "id": "fluxfm-chillhop",
-   "name": "FluxFM: ChillHop",
-   "country": "DE",
-   "genre": "Lo-fi / Chillhop",
-   "streamURL": "https://streams.fluxfm.de/Chillhop/mp3-320/streams.fluxfm.de/",
-   "logoURL": "https://kaansibay.github.io/radio-catalogue/logos/fluxfm-chillhop.png?v=f1c7afcb6566",
-   "note": null,
-   "moods": [
-    "focus"
-   ],
-   "curatorNote": "Chill beats from Berlin"
+   "curatorNote": "Lo-fi beats and smooth R&B",
+   "health": {
+    "status": "ok",
+    "consecutiveFailures": 0,
+    "logo": "generated",
+    "checkedAt": "2026-12-01T18:39:46Z",
+    "nightly": false
+   }
   },
   {
    "id": "intergalactic-fm-the-dream-machine",
@@ -1514,7 +983,14 @@
    "moods": [
     "focus"
    ],
-   "curatorNote": "Film scores and library music"
+   "curatorNote": "Film scores and library music",
+   "health": {
+    "status": "ok",
+    "consecutiveFailures": 0,
+    "logo": "ok",
+    "checkedAt": "2026-12-01T18:39:46Z",
+    "nightly": false
+   }
   },
   {
    "id": "nightwave-plaza",
@@ -1527,7 +1003,14 @@
    "moods": [
     "focus"
    ],
-   "curatorNote": "Vaporwave and city pop"
+   "curatorNote": "Vaporwave and city pop",
+   "health": {
+    "status": "ok",
+    "consecutiveFailures": 0,
+    "logo": "ok",
+    "checkedAt": "2026-12-01T18:39:46Z",
+    "nightly": false
+   }
   },
   {
    "id": "post-rock-nation-radio",
@@ -1540,7 +1023,14 @@
    "moods": [
     "focus"
    ],
-   "curatorNote": "Instrumental post-rock"
+   "curatorNote": "Instrumental post-rock",
+   "health": {
+    "status": "ok",
+    "consecutiveFailures": 0,
+    "logo": "ok",
+    "checkedAt": "2026-12-01T18:39:46Z",
+    "nightly": false
+   }
   },
   {
    "id": "ambient-modern",
@@ -1553,20 +1043,14 @@
    "moods": [
     "focus"
    ],
-   "curatorNote": "Ambient and neo-classical"
-  },
-  {
-   "id": "fluxfm-chillout-radio",
-   "name": "FluxFM: Chillout Radio",
-   "country": "DE",
-   "genre": "Chillout",
-   "streamURL": "https://fluxmusic.api.radiosphere.io/channels/chillout-radio/stream.aac?quality=10",
-   "logoURL": "https://kaansibay.github.io/radio-catalogue/logos/fluxfm-chillout-radio.png?v=f1c7afcb6566",
-   "note": null,
-   "moods": [
-    "focus"
-   ],
-   "curatorNote": "Chillout and downtempo"
+   "curatorNote": "Ambient and neo-classical",
+   "health": {
+    "status": "ok",
+    "consecutiveFailures": 0,
+    "logo": "ok",
+    "checkedAt": "2026-12-01T18:39:46Z",
+    "nightly": false
+   }
   },
   {
    "id": "radio-swiss-classic",
@@ -1579,7 +1063,14 @@
    "moods": [
     "reading"
    ],
-   "curatorNote": "Classical, no talk, no ads"
+   "curatorNote": "Classical, no talk, no ads",
+   "health": {
+    "status": "ok",
+    "consecutiveFailures": 0,
+    "logo": "ok",
+    "checkedAt": "2026-12-01T18:39:46Z",
+    "nightly": false
+   }
   },
   {
    "id": "venice-classic-radio",
@@ -1592,7 +1083,14 @@
    "moods": [
     "reading"
    ],
-   "curatorNote": "Chamber music from Venice"
+   "curatorNote": "Chamber music from Venice",
+   "health": {
+    "status": "ok",
+    "consecutiveFailures": 0,
+    "logo": "ok",
+    "checkedAt": "2026-12-01T18:39:46Z",
+    "nightly": false
+   }
   },
   {
    "id": "abc-classic-2",
@@ -1605,7 +1103,14 @@
    "moods": [
     "reading"
    ],
-   "curatorNote": "Classical, no presenters"
+   "curatorNote": "Classical, no presenters",
+   "health": {
+    "status": "ok",
+    "consecutiveFailures": 0,
+    "logo": "ok",
+    "checkedAt": "2026-12-01T18:39:46Z",
+    "nightly": false
+   }
   },
   {
    "id": "france-musique-la-baroque",
@@ -1619,7 +1124,14 @@
    "moods": [
     "reading"
    ],
-   "curatorNote": "Bach, Vivaldi, Handel"
+   "curatorNote": "Bach, Vivaldi, Handel",
+   "health": {
+    "status": "ok",
+    "consecutiveFailures": 0,
+    "logo": "generated",
+    "checkedAt": "2026-12-01T18:39:46Z",
+    "nightly": false
+   }
   },
   {
    "id": "france-musique-classique-easy",
@@ -1633,7 +1145,14 @@
    "moods": [
     "reading"
    ],
-   "curatorNote": "Gentle, well-known classics"
+   "curatorNote": "Gentle, well-known classics",
+   "health": {
+    "status": "ok",
+    "consecutiveFailures": 0,
+    "logo": "generated",
+    "checkedAt": "2026-12-01T18:39:46Z",
+    "nightly": false
+   }
   },
   {
    "id": "nrk-klassisk",
@@ -1646,7 +1165,14 @@
    "moods": [
     "reading"
    ],
-   "curatorNote": "Grieg and the Nordic calm"
+   "curatorNote": "Grieg and the Nordic calm",
+   "health": {
+    "status": "ok",
+    "consecutiveFailures": 0,
+    "logo": "ok",
+    "checkedAt": "2026-12-01T18:39:46Z",
+    "nightly": false
+   }
   },
   {
    "id": "nts-sheet-music",
@@ -1659,7 +1185,14 @@
    "moods": [
     "reading"
    ],
-   "curatorNote": "Satie to Arvo Pärt"
+   "curatorNote": "Satie to Arvo Pärt",
+   "health": {
+    "status": "ok",
+    "consecutiveFailures": 0,
+    "logo": "ok",
+    "checkedAt": "2026-12-01T18:39:46Z",
+    "nightly": false
+   }
   },
   {
    "id": "radio-batuta-classicos",
@@ -1673,7 +1206,14 @@
    "moods": [
     "reading"
    ],
-   "curatorNote": "Classical from a Rio archive"
+   "curatorNote": "Classical from a Rio archive",
+   "health": {
+    "status": "ok",
+    "consecutiveFailures": 0,
+    "logo": "generated",
+    "checkedAt": "2026-12-01T18:39:46Z",
+    "nightly": false
+   }
   },
   {
    "id": "wcpe-the-classical-station",
@@ -1686,7 +1226,14 @@
    "moods": [
     "reading"
    ],
-   "curatorNote": "Classical day and night"
+   "curatorNote": "Classical day and night",
+   "health": {
+    "status": "ok",
+    "consecutiveFailures": 0,
+    "logo": "ok",
+    "checkedAt": "2026-12-01T18:39:46Z",
+    "nightly": false
+   }
   },
   {
    "id": "france-musique-ocora-musiques-du-monde",
@@ -1700,7 +1247,14 @@
    "moods": [
     "reading"
    ],
-   "curatorNote": "Traditional music of the world"
+   "curatorNote": "Traditional music of the world",
+   "health": {
+    "status": "ok",
+    "consecutiveFailures": 0,
+    "logo": "generated",
+    "checkedAt": "2026-12-01T18:39:46Z",
+    "nightly": false
+   }
   },
   {
    "id": "radio-swiss-jazz",
@@ -1713,20 +1267,14 @@
    "moods": [
     "cafe"
    ],
-   "curatorNote": "Jazz and soul, no talk"
-  },
-  {
-   "id": "tsf-jazz",
-   "name": "TSF Jazz",
-   "country": "FR",
-   "genre": "Jazz",
-   "streamURL": "https://tsfjazz.ice.infomaniak.ch/tsfjazz-high.mp3",
-   "logoURL": "https://kaansibay.github.io/radio-catalogue/logos/tsf-jazz.png?v=27becc3925d6",
-   "note": null,
-   "moods": [
-    "cafe"
-   ],
-   "curatorNote": "Paris jazz, a Left Bank café"
+   "curatorNote": "Jazz and soul, no talk",
+   "health": {
+    "status": "ok",
+    "consecutiveFailures": 0,
+    "logo": "ok",
+    "checkedAt": "2026-12-01T18:39:46Z",
+    "nightly": false
+   }
   },
   {
    "id": "radio-batuta-mpb",
@@ -1740,7 +1288,14 @@
    "moods": [
     "cafe"
    ],
-   "curatorNote": "Samba and bossa, Rio archive"
+   "curatorNote": "Samba and bossa, Rio archive",
+   "health": {
+    "status": "ok",
+    "consecutiveFailures": 0,
+    "logo": "generated",
+    "checkedAt": "2026-12-01T18:39:46Z",
+    "nightly": false
+   }
   },
   {
    "id": "nts-poolside",
@@ -1753,7 +1308,14 @@
    "moods": [
     "cafe"
    ],
-   "curatorNote": "Balearic for sunny afternoons"
+   "curatorNote": "Balearic for sunny afternoons",
+   "health": {
+    "status": "ok",
+    "consecutiveFailures": 0,
+    "logo": "ok",
+    "checkedAt": "2026-12-01T18:39:46Z",
+    "nightly": false
+   }
   },
   {
    "id": "fip-monde-fip-world",
@@ -1766,7 +1328,14 @@
    "moods": [
     "cafe"
    ],
-   "curatorNote": "World music in one gentle flow"
+   "curatorNote": "World music in one gentle flow",
+   "health": {
+    "status": "ok",
+    "consecutiveFailures": 0,
+    "logo": "ok",
+    "checkedAt": "2026-12-01T18:39:46Z",
+    "nightly": false
+   }
   },
   {
    "id": "radio-alhara",
@@ -1780,7 +1349,14 @@
    "moods": [
     "cafe"
    ],
-   "curatorNote": "Arab music and dabke, Bethlehem"
+   "curatorNote": "Arab music and dabke, Bethlehem",
+   "health": {
+    "status": "ok",
+    "consecutiveFailures": 0,
+    "logo": "generated",
+    "checkedAt": "2026-12-01T18:39:46Z",
+    "nightly": false
+   }
   },
   {
    "id": "dr-p8-jazz",
@@ -1794,7 +1370,14 @@
    "moods": [
     "cafe"
    ],
-   "curatorNote": "Danish jazz, played with care"
+   "curatorNote": "Danish jazz, played with care",
+   "health": {
+    "status": "ok",
+    "consecutiveFailures": 0,
+    "logo": "generated",
+    "checkedAt": "2026-12-01T18:39:46Z",
+    "nightly": false
+   }
   },
   {
    "id": "radio-paradise-global-mix",
@@ -1807,7 +1390,14 @@
    "moods": [
     "cafe"
    ],
-   "curatorNote": "Songs from every continent"
+   "curatorNote": "Songs from every continent",
+   "health": {
+    "status": "ok",
+    "consecutiveFailures": 0,
+    "logo": "ok",
+    "checkedAt": "2026-12-01T18:39:46Z",
+    "nightly": false
+   }
   },
   {
    "id": "worldwide-fm",
@@ -1820,7 +1410,14 @@
    "moods": [
     "cafe"
    ],
-   "curatorNote": "Gilles Peterson's global soul"
+   "curatorNote": "Gilles Peterson's global soul",
+   "health": {
+    "status": "ok",
+    "consecutiveFailures": 0,
+    "logo": "ok",
+    "checkedAt": "2026-12-01T18:39:46Z",
+    "nightly": false
+   }
   },
   {
    "id": "jazz-sakura",
@@ -1834,7 +1431,14 @@
    "moods": [
     "cafe"
    ],
-   "curatorNote": "Showa-era jazz, Tokyo café"
+   "curatorNote": "Showa-era jazz, Tokyo café",
+   "health": {
+    "status": "ok",
+    "consecutiveFailures": 0,
+    "logo": "generated",
+    "checkedAt": "2026-12-01T18:39:46Z",
+    "nightly": false
+   }
   },
   {
    "id": "ambient-sleeping-pill",
@@ -1847,20 +1451,14 @@
    "moods": [
     "sleep"
    ],
-   "curatorNote": "Slow ambient made for sleep"
-  },
-  {
-   "id": "radio-paradise-serenity",
-   "name": "Radio Paradise: Serenity",
-   "country": "US",
-   "genre": "Ambient",
-   "streamURL": "https://stream.radioparadise.com/serenity",
-   "logoURL": "https://kaansibay.github.io/radio-catalogue/logos/radio-paradise-serenity.png?v=42e6fda95eb6",
-   "note": null,
-   "moods": [
-    "sleep"
-   ],
-   "curatorNote": "Ambient and nature sounds"
+   "curatorNote": "Slow ambient made for sleep",
+   "health": {
+    "status": "ok",
+    "consecutiveFailures": 0,
+    "logo": "ok",
+    "checkedAt": "2026-12-01T18:39:46Z",
+    "nightly": false
+   }
   },
   {
    "id": "nts-field-recordings",
@@ -1873,7 +1471,14 @@
    "moods": [
     "sleep"
    ],
-   "curatorNote": "Rain, forests, night insects"
+   "curatorNote": "Rain, forests, night insects",
+   "health": {
+    "status": "ok",
+    "consecutiveFailures": 0,
+    "logo": "ok",
+    "checkedAt": "2026-12-01T18:39:46Z",
+    "nightly": false
+   }
   },
   {
    "id": "ambiland-spatial",
@@ -1886,7 +1491,14 @@
    "moods": [
     "sleep"
    ],
-   "curatorNote": "Soft, wide deep-space ambient"
+   "curatorNote": "Soft, wide deep-space ambient",
+   "health": {
+    "status": "ok",
+    "consecutiveFailures": 0,
+    "logo": "ok",
+    "checkedAt": "2026-12-01T18:39:46Z",
+    "nightly": false
+   }
   },
   {
    "id": "ambient-fm",
@@ -1899,7 +1511,14 @@
    "moods": [
     "sleep"
    ],
-   "curatorNote": "Long ambient sessions"
+   "curatorNote": "Long ambient sessions",
+   "health": {
+    "status": "ok",
+    "consecutiveFailures": 0,
+    "logo": "ok",
+    "checkedAt": "2026-12-01T18:39:46Z",
+    "nightly": false
+   }
   },
   {
    "id": "cafe-del-mar-calm",
@@ -1912,20 +1531,14 @@
    "moods": [
     "sleep"
    ],
-   "curatorNote": "The Ibiza sunset, quiet side"
-  },
-  {
-   "id": "ambiland-live",
-   "name": "Ambiland: Live",
-   "country": "SI",
-   "genre": "Ambient",
-   "streamURL": "https://radio.ambiland.space/live.mp3",
-   "logoURL": "https://kaansibay.github.io/radio-catalogue/logos/ambiland-live.png?v=2c3e5a359d21",
-   "note": null,
-   "moods": [
-    "sleep"
-   ],
-   "curatorNote": "Soft ambient, a little brighter"
+   "curatorNote": "The Ibiza sunset, quiet side",
+   "health": {
+    "status": "ok",
+    "consecutiveFailures": 0,
+    "logo": "ok",
+    "checkedAt": "2026-12-01T18:39:46Z",
+    "nightly": false
+   }
   },
   {
    "id": "fluxfm-traumerei",
@@ -1938,7 +1551,14 @@
    "moods": [
     "sleep"
    ],
-   "curatorNote": "Dr. Atmo's dreamy ambient"
+   "curatorNote": "Dr. Atmo's dreamy ambient",
+   "health": {
+    "status": "ok",
+    "consecutiveFailures": 0,
+    "logo": "ok",
+    "checkedAt": "2026-12-01T18:39:46Z",
+    "nightly": false
+   }
   },
   {
    "id": "mynoise-pure-nature",
@@ -1951,7 +1571,14 @@
    "moods": [
     "sleep"
    ],
-   "curatorNote": "Rain, rivers and forest sounds"
+   "curatorNote": "Rain, rivers and forest sounds",
+   "health": {
+    "status": "ok",
+    "consecutiveFailures": 0,
+    "logo": "ok",
+    "checkedAt": "2026-12-01T18:39:46Z",
+    "nightly": false
+   }
   },
   {
    "id": "isekoi-radio-non-stop-ambient",
@@ -1964,314 +1591,93 @@
    "moods": [
     "sleep"
    ],
-   "curatorNote": "Non-stop ambient, 320 kbps"
-  }
- ],
- "groupStations": [
-  {
-   "id": "ibiza-sonica",
-   "name": "Ibiza Sonica",
-   "country": "ES",
-   "genre": "Electronic / Balearic",
-   "streamURL": "https://ibizasonica.streaming-pro.com:8000/ibizasonica",
-   "logoURL": "https://kaansibay.github.io/radio-catalogue/logos/ibiza-sonica.png?v=f503bf14dc2f",
-   "note": null,
-   "curatorNote": "Ibiza electronic since 2006",
+   "curatorNote": "Non-stop ambient, 320 kbps",
    "health": {
     "status": "ok",
     "consecutiveFailures": 0,
     "logo": "ok",
-    "checkedAt": "2026-12-01T06:56:55Z",
+    "checkedAt": "2026-12-01T18:39:46Z",
     "nightly": false
    }
   },
   {
-   "id": "cafe-del-mar-radio",
-   "name": "Café del Mar Radio",
-   "country": "ES",
-   "genre": "Balearic / Chill-out",
-   "streamURL": "https://streams.radio.co/se1a320b47/listen",
-   "logoURL": "https://kaansibay.github.io/radio-catalogue/logos/cafe-del-mar-radio.png?v=bb1f461204d7",
+   "id": "radio-quantica",
+   "name": "Radio Quântica",
+   "country": "PT",
+   "genre": "Club & global",
+   "streamURL": "https://libretime.radioquantica.com/main.mp3",
+   "logoURL": "https://kaansibay.github.io/radio-catalogue/logos/radio-quantica.png?v=b48b414a91b4",
    "note": null,
-   "curatorNote": "Sunset sounds of Sant Antoni",
+   "moods": [
+    "workout"
+   ],
+   "curatorNote": "Lisbon's club and diaspora",
    "health": {
     "status": "ok",
     "consecutiveFailures": 0,
-    "logo": "ok",
-    "checkedAt": "2026-12-01T06:56:55Z",
+    "logo": "broken",
+    "checkedAt": "2026-12-01T18:39:46Z",
     "nightly": false
    }
   },
   {
-   "id": "pure-ibiza-radio",
-   "name": "Pure Ibiza Radio",
-   "country": "ES",
-   "genre": "House",
-   "streamURL": "https://pureibizaradio.clubbingradios.com:9518/PureIbizaRadio",
-   "logoURL": "https://kaansibay.github.io/radio-catalogue/logos/pure-ibiza-radio.png?v=26c41de51189",
-   "note": null,
-   "curatorNote": "Club sounds of the White Isle",
-   "health": {
-    "status": "ok",
-    "consecutiveFailures": 0,
-    "logo": "ok",
-    "checkedAt": "2026-12-01T06:56:55Z",
-    "nightly": false
-   }
-  },
-  {
-   "id": "ibiza-live-radio",
-   "name": "Ibiza Live Radio",
-   "country": "ES",
-   "genre": "Deep house",
-   "streamURL": "https://uksoutha.streaming.broadcast.radio/ibiza-live-radio",
-   "logoURL": "https://kaansibay.github.io/radio-catalogue/logos/ibiza-live-radio.png?v=958739ebf8ec",
-   "note": null,
-   "curatorNote": "DJ shows from Ibiza's clubs",
-   "health": {
-    "status": "ok",
-    "consecutiveFailures": 0,
-    "logo": "ok",
-    "checkedAt": "2026-12-01T06:56:55Z",
-    "nightly": false
-   }
-  },
-  {
-   "id": "blue-marlin-ibiza",
-   "name": "Blue Marlin Ibiza",
-   "country": "ES",
-   "genre": "Beach club / House",
-   "streamURL": "https://ibizasonica.streaming-pro.com:8001/bluemarlin",
+   "id": "brokenbeats",
+   "name": "Brokenbeats",
+   "country": "INT",
+   "genre": "Atmospheric DnB",
+   "streamURL": "https://stream.brokenbeats.net/tune",
    "logoURL": null,
    "note": null,
-   "curatorNote": "Cala Jondal beach club sessions",
    "logoStyle": "generated",
+   "moods": [
+    "workout"
+   ],
+   "curatorNote": "Liquid, atmospheric DnB",
    "health": {
     "status": "ok",
     "consecutiveFailures": 0,
     "logo": "generated",
-    "checkedAt": "2026-12-01T06:56:55Z",
+    "checkedAt": "2026-12-01T18:39:46Z",
     "nightly": false
    }
   },
   {
-   "id": "zeta-92-3",
-   "name": "Zeta 92.3",
-   "country": "US",
-   "genre": "Latin hits",
-   "streamURL": "https://liveaudio.lamusica.com/MIA_WCMQ_icy",
-   "logoURL": "https://kaansibay.github.io/radio-catalogue/logos/zeta-92-3.png?v=a442ee23f4f1",
-   "note": null,
-   "curatorNote": "Miami's Latin party classics",
-   "health": {
-    "status": "ok",
-    "consecutiveFailures": 0,
-    "logo": "ok",
-    "checkedAt": "2026-12-01T06:56:55Z",
-    "nightly": false
-   }
-  },
-  {
-   "id": "ritmo-95-7",
-   "name": "Ritmo 95.7",
-   "country": "US",
-   "genre": "Reggaeton / Cubatón",
-   "streamURL": "https://liveaudio.lamusica.com/MIA_WRMA_icy",
-   "logoURL": "https://kaansibay.github.io/radio-catalogue/logos/ritmo-95-7.png?v=b9a50ae82370",
-   "note": null,
-   "curatorNote": "Cubatón and reggaeton, Miami",
-   "health": {
-    "status": "ok",
-    "consecutiveFailures": 0,
-    "logo": "ok",
-    "checkedAt": "2026-12-01T06:56:55Z",
-    "nightly": false
-   }
-  },
-  {
-   "id": "el-zol-106-7",
-   "name": "El Zol 106.7",
-   "country": "US",
-   "genre": "Salsa / Tropical",
-   "streamURL": "https://liveaudio.lamusica.com/MIA_WXDJ_icy",
-   "logoURL": "https://kaansibay.github.io/radio-catalogue/logos/el-zol-106-7.png?v=e357052d83ab",
-   "note": null,
-   "curatorNote": "Salsa and tropical, Miami",
-   "health": {
-    "status": "ok",
-    "consecutiveFailures": 0,
-    "logo": "ok",
-    "checkedAt": "2026-12-01T06:56:55Z",
-    "nightly": false
-   }
-  },
-  {
-   "id": "revolution-93-5",
-   "name": "Revolution 93.5",
-   "country": "US",
-   "genre": "Dance / EDM",
-   "streamURL": "https://2radio.shoutcastservices.com/proxy/rev935/stream",
-   "logoURL": "https://kaansibay.github.io/radio-catalogue/logos/revolution-93-5.png?v=a2d7cf33ba31",
-   "note": null,
-   "curatorNote": "Miami's dance and EDM station",
-   "health": {
-    "status": "ok",
-    "consecutiveFailures": 0,
-    "logo": "ok",
-    "checkedAt": "2026-12-01T06:56:55Z",
-    "nightly": false
-   }
-  },
-  {
-   "id": "miami-beach-radio",
-   "name": "Miami Beach Radio",
-   "country": "US",
-   "genre": "Hits",
-   "streamURL": "https://streaming.radiostreamlive.com/miamibeachradio_devices",
-   "logoURL": "https://kaansibay.github.io/radio-catalogue/logos/miami-beach-radio.png?v=0e830fecb9a7",
-   "note": null,
-   "curatorNote": "Ocean Drive hits, South Beach",
-   "health": {
-    "status": "ok",
-    "consecutiveFailures": 0,
-    "logo": "ok",
-    "checkedAt": "2026-12-01T06:56:55Z",
-    "nightly": false
-   }
-  },
-  {
-   "id": "refuge-worldwide",
-   "name": "Refuge Worldwide",
-   "country": "DE",
-   "genre": "Club / Community",
-   "streamURL": "https://streaming.radio.co/s3699c5e49/listen",
-   "logoURL": "https://kaansibay.github.io/radio-catalogue/logos/refuge-worldwide.png?v=9c04702d0bf3",
-   "note": null,
-   "curatorNote": "Neukölln's community club radio",
-   "health": {
-    "status": "ok",
-    "consecutiveFailures": 0,
-    "logo": "ok",
-    "checkedAt": "2026-12-01T06:56:55Z",
-    "nightly": false
-   }
-  },
-  {
-   "id": "fluxfm-sound-of-berlin",
-   "name": "FluxFM: Sound of Berlin",
-   "country": "DE",
-   "genre": "House / Techno",
-   "streamURL": "https://fluxmusic.api.radiosphere.io/channels/sound-of-berlin/stream.aac?quality=10",
-   "logoURL": "https://kaansibay.github.io/radio-catalogue/logos/fluxfm-sound-of-berlin.png?v=c1eb42c2dfd5",
-   "note": null,
-   "curatorNote": "Berlin club sounds, 24/7",
-   "health": {
-    "status": "ok",
-    "consecutiveFailures": 0,
-    "logo": "ok",
-    "checkedAt": "2026-12-01T06:56:55Z",
-    "nightly": false
-   }
-  },
-  {
-   "id": "fluxfm-techno-underground",
-   "name": "FluxFM: Techno Underground",
-   "country": "DE",
-   "genre": "Techno",
-   "streamURL": "https://fluxmusic.api.radiosphere.io/channels/techno-underground/stream.aac?quality=10",
-   "logoURL": "https://kaansibay.github.io/radio-catalogue/logos/fluxfm-techno-underground.png?v=e4d05c6acbdf",
-   "note": null,
-   "curatorNote": "Pure techno, around the clock",
-   "health": {
-    "status": "ok",
-    "consecutiveFailures": 0,
-    "logo": "ok",
-    "checkedAt": "2026-12-01T06:56:55Z",
-    "nightly": false
-   }
-  },
-  {
-   "id": "98-8-kiss-fm-berlin",
-   "name": "98.8 KISS FM Berlin",
-   "country": "DE",
-   "genre": "Hip-hop / R'n'B",
-   "streamURL": "https://stream.kissfm.de/kissfm/mp3-128/internetradio/",
-   "logoURL": "https://kaansibay.github.io/radio-catalogue/logos/98-8-kiss-fm-berlin.png?v=87f6da6c9ed7",
-   "note": null,
-   "curatorNote": "Berlin hip-hop and R'n'B",
-   "health": {
-    "status": "ok",
-    "consecutiveFailures": 0,
-    "logo": "ok",
-    "checkedAt": "2026-12-01T06:56:55Z",
-    "nightly": false
-   }
-  },
-  {
-   "id": "cashmere-radio",
-   "name": "Cashmere Radio",
-   "country": "DE",
-   "genre": "Experimental",
-   "streamURL": "https://cashmereradio.out.airtime.pro/cashmereradio_b",
-   "logoURL": "https://kaansibay.github.io/radio-catalogue/logos/cashmere-radio.png?v=74c9ece4c81c",
-   "note": null,
-   "curatorNote": "Berlin's experimental radio",
-   "health": {
-    "status": "ok",
-    "consecutiveFailures": 0,
-    "logo": "ok",
-    "checkedAt": "2026-12-01T06:56:55Z",
-    "nightly": false
-   }
-  },
-  {
-   "id": "mykonos-live-radio",
-   "name": "Mykonos Live Radio",
+   "id": "psyndora-chillout",
+   "name": "Psyndora Chillout",
    "country": "GR",
-   "genre": "House",
-   "streamURL": "https://solid55.streamupsolutions.com/proxy/lsdmuqhb?mp=/stream",
-   "logoURL": "https://kaansibay.github.io/radio-catalogue/logos/mykonos-live-radio.png?v=40a7bb0acc62",
+   "genre": "Psybient",
+   "streamURL": "https://cast.magicstreams.gr:9125/stream",
+   "logoURL": "https://kaansibay.github.io/radio-catalogue/logos/psyndora-chillout.png?v=ea52f2c8375e",
    "note": null,
-   "curatorNote": "House is a feeling, Mykonos",
+   "moods": [
+    "focus"
+   ],
+   "curatorNote": "Psybient for wordless hours",
    "health": {
     "status": "ok",
     "consecutiveFailures": 0,
-    "logo": "ok",
-    "checkedAt": "2026-12-01T06:56:55Z",
+    "logo": "broken",
+    "checkedAt": "2026-12-01T18:39:46Z",
     "nightly": false
    }
   },
   {
-   "id": "cavo-paradiso-radio",
-   "name": "Cavo Paradiso Radio",
-   "country": "GR",
-   "genre": "Club / House",
-   "streamURL": "https://neos.win:48488/1",
-   "logoURL": "https://kaansibay.github.io/radio-catalogue/logos/cavo-paradiso-radio.png?v=09692e835c83",
+   "id": "lounge-radio-com",
+   "name": "Lounge-Radio.com",
+   "country": "CH",
+   "genre": "Lounge / Nu-jazz",
+   "streamURL": "https://de1.streamhosting.ch/",
+   "logoURL": "https://kaansibay.github.io/radio-catalogue/logos/lounge-radio-com.png?v=a39f0b05f393",
    "note": null,
-   "curatorNote": "Paradise Beach club radio",
+   "moods": [
+    "cafe"
+   ],
+   "curatorNote": "Swiss lounge and nu-jazz",
    "health": {
     "status": "ok",
     "consecutiveFailures": 0,
-    "logo": "ok",
-    "checkedAt": "2026-12-01T06:56:55Z",
-    "nightly": false
-   }
-  },
-  {
-   "id": "venus-mykonos",
-   "name": "Venus Mykonos",
-   "country": "GR",
-   "genre": "Beach house",
-   "streamURL": "https://politismedia-sec.live24.gr/streameemykonos",
-   "logoURL": "https://kaansibay.github.io/radio-catalogue/logos/venus-mykonos.png?v=1cfb51693e51",
-   "note": null,
-   "curatorNote": "Beach house from Mykonos",
-   "health": {
-    "status": "ok",
-    "consecutiveFailures": 0,
-    "logo": "ok",
-    "checkedAt": "2026-12-01T06:56:55Z",
+    "logo": "broken",
+    "checkedAt": "2026-12-01T18:39:46Z",
     "nightly": false
    }
   }
@@ -2295,9 +1701,9 @@
       "double-j",
       "nightride-fm",
       "nts-memory-lane",
-      "fm4",
       "bytefm",
-      "radio-meuh"
+      "radio-meuh",
+      "dandelion-radio"
      ]
     },
     {
@@ -2311,11 +1717,11 @@
       "nts-4-to-the-floor",
       "nts-sweat",
       "nightride-fm-darksynth",
-      "radio-fg",
       "rinse-fm",
       "ibiza-global-radio",
-      "technobase-fm",
-      "intergalactic-fm-disco-fetish"
+      "intergalactic-fm-disco-fetish",
+      "radio-quantica",
+      "brokenbeats"
      ]
     },
     {
@@ -2328,12 +1734,12 @@
       "fip-electro",
       "nightride-fm-chillsynth",
       "nts-low-key",
-      "fluxfm-chillhop",
       "intergalactic-fm-the-dream-machine",
       "nightwave-plaza",
       "post-rock-nation-radio",
       "ambient-modern",
-      "fluxfm-chillout-radio"
+      "new-sounds",
+      "psyndora-chillout"
      ]
     },
     {
@@ -2361,7 +1767,6 @@
      "subtitle": "Warm sounds from around the world",
      "stationIDs": [
       "radio-swiss-jazz",
-      "tsf-jazz",
       "radio-batuta-mpb",
       "nts-poolside",
       "fip-monde-fip-world",
@@ -2369,7 +1774,8 @@
       "dr-p8-jazz",
       "radio-paradise-global-mix",
       "worldwide-fm",
-      "jazz-sakura"
+      "jazz-sakura",
+      "lounge-radio-com"
      ]
     },
     {
@@ -2379,12 +1785,10 @@
      "subtitle": "No talk, no ads, just drift",
      "stationIDs": [
       "ambient-sleeping-pill",
-      "radio-paradise-serenity",
       "nts-field-recordings",
       "ambiland-spatial",
       "ambient-fm",
       "cafe-del-mar-calm",
-      "ambiland-live",
       "fluxfm-traumerei",
       "mynoise-pure-nature",
       "isekoi-radio-non-stop-ambient"
@@ -2405,22 +1809,9 @@
      "stationIDs": [
       "ibiza-sonica",
       "cafe-del-mar-radio",
-      "pure-ibiza-radio",
       "ibiza-live-radio",
-      "blue-marlin-ibiza"
-     ]
-    },
-    {
-     "id": "miami",
-     "name": "Miami",
-     "emoji": "🌴",
-     "subtitle": "Latin nights and South Beach",
-     "stationIDs": [
-      "zeta-92-3",
-      "ritmo-95-7",
-      "el-zol-106-7",
-      "revolution-93-5",
-      "miami-beach-radio"
+      "blue-marlin-ibiza",
+      "delicious-beach"
      ]
     },
     {
@@ -2432,7 +1823,6 @@
       "refuge-worldwide",
       "fluxfm-sound-of-berlin",
       "fluxfm-techno-underground",
-      "98-8-kiss-fm-berlin",
       "cashmere-radio"
      ]
     },
@@ -2448,6 +1838,214 @@
      ]
     }
    ]
+  }
+ ],
+ "groupStations": [
+  {
+   "id": "ibiza-sonica",
+   "name": "Ibiza Sonica",
+   "country": "ES",
+   "genre": "Electronic / Balearic",
+   "streamURL": "https://ibizasonica.streaming-pro.com:8000/ibizasonica",
+   "logoURL": "https://kaansibay.github.io/radio-catalogue/logos/ibiza-sonica.png?v=f503bf14dc2f",
+   "note": null,
+   "curatorNote": "Ibiza electronic since 2006",
+   "health": {
+    "status": "ok",
+    "consecutiveFailures": 0,
+    "logo": "ok",
+    "checkedAt": "2026-12-01T18:39:46Z",
+    "nightly": false
+   }
+  },
+  {
+   "id": "cafe-del-mar-radio",
+   "name": "Café del Mar Radio",
+   "country": "ES",
+   "genre": "Balearic / Chill-out",
+   "streamURL": "https://streams.radio.co/se1a320b47/listen",
+   "logoURL": "https://kaansibay.github.io/radio-catalogue/logos/cafe-del-mar-radio.png?v=bb1f461204d7",
+   "note": null,
+   "curatorNote": "Sunset sounds of Sant Antoni",
+   "health": {
+    "status": "ok",
+    "consecutiveFailures": 0,
+    "logo": "ok",
+    "checkedAt": "2026-12-01T18:39:46Z",
+    "nightly": false
+   }
+  },
+  {
+   "id": "ibiza-live-radio",
+   "name": "Ibiza Live Radio",
+   "country": "ES",
+   "genre": "Deep house",
+   "streamURL": "https://uksoutha.streaming.broadcast.radio/ibiza-live-radio",
+   "logoURL": "https://kaansibay.github.io/radio-catalogue/logos/ibiza-live-radio.png?v=958739ebf8ec",
+   "note": null,
+   "curatorNote": "DJ shows from Ibiza's clubs",
+   "health": {
+    "status": "ok",
+    "consecutiveFailures": 0,
+    "logo": "ok",
+    "checkedAt": "2026-12-01T18:39:46Z",
+    "nightly": false
+   }
+  },
+  {
+   "id": "blue-marlin-ibiza",
+   "name": "Blue Marlin Ibiza",
+   "country": "ES",
+   "genre": "Beach club / House",
+   "streamURL": "https://ibizasonica.streaming-pro.com:8001/bluemarlin",
+   "logoURL": null,
+   "note": null,
+   "curatorNote": "Cala Jondal beach club sessions",
+   "logoStyle": "generated",
+   "health": {
+    "status": "ok",
+    "consecutiveFailures": 0,
+    "logo": "generated",
+    "checkedAt": "2026-12-01T18:39:46Z",
+    "nightly": false
+   }
+  },
+  {
+   "id": "refuge-worldwide",
+   "name": "Refuge Worldwide",
+   "country": "DE",
+   "genre": "Club / Community",
+   "streamURL": "https://streaming.radio.co/s3699c5e49/listen",
+   "logoURL": "https://kaansibay.github.io/radio-catalogue/logos/refuge-worldwide.png?v=9c04702d0bf3",
+   "note": null,
+   "curatorNote": "Neukölln's community club radio",
+   "health": {
+    "status": "ok",
+    "consecutiveFailures": 0,
+    "logo": "ok",
+    "checkedAt": "2026-12-01T18:39:46Z",
+    "nightly": false
+   }
+  },
+  {
+   "id": "fluxfm-sound-of-berlin",
+   "name": "FluxFM: Sound of Berlin",
+   "country": "DE",
+   "genre": "House / Techno",
+   "streamURL": "https://fluxmusic.api.radiosphere.io/channels/sound-of-berlin/stream.aac?quality=10",
+   "logoURL": "https://kaansibay.github.io/radio-catalogue/logos/fluxfm-sound-of-berlin.png?v=c1eb42c2dfd5",
+   "note": null,
+   "curatorNote": "Berlin club sounds, 24/7",
+   "health": {
+    "status": "ok",
+    "consecutiveFailures": 0,
+    "logo": "ok",
+    "checkedAt": "2026-12-01T18:39:46Z",
+    "nightly": false
+   }
+  },
+  {
+   "id": "fluxfm-techno-underground",
+   "name": "FluxFM: Techno Underground",
+   "country": "DE",
+   "genre": "Techno",
+   "streamURL": "https://fluxmusic.api.radiosphere.io/channels/techno-underground/stream.aac?quality=10",
+   "logoURL": "https://kaansibay.github.io/radio-catalogue/logos/fluxfm-techno-underground.png?v=e4d05c6acbdf",
+   "note": null,
+   "curatorNote": "Pure techno, around the clock",
+   "health": {
+    "status": "ok",
+    "consecutiveFailures": 0,
+    "logo": "ok",
+    "checkedAt": "2026-12-01T18:39:46Z",
+    "nightly": false
+   }
+  },
+  {
+   "id": "cashmere-radio",
+   "name": "Cashmere Radio",
+   "country": "DE",
+   "genre": "Experimental",
+   "streamURL": "https://cashmereradio.out.airtime.pro/cashmereradio_b",
+   "logoURL": "https://kaansibay.github.io/radio-catalogue/logos/cashmere-radio.png?v=74c9ece4c81c",
+   "note": null,
+   "curatorNote": "Berlin's experimental radio",
+   "health": {
+    "status": "ok",
+    "consecutiveFailures": 0,
+    "logo": "ok",
+    "checkedAt": "2026-12-01T18:39:46Z",
+    "nightly": false
+   }
+  },
+  {
+   "id": "mykonos-live-radio",
+   "name": "Mykonos Live Radio",
+   "country": "GR",
+   "genre": "House",
+   "streamURL": "https://solid55.streamupsolutions.com/proxy/lsdmuqhb?mp=/stream",
+   "logoURL": "https://kaansibay.github.io/radio-catalogue/logos/mykonos-live-radio.png?v=40a7bb0acc62",
+   "note": null,
+   "curatorNote": "House is a feeling, Mykonos",
+   "health": {
+    "status": "ok",
+    "consecutiveFailures": 0,
+    "logo": "broken",
+    "checkedAt": "2026-12-01T18:39:46Z",
+    "nightly": false
+   }
+  },
+  {
+   "id": "cavo-paradiso-radio",
+   "name": "Cavo Paradiso Radio",
+   "country": "GR",
+   "genre": "Club / House",
+   "streamURL": "https://neos.win:48488/1",
+   "logoURL": "https://kaansibay.github.io/radio-catalogue/logos/cavo-paradiso-radio.png?v=09692e835c83",
+   "note": null,
+   "curatorNote": "Paradise Beach club radio",
+   "health": {
+    "status": "ok",
+    "consecutiveFailures": 0,
+    "logo": "ok",
+    "checkedAt": "2026-12-01T18:39:46Z",
+    "nightly": false
+   }
+  },
+  {
+   "id": "venus-mykonos",
+   "name": "Venus Mykonos",
+   "country": "GR",
+   "genre": "Beach house",
+   "streamURL": "https://politismedia-sec.live24.gr/streameemykonos",
+   "logoURL": "https://kaansibay.github.io/radio-catalogue/logos/venus-mykonos.png?v=1cfb51693e51",
+   "note": null,
+   "curatorNote": "Beach house from Mykonos",
+   "health": {
+    "status": "ok",
+    "consecutiveFailures": 0,
+    "logo": "ok",
+    "checkedAt": "2026-12-01T18:39:46Z",
+    "nightly": false
+   }
+  },
+  {
+   "id": "delicious-beach",
+   "name": "delicious.beach",
+   "country": "ES",
+   "genre": "Balearic lounge",
+   "streamURL": "https://server31435.streamplus.de/;stream.mp3",
+   "logoURL": null,
+   "note": null,
+   "logoStyle": "generated",
+   "curatorNote": "Formentera beach-bar Balearic",
+   "health": {
+    "status": "ok",
+    "consecutiveFailures": 0,
+    "logo": "generated",
+    "checkedAt": "2026-12-01T18:39:46Z",
+    "nightly": false
+   }
   }
  ]
 }

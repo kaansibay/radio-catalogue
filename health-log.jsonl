@@ -54,3 +54,4 @@
 {"time": "2026-11-30T04:42:25Z", "id": "radio-flow", "name": "Radio Flow Santander", "event": "logo fixed", "reason": "logo loads", "consecutiveFailures": 0, "nightly": false}
 {"time": "2026-11-30T09:00:00Z", "id": "bbc-radio-5-sports-extra", "name": "BBC Radio 5 Sports Extra", "event": "removed", "reason": "does not play: HTTP 403, UK only (geo-blocked outside the UK)", "consecutiveFailures": null, "nightly": false}
 {"time": "2026-11-30T09:00:00Z", "id": "rne-radio-3", "name": "RNE Radio 3", "event": "removed", "reason": "does not play: stream times out (health check and app self-test)", "consecutiveFailures": null, "nightly": false}
+{"time": "2026-12-01T18:39:46Z", "id": "mykonos-live-radio", "name": "Mykonos Live Radio", "event": "logo broken", "reason": "HTTP 503", "consecutiveFailures": 0, "nightly": false}
