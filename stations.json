@@ -1,7 +1,7 @@
 {
  "schemaVersion": 1,
- "version": "2026-12-01T18:46:53Z",
- "generatedAt": "2026-12-01T18:46:53Z",
+ "version": "2026-12-01T19:08:50Z",
+ "generatedAt": "2026-12-01T19:08:50Z",
  "stations": [
   {
    "id": "kexp",
@@ -15,7 +15,7 @@
     "status": "ok",
     "consecutiveFailures": 0,
     "logo": "ok",
-    "checkedAt": "2026-12-01T18:46:53Z",
+    "checkedAt": "2026-12-01T19:08:50Z",
     "nightly": false
    }
   },
@@ -31,7 +31,7 @@
     "status": "ok",
     "consecutiveFailures": 0,
     "logo": "ok",
-    "checkedAt": "2026-12-01T18:46:53Z",
+    "checkedAt": "2026-12-01T19:08:50Z",
     "nightly": false
    }
   },
@@ -47,7 +47,7 @@
     "status": "ok",
     "consecutiveFailures": 0,
     "logo": "ok",
-    "checkedAt": "2026-12-01T18:46:53Z",
+    "checkedAt": "2026-12-01T19:08:50Z",
     "nightly": false
    }
   },
@@ -63,7 +63,7 @@
     "status": "ok",
     "consecutiveFailures": 0,
     "logo": "ok",
-    "checkedAt": "2026-12-01T18:46:53Z",
+    "checkedAt": "2026-12-01T19:08:50Z",
     "nightly": false
    }
   },
@@ -79,7 +79,7 @@
     "status": "ok",
     "consecutiveFailures": 0,
     "logo": "ok",
-    "checkedAt": "2026-12-01T18:46:53Z",
+    "checkedAt": "2026-12-01T19:08:50Z",
     "nightly": false
    }
   },
@@ -95,7 +95,7 @@
     "status": "ok",
     "consecutiveFailures": 0,
     "logo": "ok",
-    "checkedAt": "2026-12-01T18:46:53Z",
+    "checkedAt": "2026-12-01T19:08:50Z",
     "nightly": false
    }
   },
@@ -111,7 +111,7 @@
     "status": "ok",
     "consecutiveFailures": 0,
     "logo": "ok",
-    "checkedAt": "2026-12-01T18:46:53Z",
+    "checkedAt": "2026-12-01T19:08:50Z",
     "nightly": false
    }
   },
@@ -127,7 +127,7 @@
     "status": "ok",
     "consecutiveFailures": 0,
     "logo": "ok",
-    "checkedAt": "2026-12-01T18:46:53Z",
+    "checkedAt": "2026-12-01T19:08:50Z",
     "nightly": false
    }
   },
@@ -144,7 +144,7 @@
     "status": "ok",
     "consecutiveFailures": 0,
     "logo": "broken",
-    "checkedAt": "2026-12-01T18:46:53Z",
+    "checkedAt": "2026-12-01T19:08:50Z",
     "nightly": false
    }
   },
@@ -161,7 +161,7 @@
     "status": "ok",
     "consecutiveFailures": 0,
     "logo": "broken",
-    "checkedAt": "2026-12-01T18:46:53Z",
+    "checkedAt": "2026-12-01T19:08:50Z",
     "nightly": false
    }
   },
@@ -178,7 +178,7 @@
     "status": "ok",
     "consecutiveFailures": 0,
     "logo": "broken",
-    "checkedAt": "2026-12-01T18:46:53Z",
+    "checkedAt": "2026-12-01T19:08:50Z",
     "nightly": false
    }
   },
@@ -195,7 +195,7 @@
     "status": "ok",
     "consecutiveFailures": 0,
     "logo": "broken",
-    "checkedAt": "2026-12-01T18:46:53Z",
+    "checkedAt": "2026-12-01T19:08:50Z",
     "nightly": false
    }
   },
@@ -212,7 +212,7 @@
     "status": "ok",
     "consecutiveFailures": 0,
     "logo": "broken",
-    "checkedAt": "2026-12-01T18:46:53Z",
+    "checkedAt": "2026-12-01T19:08:50Z",
     "nightly": false
    }
   },
@@ -229,7 +229,7 @@
     "status": "ok",
     "consecutiveFailures": 0,
     "logo": "broken",
-    "checkedAt": "2026-12-01T18:46:53Z",
+    "checkedAt": "2026-12-01T19:08:50Z",
     "nightly": false
    }
   },
@@ -246,7 +246,7 @@
     "status": "ok",
     "consecutiveFailures": 0,
     "logo": "broken",
-    "checkedAt": "2026-12-01T18:46:53Z",
+    "checkedAt": "2026-12-01T19:08:50Z",
     "nightly": false
    }
   },
@@ -263,7 +263,7 @@
     "status": "ok",
     "consecutiveFailures": 0,
     "logo": "broken",
-    "checkedAt": "2026-12-01T18:46:53Z",
+    "checkedAt": "2026-12-01T19:08:50Z",
     "nightly": false
    }
   },
@@ -276,11 +276,12 @@
    "logoURL": "https://kaansibay.github.io/radio-catalogue/logos/wfmu.png?v=92ad23ddf10f",
    "note": null,
    "curatorNote": "Freeform radio since 1958",
+   "city": "Jersey City",
    "health": {
     "status": "ok",
     "consecutiveFailures": 0,
     "logo": "broken",
-    "checkedAt": "2026-12-01T18:46:53Z",
+    "checkedAt": "2026-12-01T19:08:50Z",
     "nightly": false
    }
   },
@@ -297,7 +298,7 @@
     "status": "ok",
     "consecutiveFailures": 0,
     "logo": "broken",
-    "checkedAt": "2026-12-01T18:46:53Z",
+    "checkedAt": "2026-12-01T19:08:50Z",
     "nightly": false
    }
   },
@@ -314,7 +315,7 @@
     "status": "ok",
     "consecutiveFailures": 0,
     "logo": "broken",
-    "checkedAt": "2026-12-01T18:46:53Z",
+    "checkedAt": "2026-12-01T19:08:50Z",
     "nightly": false
    }
   },
@@ -331,7 +332,7 @@
     "status": "ok",
     "consecutiveFailures": 0,
     "logo": "broken",
-    "checkedAt": "2026-12-01T18:46:53Z",
+    "checkedAt": "2026-12-01T19:08:50Z",
     "nightly": false
    }
   },
@@ -348,7 +349,7 @@
     "status": "ok",
     "consecutiveFailures": 0,
     "logo": "broken",
-    "checkedAt": "2026-12-01T18:46:53Z",
+    "checkedAt": "2026-12-01T19:08:50Z",
     "nightly": false
    }
   },
@@ -365,7 +366,7 @@
     "status": "ok",
     "consecutiveFailures": 0,
     "logo": "broken",
-    "checkedAt": "2026-12-01T18:46:53Z",
+    "checkedAt": "2026-12-01T19:08:50Z",
     "nightly": false
    }
   },
@@ -382,7 +383,7 @@
     "status": "ok",
     "consecutiveFailures": 0,
     "logo": "broken",
-    "checkedAt": "2026-12-01T18:46:53Z",
+    "checkedAt": "2026-12-01T19:08:50Z",
     "nightly": false
    }
   },
@@ -399,7 +400,7 @@
     "status": "ok",
     "consecutiveFailures": 0,
     "logo": "broken",
-    "checkedAt": "2026-12-01T18:46:53Z",
+    "checkedAt": "2026-12-01T19:08:50Z",
     "nightly": false
    }
   },
@@ -416,7 +417,7 @@
     "status": "ok",
     "consecutiveFailures": 0,
     "logo": "broken",
-    "checkedAt": "2026-12-01T18:46:53Z",
+    "checkedAt": "2026-12-01T19:08:50Z",
     "nightly": false
    }
   },
@@ -433,7 +434,7 @@
     "status": "ok",
     "consecutiveFailures": 0,
     "logo": "broken",
-    "checkedAt": "2026-12-01T18:46:53Z",
+    "checkedAt": "2026-12-01T19:08:50Z",
     "nightly": false
    }
   },
@@ -450,7 +451,7 @@
     "status": "ok",
     "consecutiveFailures": 0,
     "logo": "broken",
-    "checkedAt": "2026-12-01T18:46:53Z",
+    "checkedAt": "2026-12-01T19:08:50Z",
     "nightly": false
    }
   },
@@ -467,7 +468,7 @@
     "status": "ok",
     "consecutiveFailures": 0,
     "logo": "broken",
-    "checkedAt": "2026-12-01T18:46:53Z",
+    "checkedAt": "2026-12-01T19:08:50Z",
     "nightly": false
    }
   },
@@ -485,7 +486,7 @@
     "status": "ok",
     "consecutiveFailures": 0,
     "logo": "generated",
-    "checkedAt": "2026-12-01T18:46:53Z",
+    "checkedAt": "2026-12-01T19:08:50Z",
     "nightly": false
    }
   },
@@ -503,7 +504,7 @@
     "status": "ok",
     "consecutiveFailures": 0,
     "logo": "generated",
-    "checkedAt": "2026-12-01T18:46:53Z",
+    "checkedAt": "2026-12-01T19:08:50Z",
     "nightly": false
    }
   },
@@ -520,7 +521,7 @@
     "status": "ok",
     "consecutiveFailures": 0,
     "logo": "broken",
-    "checkedAt": "2026-12-01T18:46:53Z",
+    "checkedAt": "2026-12-01T19:08:50Z",
     "nightly": false
    }
   },
@@ -537,7 +538,7 @@
     "status": "ok",
     "consecutiveFailures": 0,
     "logo": "broken",
-    "checkedAt": "2026-12-01T18:46:53Z",
+    "checkedAt": "2026-12-01T19:08:50Z",
     "nightly": false
    }
   }
@@ -559,7 +560,7 @@
     "status": "ok",
     "consecutiveFailures": 0,
     "logo": "ok",
-    "checkedAt": "2026-12-01T18:46:53Z",
+    "checkedAt": "2026-12-01T19:08:50Z",
     "nightly": false
    }
   },
@@ -579,7 +580,7 @@
     "status": "ok",
     "consecutiveFailures": 0,
     "logo": "ok",
-    "checkedAt": "2026-12-01T18:46:53Z",
+    "checkedAt": "2026-12-01T19:08:50Z",
     "nightly": false
    }
   },
@@ -599,7 +600,7 @@
     "status": "ok",
     "consecutiveFailures": 0,
     "logo": "ok",
-    "checkedAt": "2026-12-01T18:46:53Z",
+    "checkedAt": "2026-12-01T19:08:50Z",
     "nightly": false
    }
   },
@@ -619,7 +620,7 @@
     "status": "ok",
     "consecutiveFailures": 0,
     "logo": "ok",
-    "checkedAt": "2026-12-01T18:46:53Z",
+    "checkedAt": "2026-12-01T19:08:50Z",
     "nightly": false
    }
   },
@@ -639,7 +640,7 @@
     "status": "ok",
     "consecutiveFailures": 0,
     "logo": "ok",
-    "checkedAt": "2026-12-01T18:46:53Z",
+    "checkedAt": "2026-12-01T19:08:50Z",
     "nightly": false
    }
   },
@@ -659,7 +660,7 @@
     "status": "ok",
     "consecutiveFailures": 0,
     "logo": "ok",
-    "checkedAt": "2026-12-01T18:46:53Z",
+    "checkedAt": "2026-12-01T19:08:50Z",
     "nightly": false
    }
   },
@@ -680,7 +681,7 @@
     "status": "ok",
     "consecutiveFailures": 0,
     "logo": "generated",
-    "checkedAt": "2026-12-01T18:46:53Z",
+    "checkedAt": "2026-12-01T19:08:50Z",
     "nightly": false
    }
   },
@@ -700,7 +701,7 @@
     "status": "ok",
     "consecutiveFailures": 0,
     "logo": "ok",
-    "checkedAt": "2026-12-01T18:46:53Z",
+    "checkedAt": "2026-12-01T19:08:50Z",
     "nightly": false
    }
   },
@@ -720,7 +721,7 @@
     "status": "ok",
     "consecutiveFailures": 0,
     "logo": "ok",
-    "checkedAt": "2026-12-01T18:46:53Z",
+    "checkedAt": "2026-12-01T19:08:50Z",
     "nightly": false
    }
   },
@@ -740,7 +741,7 @@
     "status": "ok",
     "consecutiveFailures": 0,
     "logo": "ok",
-    "checkedAt": "2026-12-01T18:46:53Z",
+    "checkedAt": "2026-12-01T19:08:50Z",
     "nightly": false
    }
   },
@@ -761,7 +762,7 @@
     "status": "ok",
     "consecutiveFailures": 0,
     "logo": "generated",
-    "checkedAt": "2026-12-01T18:46:53Z",
+    "checkedAt": "2026-12-01T19:08:50Z",
     "nightly": false
    }
   },
@@ -781,7 +782,7 @@
     "status": "ok",
     "consecutiveFailures": 0,
     "logo": "ok",
-    "checkedAt": "2026-12-01T18:46:53Z",
+    "checkedAt": "2026-12-01T19:08:50Z",
     "nightly": false
    }
   },
@@ -801,7 +802,7 @@
     "status": "ok",
     "consecutiveFailures": 0,
     "logo": "ok",
-    "checkedAt": "2026-12-01T18:46:53Z",
+    "checkedAt": "2026-12-01T19:08:50Z",
     "nightly": false
    }
   },
@@ -821,7 +822,7 @@
     "status": "ok",
     "consecutiveFailures": 0,
     "logo": "ok",
-    "checkedAt": "2026-12-01T18:46:53Z",
+    "checkedAt": "2026-12-01T19:08:50Z",
     "nightly": false
    }
   },
@@ -841,7 +842,7 @@
     "status": "ok",
     "consecutiveFailures": 0,
     "logo": "ok",
-    "checkedAt": "2026-12-01T18:46:53Z",
+    "checkedAt": "2026-12-01T19:08:50Z",
     "nightly": false
    }
   },
@@ -861,7 +862,7 @@
     "status": "ok",
     "consecutiveFailures": 0,
     "logo": "ok",
-    "checkedAt": "2026-12-01T18:46:53Z",
+    "checkedAt": "2026-12-01T19:08:50Z",
     "nightly": false
    }
   },
@@ -881,7 +882,7 @@
     "status": "ok",
     "consecutiveFailures": 0,
     "logo": "ok",
-    "checkedAt": "2026-12-01T18:46:53Z",
+    "checkedAt": "2026-12-01T19:08:50Z",
     "nightly": false
    }
   },
@@ -901,7 +902,7 @@
     "status": "ok",
     "consecutiveFailures": 0,
     "logo": "ok",
-    "checkedAt": "2026-12-01T18:46:53Z",
+    "checkedAt": "2026-12-01T19:08:50Z",
     "nightly": false
    }
   },
@@ -921,7 +922,7 @@
     "status": "ok",
     "consecutiveFailures": 0,
     "logo": "ok",
-    "checkedAt": "2026-12-01T18:46:53Z",
+    "checkedAt": "2026-12-01T19:08:50Z",
     "nightly": false
    }
   },
@@ -941,7 +942,7 @@
     "status": "ok",
     "consecutiveFailures": 0,
     "logo": "ok",
-    "checkedAt": "2026-12-01T18:46:53Z",
+    "checkedAt": "2026-12-01T19:08:50Z",
     "nightly": false
    }
   },
@@ -962,7 +963,7 @@
     "status": "ok",
     "consecutiveFailures": 0,
     "logo": "generated",
-    "checkedAt": "2026-12-01T18:46:53Z",
+    "checkedAt": "2026-12-01T19:08:50Z",
     "nightly": false
    }
   },
@@ -982,7 +983,7 @@
     "status": "ok",
     "consecutiveFailures": 0,
     "logo": "ok",
-    "checkedAt": "2026-12-01T18:46:53Z",
+    "checkedAt": "2026-12-01T19:08:50Z",
     "nightly": false
    }
   },
@@ -1002,7 +1003,7 @@
     "status": "ok",
     "consecutiveFailures": 0,
     "logo": "ok",
-    "checkedAt": "2026-12-01T18:46:53Z",
+    "checkedAt": "2026-12-01T19:08:50Z",
     "nightly": false
    }
   },
@@ -1022,7 +1023,7 @@
     "status": "ok",
     "consecutiveFailures": 0,
     "logo": "ok",
-    "checkedAt": "2026-12-01T18:46:53Z",
+    "checkedAt": "2026-12-01T19:08:50Z",
     "nightly": false
    }
   },
@@ -1042,7 +1043,7 @@
     "status": "ok",
     "consecutiveFailures": 0,
     "logo": "ok",
-    "checkedAt": "2026-12-01T18:46:53Z",
+    "checkedAt": "2026-12-01T19:08:50Z",
     "nightly": false
    }
   },
@@ -1062,7 +1063,7 @@
     "status": "ok",
     "consecutiveFailures": 0,
     "logo": "ok",
-    "checkedAt": "2026-12-01T18:46:53Z",
+    "checkedAt": "2026-12-01T19:08:50Z",
     "nightly": false
    }
   },
@@ -1082,7 +1083,7 @@
     "status": "ok",
     "consecutiveFailures": 0,
     "logo": "ok",
-    "checkedAt": "2026-12-01T18:46:53Z",
+    "checkedAt": "2026-12-01T19:08:50Z",
     "nightly": false
    }
   },
@@ -1102,7 +1103,7 @@
     "status": "ok",
     "consecutiveFailures": 0,
     "logo": "ok",
-    "checkedAt": "2026-12-01T18:46:53Z",
+    "checkedAt": "2026-12-01T19:08:50Z",
     "nightly": false
    }
   },
@@ -1123,7 +1124,7 @@
     "status": "ok",
     "consecutiveFailures": 0,
     "logo": "generated",
-    "checkedAt": "2026-12-01T18:46:53Z",
+    "checkedAt": "2026-12-01T19:08:50Z",
     "nightly": false
    }
   },
@@ -1144,7 +1145,7 @@
     "status": "ok",
     "consecutiveFailures": 0,
     "logo": "generated",
-    "checkedAt": "2026-12-01T18:46:53Z",
+    "checkedAt": "2026-12-01T19:08:50Z",
     "nightly": false
    }
   },
@@ -1164,7 +1165,7 @@
     "status": "ok",
     "consecutiveFailures": 0,
     "logo": "ok",
-    "checkedAt": "2026-12-01T18:46:53Z",
+    "checkedAt": "2026-12-01T19:08:50Z",
     "nightly": false
    }
   },
@@ -1184,7 +1185,7 @@
     "status": "ok",
     "consecutiveFailures": 0,
     "logo": "ok",
-    "checkedAt": "2026-12-01T18:46:53Z",
+    "checkedAt": "2026-12-01T19:08:50Z",
     "nightly": false
    }
   },
@@ -1205,7 +1206,7 @@
     "status": "ok",
     "consecutiveFailures": 0,
     "logo": "generated",
-    "checkedAt": "2026-12-01T18:46:53Z",
+    "checkedAt": "2026-12-01T19:08:50Z",
     "nightly": false
    }
   },
@@ -1225,7 +1226,7 @@
     "status": "ok",
     "consecutiveFailures": 0,
     "logo": "ok",
-    "checkedAt": "2026-12-01T18:46:53Z",
+    "checkedAt": "2026-12-01T19:08:50Z",
     "nightly": false
    }
   },
@@ -1246,7 +1247,7 @@
     "status": "ok",
     "consecutiveFailures": 0,
     "logo": "generated",
-    "checkedAt": "2026-12-01T18:46:53Z",
+    "checkedAt": "2026-12-01T19:08:50Z",
     "nightly": false
    }
   },
@@ -1266,7 +1267,7 @@
     "status": "ok",
     "consecutiveFailures": 0,
     "logo": "ok",
-    "checkedAt": "2026-12-01T18:46:53Z",
+    "checkedAt": "2026-12-01T19:08:50Z",
     "nightly": false
    }
   },
@@ -1287,7 +1288,7 @@
     "status": "ok",
     "consecutiveFailures": 0,
     "logo": "generated",
-    "checkedAt": "2026-12-01T18:46:53Z",
+    "checkedAt": "2026-12-01T19:08:50Z",
     "nightly": false
    }
   },
@@ -1307,7 +1308,7 @@
     "status": "ok",
     "consecutiveFailures": 0,
     "logo": "ok",
-    "checkedAt": "2026-12-01T18:46:53Z",
+    "checkedAt": "2026-12-01T19:08:50Z",
     "nightly": false
    }
   },
@@ -1327,7 +1328,7 @@
     "status": "ok",
     "consecutiveFailures": 0,
     "logo": "ok",
-    "checkedAt": "2026-12-01T18:46:53Z",
+    "checkedAt": "2026-12-01T19:08:50Z",
     "nightly": false
    }
   },
@@ -1348,7 +1349,7 @@
     "status": "ok",
     "consecutiveFailures": 0,
     "logo": "generated",
-    "checkedAt": "2026-12-01T18:46:53Z",
+    "checkedAt": "2026-12-01T19:08:50Z",
     "nightly": false
    }
   },
@@ -1369,7 +1370,7 @@
     "status": "ok",
     "consecutiveFailures": 0,
     "logo": "generated",
-    "checkedAt": "2026-12-01T18:46:53Z",
+    "checkedAt": "2026-12-01T19:08:50Z",
     "nightly": false
    }
   },
@@ -1389,7 +1390,7 @@
     "status": "ok",
     "consecutiveFailures": 0,
     "logo": "ok",
-    "checkedAt": "2026-12-01T18:46:53Z",
+    "checkedAt": "2026-12-01T19:08:50Z",
     "nightly": false
    }
   },
@@ -1409,7 +1410,7 @@
     "status": "ok",
     "consecutiveFailures": 0,
     "logo": "ok",
-    "checkedAt": "2026-12-01T18:46:53Z",
+    "checkedAt": "2026-12-01T19:08:50Z",
     "nightly": false
    }
   },
@@ -1430,7 +1431,7 @@
     "status": "ok",
     "consecutiveFailures": 0,
     "logo": "generated",
-    "checkedAt": "2026-12-01T18:46:53Z",
+    "checkedAt": "2026-12-01T19:08:50Z",
     "nightly": false
    }
   },
@@ -1450,7 +1451,7 @@
     "status": "ok",
     "consecutiveFailures": 0,
     "logo": "ok",
-    "checkedAt": "2026-12-01T18:46:53Z",
+    "checkedAt": "2026-12-01T19:08:50Z",
     "nightly": false
    }
   },
@@ -1470,7 +1471,7 @@
     "status": "ok",
     "consecutiveFailures": 0,
     "logo": "ok",
-    "checkedAt": "2026-12-01T18:46:53Z",
+    "checkedAt": "2026-12-01T19:08:50Z",
     "nightly": false
    }
   },
@@ -1490,7 +1491,7 @@
     "status": "ok",
     "consecutiveFailures": 0,
     "logo": "ok",
-    "checkedAt": "2026-12-01T18:46:53Z",
+    "checkedAt": "2026-12-01T19:08:50Z",
     "nightly": false
    }
   },
@@ -1510,7 +1511,7 @@
     "status": "ok",
     "consecutiveFailures": 0,
     "logo": "ok",
-    "checkedAt": "2026-12-01T18:46:53Z",
+    "checkedAt": "2026-12-01T19:08:50Z",
     "nightly": false
    }
   },
@@ -1530,7 +1531,7 @@
     "status": "ok",
     "consecutiveFailures": 0,
     "logo": "ok",
-    "checkedAt": "2026-12-01T18:46:53Z",
+    "checkedAt": "2026-12-01T19:08:50Z",
     "nightly": false
    }
   },
@@ -1550,7 +1551,7 @@
     "status": "ok",
     "consecutiveFailures": 0,
     "logo": "ok",
-    "checkedAt": "2026-12-01T18:46:53Z",
+    "checkedAt": "2026-12-01T19:08:50Z",
     "nightly": false
    }
   },
@@ -1570,7 +1571,7 @@
     "status": "ok",
     "consecutiveFailures": 0,
     "logo": "ok",
-    "checkedAt": "2026-12-01T18:46:53Z",
+    "checkedAt": "2026-12-01T19:08:50Z",
     "nightly": false
    }
   },
@@ -1590,7 +1591,7 @@
     "status": "ok",
     "consecutiveFailures": 0,
     "logo": "ok",
-    "checkedAt": "2026-12-01T18:46:53Z",
+    "checkedAt": "2026-12-01T19:08:50Z",
     "nightly": false
    }
   },
@@ -1610,7 +1611,7 @@
     "status": "ok",
     "consecutiveFailures": 0,
     "logo": "broken",
-    "checkedAt": "2026-12-01T18:46:53Z",
+    "checkedAt": "2026-12-01T19:08:50Z",
     "nightly": false
    }
   },
@@ -1631,7 +1632,7 @@
     "status": "ok",
     "consecutiveFailures": 0,
     "logo": "generated",
-    "checkedAt": "2026-12-01T18:46:53Z",
+    "checkedAt": "2026-12-01T19:08:50Z",
     "nightly": false
    }
   },
@@ -1651,7 +1652,7 @@
     "status": "ok",
     "consecutiveFailures": 0,
     "logo": "broken",
-    "checkedAt": "2026-12-01T18:46:53Z",
+    "checkedAt": "2026-12-01T19:08:50Z",
     "nightly": false
    }
   },
@@ -1671,12 +1672,42 @@
     "status": "ok",
     "consecutiveFailures": 0,
     "logo": "broken",
-    "checkedAt": "2026-12-01T18:46:53Z",
+    "checkedAt": "2026-12-01T19:08:50Z",
     "nightly": false
    }
   }
  ],
  "groups": [
+  {
+   "id": "selectors",
+   "title": "Selectors",
+   "order": 0,
+   "emoji": "🎧",
+   "items": [
+    {
+     "id": "selectors",
+     "name": "Selectors",
+     "emoji": "🎧",
+     "subtitle": "Live DJs, any genre",
+     "stationIDs": [
+      "nts-1",
+      "nts-2",
+      "dublab",
+      "the-lot-radio",
+      "wfmu",
+      "kexp",
+      "bbc-radio-6-music",
+      "kalx",
+      "dandelion-radio",
+      "noods-radio",
+      "lyl-radio",
+      "radio-raheem",
+      "radio-80000",
+      "radio-relativa"
+     ]
+    }
+   ]
+  },
   {
    "id": "moods",
    "title": "Moods",
@@ -1788,7 +1819,8 @@
       "isekoi-radio-non-stop-ambient"
      ]
     }
-   ]
+   ],
+   "emoji": "🌈"
   },
   {
    "id": "nightlife",
@@ -1831,6 +1863,125 @@
       "venus-mykonos"
      ]
     }
+   ],
+   "emoji": "🪩"
+  },
+  {
+   "id": "genres",
+   "title": "Genres",
+   "order": 3,
+   "emoji": "🎼",
+   "items": [
+    {
+     "id": "jazz",
+     "name": "Jazz",
+     "emoji": "🎷",
+     "subtitle": "Swing to spiritual, any hour",
+     "stationIDs": [
+      "jazz24",
+      "fip-jazz",
+      "wwoz",
+      "france-musique-la-jazz",
+      "radio-swiss-jazz",
+      "dr-p8-jazz",
+      "jazz-sakura"
+     ]
+    },
+    {
+     "id": "soul-funk",
+     "name": "Soul & Funk",
+     "emoji": "🕺",
+     "subtitle": "Grooves from old 45s to now",
+     "stationIDs": [
+      "fip-groove",
+      "wfmu-give-the-drummer-radio",
+      "wfmu-rock-n-soul-radio",
+      "solar-radio",
+      "le-mellotron",
+      "jfsr-jazz-funk-soul-radio",
+      "nova-soul"
+     ]
+    },
+    {
+     "id": "electronic",
+     "name": "Electronic",
+     "emoji": "🎛️",
+     "subtitle": "Club sounds, chosen by DJs",
+     "stationIDs": [
+      "fip-electro",
+      "nts-4-to-the-floor",
+      "rinse-fm",
+      "bassdrive",
+      "intergalactic-fm-disco-fetish",
+      "radio-quantica",
+      "kiosk-radio",
+      "netil-radio"
+     ]
+    },
+    {
+     "id": "world",
+     "name": "World",
+     "emoji": "🌍",
+     "subtitle": "Music from every corner",
+     "stationIDs": [
+      "fip-monde-fip-world",
+      "radio-alhara",
+      "france-musique-ocora-musiques-du-monde",
+      "radio-paradise-global-mix",
+      "radio-batuta-mpb",
+      "worldwide-fm",
+      "oroko-radio",
+      "fip-reggae"
+     ]
+    },
+    {
+     "id": "classical",
+     "name": "Classical",
+     "emoji": "🎻",
+     "subtitle": "From Baroque to living composers",
+     "stationIDs": [
+      "bbc-radio-3",
+      "radio-swiss-classic",
+      "france-musique-la-baroque",
+      "france-musique-la-contemporaine",
+      "venice-classic-radio",
+      "nrk-klassisk",
+      "nts-sheet-music",
+      "radio-batuta-classicos"
+     ]
+    },
+    {
+     "id": "ambient",
+     "name": "Ambient",
+     "emoji": "🌫️",
+     "subtitle": "Slow, wide and wordless",
+     "stationIDs": [
+      "ambient-sleeping-pill",
+      "nts-slow-focus",
+      "nts-field-recordings",
+      "new-sounds",
+      "ambient-modern",
+      "cafe-del-mar-calm",
+      "ambiland-spatial",
+      "isekoi-radio-non-stop-ambient"
+     ]
+    },
+    {
+     "id": "chill-lounge",
+     "name": "Chill & Lounge",
+     "emoji": "🌴",
+     "subtitle": "Smooth, steady, no talk",
+     "stationIDs": [
+      "chilltrax",
+      "radio-paradise-mellow-mix",
+      "cafe-del-mar-radio",
+      "lounge-radio-com",
+      "pure-lounge-radio",
+      "deep-radio",
+      "delicious-beach",
+      "radio-meuh"
+     ]
+    }
    ]
   }
  ],
@@ -1848,7 +1999,7 @@
     "status": "ok",
     "consecutiveFailures": 0,
     "logo": "ok",
-    "checkedAt": "2026-12-01T18:46:53Z",
+    "checkedAt": "2026-12-01T19:08:50Z",
     "nightly": false
    }
   },
@@ -1865,7 +2016,7 @@
     "status": "ok",
     "consecutiveFailures": 0,
     "logo": "ok",
-    "checkedAt": "2026-12-01T18:46:53Z",
+    "checkedAt": "2026-12-01T19:08:50Z",
     "nightly": false
    }
   },
@@ -1882,7 +2033,7 @@
     "status": "ok",
     "consecutiveFailures": 0,
     "logo": "ok",
-    "checkedAt": "2026-12-01T18:46:53Z",
+    "checkedAt": "2026-12-01T19:08:50Z",
     "nightly": false
    }
   },
@@ -1900,7 +2051,7 @@
     "status": "ok",
     "consecutiveFailures": 0,
     "logo": "generated",
-    "checkedAt": "2026-12-01T18:46:53Z",
+    "checkedAt": "2026-12-01T19:08:50Z",
     "nightly": false
    }
   },
@@ -1917,7 +2068,7 @@
     "status": "ok",
     "consecutiveFailures": 0,
     "logo": "ok",
-    "checkedAt": "2026-12-01T18:46:53Z",
+    "checkedAt": "2026-12-01T19:08:50Z",
     "nightly": false
    }
   },
@@ -1934,7 +2085,7 @@
     "status": "ok",
     "consecutiveFailures": 0,
     "logo": "ok",
-    "checkedAt": "2026-12-01T18:46:53Z",
+    "checkedAt": "2026-12-01T19:08:50Z",
     "nightly": false
    }
   },
@@ -1951,7 +2102,7 @@
     "status": "ok",
     "consecutiveFailures": 0,
     "logo": "ok",
-    "checkedAt": "2026-12-01T18:46:53Z",
+    "checkedAt": "2026-12-01T19:08:50Z",
     "nightly": false
    }
   },
@@ -1968,7 +2119,7 @@
     "status": "ok",
     "consecutiveFailures": 0,
     "logo": "ok",
-    "checkedAt": "2026-12-01T18:46:53Z",
+    "checkedAt": "2026-12-01T19:08:50Z",
     "nightly": false
    }
   },
@@ -1985,7 +2136,7 @@
     "status": "ok",
     "consecutiveFailures": 0,
     "logo": "ok",
-    "checkedAt": "2026-12-01T18:46:53Z",
+    "checkedAt": "2026-12-01T19:08:50Z",
     "nightly": false
    }
   },
@@ -2002,7 +2153,7 @@
     "status": "ok",
     "consecutiveFailures": 0,
     "logo": "ok",
-    "checkedAt": "2026-12-01T18:46:53Z",
+    "checkedAt": "2026-12-01T19:08:50Z",
     "nightly": false
    }
   },
@@ -2019,7 +2170,7 @@
     "status": "ok",
     "consecutiveFailures": 0,
     "logo": "ok",
-    "checkedAt": "2026-12-01T18:46:53Z",
+    "checkedAt": "2026-12-01T19:08:50Z",
     "nightly": false
    }
   },
@@ -2037,9 +2188,188 @@
     "status": "ok",
     "consecutiveFailures": 0,
     "logo": "generated",
-    "checkedAt": "2026-12-01T18:46:53Z",
+    "checkedAt": "2026-12-01T19:08:50Z",
     "nightly": false
    }
+  },
+  {
+   "id": "wfmu-give-the-drummer-radio",
+   "name": "WFMU: Give the Drummer Radio",
+   "country": "US",
+   "genre": "Funk & breaks",
+   "streamURL": "https://stream0.wfmu.org/drummer",
+   "logoURL": "https://kaansibay.github.io/radio-catalogue/logos/wfmu-give-the-drummer-radio.png?v=92ad23ddf10f",
+   "note": null,
+   "curatorNote": "Funk and breaks from WFMU",
+   "health": {
+    "status": "ok",
+    "consecutiveFailures": 0,
+    "logo": "broken",
+    "checkedAt": "2026-12-01T19:08:50Z",
+    "nightly": false
+   }
+  },
+  {
+   "id": "wfmu-rock-n-soul-radio",
+   "name": "WFMU: Rock'n'Soul Radio",
+   "country": "US",
+   "genre": "Soul & R&B",
+   "streamURL": "https://stream0.wfmu.org/rocknsoul",
+   "logoURL": "https://kaansibay.github.io/radio-catalogue/logos/wfmu-rock-n-soul-radio.png?v=92ad23ddf10f",
+   "note": null,
+   "curatorNote": "Soul, R&B and rock'n'roll gems",
+   "health": {
+    "status": "ok",
+    "consecutiveFailures": 0,
+    "logo": "broken",
+    "checkedAt": "2026-12-01T19:08:50Z",
+    "nightly": false
+   }
+  },
+  {
+   "id": "jfsr-jazz-funk-soul-radio",
+   "name": "JFSR: Jazz Funk Soul Radio",
+   "country": "UK",
+   "genre": "Jazz-funk / Soul",
+   "streamURL": "https://s2.radio.co/s22ae5a8a6/listen",
+   "logoURL": null,
+   "note": null,
+   "logoStyle": "generated",
+   "curatorNote": "Jazz-funk and soul at 320k",
+   "health": {
+    "status": "ok",
+    "consecutiveFailures": 0,
+    "logo": "generated",
+    "checkedAt": "2026-12-01T19:08:50Z",
+    "nightly": false
+   }
+  },
+  {
+   "id": "nova-soul",
+   "name": "Nova Soul",
+   "country": "FR",
+   "genre": "Soul",
+   "streamURL": "https://nova-soul.ice.infomaniak.ch/nova-soul-128.mp3",
+   "logoURL": "https://kaansibay.github.io/radio-catalogue/logos/nova-soul.png?v=acd473076539",
+   "note": null,
+   "curatorNote": "Radio Nova's soul channel",
+   "health": {
+    "status": "ok",
+    "consecutiveFailures": 0,
+    "logo": "broken",
+    "checkedAt": "2026-12-01T19:08:50Z",
+    "nightly": false
+   }
+  },
+  {
+   "id": "kiosk-radio",
+   "name": "Kiosk Radio",
+   "country": "BE",
+   "genre": "Freeform",
+   "streamURL": "https://kioskradiobxl.out.airtime.pro/kioskradiobxl_b",
+   "logoURL": "https://kaansibay.github.io/radio-catalogue/logos/kiosk-radio.png?v=d114d01299f5",
+   "note": null,
+   "curatorNote": "DJs live from a Brussels kiosk",
+   "health": {
+    "status": "ok",
+    "consecutiveFailures": 0,
+    "logo": "broken",
+    "checkedAt": "2026-12-01T19:08:50Z",
+    "nightly": false
+   }
+  },
+  {
+   "id": "oroko-radio",
+   "name": "Oroko Radio",
+   "country": "GH",
+   "genre": "Global",
+   "streamURL": "https://oroko-radio.radiocult.fm/stream",
+   "logoURL": null,
+   "note": null,
+   "logoStyle": "generated",
+   "curatorNote": "Accra's independent radio",
+   "health": {
+    "status": "ok",
+    "consecutiveFailures": 0,
+    "logo": "generated",
+    "checkedAt": "2026-12-01T19:08:50Z",
+    "nightly": false
+   }
+  },
+  {
+   "id": "pure-lounge-radio",
+   "name": "Pure Lounge Radio",
+   "country": "NL",
+   "genre": "Lounge",
+   "streamURL": "https://mscp4.live-streams.nl:8142/lounge.mp3",
+   "logoURL": "https://kaansibay.github.io/radio-catalogue/logos/pure-lounge-radio.png?v=67aa8f115d06",
+   "note": null,
+   "curatorNote": "Lounge in full 320k sound",
+   "health": {
+    "status": "ok",
+    "consecutiveFailures": 0,
+    "logo": "broken",
+    "checkedAt": "2026-12-01T19:08:50Z",
+    "nightly": false
+   }
+  },
+  {
+   "id": "deep-radio",
+   "name": "Deep Radio",
+   "country": "NL",
+   "genre": "Deep house / Downtempo",
+   "streamURL": "https://stream.deep.radio/hd",
+   "logoURL": "https://kaansibay.github.io/radio-catalogue/logos/deep-radio.png?v=3c8d9aa522e2",
+   "note": null,
+   "curatorNote": "Deep house for late hours",
+   "health": {
+    "status": "ok",
+    "consecutiveFailures": 0,
+    "logo": "broken",
+    "checkedAt": "2026-12-01T19:08:50Z",
+    "nightly": false
+   }
+  },
+  {
+   "id": "radio-raheem",
+   "name": "Radio Raheem",
+   "country": "IT",
+   "genre": "Freeform",
+   "streamURL": "https://radioraheem.out.airtime.pro/radioraheem_a",
+   "logoURL": "https://kaansibay.github.io/radio-catalogue/logos/radio-raheem.png?v=fb7e56733940",
+   "note": null,
+   "curatorNote": "Milan crate diggers, live",
+   "health": {
+    "status": "ok",
+    "consecutiveFailures": 0,
+    "logo": "broken",
+    "checkedAt": "2026-12-01T19:08:50Z",
+    "nightly": false
+   }
+  },
+  {
+   "id": "radio-80000",
+   "name": "Radio 80000",
+   "country": "DE",
+   "genre": "Freeform",
+   "streamURL": "https://radio80k.out.airtime.pro/radio80k_a",
+   "logoURL": "https://kaansibay.github.io/radio-catalogue/logos/radio-80000.png?v=9cce7ccfaaa4",
+   "note": null,
+   "curatorNote": "Munich's freeform community",
+   "health": {
+    "status": "ok",
+    "consecutiveFailures": 0,
+    "logo": "broken",
+    "checkedAt": "2026-12-01T19:08:50Z",
+    "nightly": false
+   }
+  }
+ ],
+ "featured": [
+  {
+   "stationID": "wfmu",
+   "startsOn": "2026-12-01",
+   "note": "The longest-running freeform station in America, run by its listeners since 1958. Every DJ plays only what they love, from 1930s blues to noise."
   }
  ]
 }
