@@ -1,7 +1,7 @@
 {
  "schemaVersion": 1,
- "version": "2026-12-01T19:08:50Z",
- "generatedAt": "2026-12-01T19:08:50Z",
+ "version": "2026-12-01T19:19:42Z",
+ "generatedAt": "2026-12-01T19:19:42Z",
  "stations": [
   {
    "id": "kexp",
@@ -11,11 +11,17 @@
    "streamURL": "https://kexp.streamguys1.com/kexp160.aac",
    "logoURL": "https://kaansibay.github.io/radio-catalogue/logos/kexp.png?v=cddc472614d5",
    "note": null,
+   "founded": "1972",
+   "city": "Seattle",
+   "network": "Friends of KEXP, affiliate of the University of Washington",
+   "frequency": "90.3 FM",
+   "website": "https://www.kexp.org/",
+   "about": "A non-commercial Seattle station where the DJs choose every song themselves. Most of it is indie and alternative rock, with mix shows that reach into many other styles.",
    "health": {
     "status": "ok",
     "consecutiveFailures": 0,
     "logo": "ok",
-    "checkedAt": "2026-12-01T19:08:50Z",
+    "checkedAt": "2026-12-01T19:19:42Z",
     "nightly": false
    }
   },
@@ -27,11 +33,15 @@
    "streamURL": "https://stream.radioparadise.com/aac-320",
    "logoURL": "https://kaansibay.github.io/radio-catalogue/logos/radio-paradise.png?v=f0bf853d1c34",
    "note": null,
+   "network": "Radio Paradise Inc.",
+   "frequency": "online",
+   "website": "https://radioparadise.com/",
+   "about": "A non-commercial, listener-supported internet station. The Main Mix moves between rock, electronic, world music and more in one long flow.",
    "health": {
     "status": "ok",
     "consecutiveFailures": 0,
     "logo": "ok",
-    "checkedAt": "2026-12-01T19:08:50Z",
+    "checkedAt": "2026-12-01T19:19:42Z",
     "nightly": false
    }
   },
@@ -43,11 +53,14 @@
    "streamURL": "https://streamssl.chilltrax.com/stream",
    "logoURL": "https://kaansibay.github.io/radio-catalogue/logos/chilltrax.png?v=4cb0a66c68d0",
    "note": "Old Shoutcast, http only (ATS domain exception)",
+   "city": "Florida",
+   "website": "https://www.chilltrax.com/",
+   "about": "One long, smooth stream of chillout, downtempo and lounge music. There is almost no talk, and every track shows its artist and title.",
    "health": {
     "status": "ok",
     "consecutiveFailures": 0,
     "logo": "ok",
-    "checkedAt": "2026-12-01T19:08:50Z",
+    "checkedAt": "2026-12-01T19:19:42Z",
     "nightly": false
    }
   },
@@ -59,11 +72,14 @@
    "streamURL": "https://topradio.uno:8018/live",
    "logoURL": "https://kaansibay.github.io/radio-catalogue/logos/radio-flow.png?v=cab4ffd14804",
    "note": "No now-playing titles",
+   "city": "Santander, Cantabria",
+   "website": "https://www.radioflow.es/",
+   "about": "A small local station from Cantabria that plays rap and hip-hop all day, on FM and online. It is one of the few Spanish stations that stays with rap full time.",
    "health": {
     "status": "ok",
     "consecutiveFailures": 0,
     "logo": "ok",
-    "checkedAt": "2026-12-01T19:08:50Z",
+    "checkedAt": "2026-12-01T19:19:42Z",
     "nightly": false
    }
   },
@@ -75,11 +91,16 @@
    "streamURL": "https://stream.radiofrance.fr/fip/fip.m3u8",
    "logoURL": "https://kaansibay.github.io/radio-catalogue/logos/fip.png?v=ef1ef7d70929",
    "note": "HLS",
+   "founded": "1971",
+   "city": "Paris",
+   "network": "Radio France",
+   "website": "https://www.radiofrance.fr/fip",
+   "about": "France's public music station, part of Radio France since 1971. Its mixes move freely between jazz, rock, world music and more.",
    "health": {
     "status": "ok",
     "consecutiveFailures": 0,
     "logo": "ok",
-    "checkedAt": "2026-12-01T19:08:50Z",
+    "checkedAt": "2026-12-01T19:19:42Z",
     "nightly": false
    }
   },
@@ -91,11 +112,16 @@
    "streamURL": "https://novazz.ice.infomaniak.ch/novazz-128.mp3",
    "logoURL": "https://kaansibay.github.io/radio-catalogue/logos/radio-nova.png?v=85093d42c3ad",
    "note": null,
+   "founded": "1981",
+   "city": "Paris",
+   "network": "Nova Press",
+   "website": "https://www.nova.fr/",
+   "about": "A Paris station started in 1981 by Jean-François Bizot. It plays artists you rarely hear on mainstream radio, from electro and reggae to jazz, hip-hop and world music.",
    "health": {
     "status": "ok",
     "consecutiveFailures": 0,
     "logo": "ok",
-    "checkedAt": "2026-12-01T19:08:50Z",
+    "checkedAt": "2026-12-01T19:19:42Z",
     "nightly": false
    }
   },
@@ -107,11 +133,14 @@
    "streamURL": "https://playerservices.streamtheworld.com/api/livestream-redirect/NOVABRASIL_SPAAC.aac",
    "logoURL": "https://kaansibay.github.io/radio-catalogue/logos/nova-brasil-fm.png?v=a668d3a4839e",
    "note": null,
+   "city": "São Paulo",
+   "website": "https://novabrasilfm.com.br/",
+   "about": "A Brazilian station built around MPB, the country's own popular music. Expect classic and new Brazilian songwriters through the day.",
    "health": {
     "status": "ok",
     "consecutiveFailures": 0,
     "logo": "ok",
-    "checkedAt": "2026-12-01T19:08:50Z",
+    "checkedAt": "2026-12-01T19:19:42Z",
     "nightly": false
    }
   },
@@ -123,11 +152,16 @@
    "streamURL": "https://noasrv.caster.fm:10182/stream",
    "logoURL": "https://kaansibay.github.io/radio-catalogue/logos/ibero-90-9.png?v=ef858da6d916",
    "note": null,
+   "city": "Mexico City",
+   "network": "Universidad Iberoamericana",
+   "frequency": "90.9 FM",
+   "website": "https://ibero909.fm/",
+   "about": "The college station of the Universidad Iberoamericana in Mexico City. It mixes alternative rock and other genres in Spanish and English, with some talk programmes.",
    "health": {
     "status": "ok",
     "consecutiveFailures": 0,
     "logo": "ok",
-    "checkedAt": "2026-12-01T19:08:50Z",
+    "checkedAt": "2026-12-01T19:19:42Z",
     "nightly": false
    }
   },
@@ -140,11 +174,16 @@
    "logoURL": "https://kaansibay.github.io/radio-catalogue/logos/bbc-radio-6-music.png?v=b47e46b7932a",
    "note": null,
    "curatorNote": "BBC's alternative music station",
+   "founded": "2002",
+   "network": "BBC",
+   "frequency": "Digital radio (DAB) and online",
+   "website": "https://www.bbc.co.uk/6music",
+   "about": "The BBC's digital station for alternative music, from new bands to old favourites. Launched in 2002, it was the BBC's first new national music station in 32 years.",
    "health": {
     "status": "ok",
     "consecutiveFailures": 0,
     "logo": "broken",
-    "checkedAt": "2026-12-01T19:08:50Z",
+    "checkedAt": "2026-12-01T19:19:42Z",
     "nightly": false
    }
   },
@@ -157,11 +196,15 @@
    "logoURL": "https://kaansibay.github.io/radio-catalogue/logos/bbc-radio-3.png?v=139757f5dc9b",
    "note": null,
    "curatorNote": "Concerts and new music, live",
+   "founded": "1967",
+   "network": "BBC",
+   "website": "https://www.bbc.co.uk/radio3",
+   "about": "The BBC's national station for classical music and opera, with jazz, world music and the arts too. Every summer it broadcasts the BBC Proms concerts live and in full.",
    "health": {
     "status": "ok",
     "consecutiveFailures": 0,
     "logo": "broken",
-    "checkedAt": "2026-12-01T19:08:50Z",
+    "checkedAt": "2026-12-01T19:19:42Z",
     "nightly": false
    }
   },
@@ -174,11 +217,17 @@
    "logoURL": "https://kaansibay.github.io/radio-catalogue/logos/nts-1.png?v=e42e3cb57659",
    "note": null,
    "curatorNote": "London's freeform DJ radio",
+   "founded": "2011",
+   "city": "London",
+   "network": "NTS Live Ltd",
+   "frequency": "online",
+   "website": "https://www.nts.live",
+   "about": "NTS's main live channel, started in 2011 in Hackney, London by Femi Adeyemi. Hundreds of resident DJs play music you rarely hear elsewhere, in every genre.",
    "health": {
     "status": "ok",
     "consecutiveFailures": 0,
     "logo": "broken",
-    "checkedAt": "2026-12-01T19:08:50Z",
+    "checkedAt": "2026-12-01T19:19:42Z",
     "nightly": false
    }
   },
@@ -191,11 +240,17 @@
    "logoURL": "https://kaansibay.github.io/radio-catalogue/logos/nts-2.png?v=e42e3cb57659",
    "note": null,
    "curatorNote": "NTS's second live channel",
+   "founded": "2011",
+   "city": "London",
+   "network": "NTS Live Ltd",
+   "frequency": "online",
+   "website": "https://www.nts.live",
+   "about": "NTS's second live channel, with its own schedule of resident DJs. It is often the more experimental of the two.",
    "health": {
     "status": "ok",
     "consecutiveFailures": 0,
     "logo": "broken",
-    "checkedAt": "2026-12-01T19:08:50Z",
+    "checkedAt": "2026-12-01T19:19:42Z",
     "nightly": false
    }
   },
@@ -208,11 +263,15 @@
    "logoURL": "https://kaansibay.github.io/radio-catalogue/logos/noods-radio.png?v=c0625ee3a443",
    "note": null,
    "curatorNote": "Bristol's DIY selector radio",
+   "network": "Noods Radio LTD",
+   "frequency": "online",
+   "website": "https://noodsradio.com/",
+   "about": "An independent UK radio station with live DJ shows. The music changes from show to show.",
    "health": {
     "status": "ok",
     "consecutiveFailures": 0,
     "logo": "broken",
-    "checkedAt": "2026-12-01T19:08:50Z",
+    "checkedAt": "2026-12-01T19:19:42Z",
     "nightly": false
    }
   },
@@ -225,11 +284,15 @@
    "logoURL": "https://kaansibay.github.io/radio-catalogue/logos/netil-radio.png?v=f3c49769e37c",
    "note": null,
    "curatorNote": "Hackney DJs, all genres",
+   "city": "London",
+   "frequency": "online",
+   "website": "https://netilradio.com/",
+   "about": "An independent radio from Hackney, London. Local DJs play ambient, disco, electronic, hip-hop and much more.",
    "health": {
     "status": "ok",
     "consecutiveFailures": 0,
     "logo": "broken",
-    "checkedAt": "2026-12-01T19:08:50Z",
+    "checkedAt": "2026-12-01T19:19:42Z",
     "nightly": false
    }
   },
@@ -242,11 +305,15 @@
    "logoURL": "https://kaansibay.github.io/radio-catalogue/logos/dandelion-radio.png?v=c31c41d054ae",
    "note": null,
    "curatorNote": "In the spirit of John Peel",
+   "founded": "2006",
+   "frequency": "online",
+   "website": "http://www.dandelionradio.com/",
+   "about": "An internet radio founded in 2006 to carry on the legacy of BBC Radio 1 DJ John Peel. In 2006 it also took over his famous Festive Fifty chart.",
    "health": {
     "status": "ok",
     "consecutiveFailures": 0,
     "logo": "broken",
-    "checkedAt": "2026-12-01T19:08:50Z",
+    "checkedAt": "2026-12-01T19:19:42Z",
     "nightly": false
    }
   },
@@ -259,11 +326,16 @@
    "logoURL": "https://kaansibay.github.io/radio-catalogue/logos/solar-radio.png?v=af19aafdba9f",
    "note": null,
    "curatorNote": "London's soul station",
+   "founded": "1984",
+   "city": "London",
+   "frequency": "Digital radio (DAB) and online",
+   "website": "https://solarradio.com/",
+   "about": "A London soul station that began as a pirate in October 1984, started by DJ Tony Monson. Today it plays soul on DAB and online.",
    "health": {
     "status": "ok",
     "consecutiveFailures": 0,
     "logo": "broken",
-    "checkedAt": "2026-12-01T19:08:50Z",
+    "checkedAt": "2026-12-01T19:19:42Z",
     "nightly": false
    }
   },
@@ -276,12 +348,17 @@
    "logoURL": "https://kaansibay.github.io/radio-catalogue/logos/wfmu.png?v=92ad23ddf10f",
    "note": null,
    "curatorNote": "Freeform radio since 1958",
-   "city": "Jersey City",
+   "city": "Jersey City, New Jersey",
+   "founded": "1958",
+   "network": "Auricle Communications",
+   "frequency": "91.1 FM",
+   "website": "https://wfmu.org",
+   "about": "A listener-supported, independent community station from New Jersey with a free-form format. Each DJ chooses what to play, so any style can turn up.",
    "health": {
     "status": "ok",
     "consecutiveFailures": 0,
     "logo": "broken",
-    "checkedAt": "2026-12-01T19:08:50Z",
+    "checkedAt": "2026-12-01T19:19:42Z",
     "nightly": false
    }
   },
@@ -294,11 +371,17 @@
    "logoURL": "https://kaansibay.github.io/radio-catalogue/logos/dublab.png?v=3d3dab84ee6b",
    "note": null,
    "curatorNote": "LA's DJ collective since 1999",
+   "founded": "1999",
+   "city": "Los Angeles",
+   "network": "dublab (non-profit)",
+   "frequency": "Online; also on KLDB-LP 99.1 FM in Los Angeles",
+   "website": "https://www.dublab.com",
+   "about": "A non-profit internet radio from Los Angeles, founded in 1999 by students from a college radio station. Its name mixes \"dubbing\" and \"laboratory\": a place to experiment with music.",
    "health": {
     "status": "ok",
     "consecutiveFailures": 0,
     "logo": "broken",
-    "checkedAt": "2026-12-01T19:08:50Z",
+    "checkedAt": "2026-12-01T19:19:42Z",
     "nightly": false
    }
   },
@@ -311,11 +394,16 @@
    "logoURL": "https://kaansibay.github.io/radio-catalogue/logos/the-lot-radio.png?v=319ca69eb38a",
    "note": null,
    "curatorNote": "DJs live from a NYC lot",
+   "city": "Brooklyn, New York",
+   "network": "The Lot Radio Inc.",
+   "frequency": "online",
+   "website": "https://www.thelotradio.com/",
+   "about": "An online station that broadcasts from a shipping container in Williamsburg, Brooklyn. Live DJ sets, mostly electronic music, disco and soul, with guests like Four Tet and Floating Points.",
    "health": {
     "status": "ok",
     "consecutiveFailures": 0,
     "logo": "broken",
-    "checkedAt": "2026-12-01T19:08:50Z",
+    "checkedAt": "2026-12-01T19:19:42Z",
     "nightly": false
    }
   },
@@ -328,11 +416,17 @@
    "logoURL": "https://kaansibay.github.io/radio-catalogue/logos/kalx.png?v=5fdeaf935792",
    "note": null,
    "curatorNote": "Berkeley's volunteer DJs",
+   "founded": "1962",
+   "city": "Berkeley, California",
+   "network": "University of California, Berkeley",
+   "frequency": "90.7 FM",
+   "website": "https://kalx.berkeley.edu",
+   "about": "The community and student radio of UC Berkeley. Nearly 300 volunteers, students and locals, run it and choose the music.",
    "health": {
     "status": "ok",
     "consecutiveFailures": 0,
     "logo": "broken",
-    "checkedAt": "2026-12-01T19:08:50Z",
+    "checkedAt": "2026-12-01T19:19:42Z",
     "nightly": false
    }
   },
@@ -345,11 +439,17 @@
    "logoURL": "https://kaansibay.github.io/radio-catalogue/logos/wwoz.png?v=2bff6881c62c",
    "note": null,
    "curatorNote": "New Orleans jazz and roots",
+   "founded": "1980",
+   "city": "New Orleans",
+   "network": "New Orleans Jazz & Heritage Foundation",
+   "frequency": "90.7 FM",
+   "website": "https://www.wwoz.org",
+   "about": "New Orleans' community radio, owned by the New Orleans Jazz & Heritage Foundation. It plays the music of the city and of Louisiana: jazz, blues, local and world music.",
    "health": {
     "status": "ok",
     "consecutiveFailures": 0,
     "logo": "broken",
-    "checkedAt": "2026-12-01T19:08:50Z",
+    "checkedAt": "2026-12-01T19:19:42Z",
     "nightly": false
    }
   },
@@ -362,11 +462,16 @@
    "logoURL": "https://kaansibay.github.io/radio-catalogue/logos/jazz24.png?v=d3e89d729a49",
    "note": null,
    "curatorNote": "Jazz classics, 24 hours",
+   "city": "Tacoma, Washington",
+   "network": "Pacific Public Media",
+   "frequency": "online",
+   "website": "https://www.jazz24.org/",
+   "about": "A 24-hour jazz stream from Pacific Public Media, the non-profit behind public station KNKX. Classic and modern jazz, with track titles.",
    "health": {
     "status": "ok",
     "consecutiveFailures": 0,
     "logo": "broken",
-    "checkedAt": "2026-12-01T19:08:50Z",
+    "checkedAt": "2026-12-01T19:19:42Z",
     "nightly": false
    }
   },
@@ -379,11 +484,16 @@
    "logoURL": "https://kaansibay.github.io/radio-catalogue/logos/new-sounds.png?v=cf3a0e9b1d4c",
    "note": null,
    "curatorNote": "Genre-free listening from NYC",
+   "city": "New York",
+   "network": "New York Public Radio",
+   "frequency": "online",
+   "website": "https://www.newsounds.org/",
+   "about": "A 24-hour stream from New York Public Radio, owner of classical station WQXR. It plays new music that ignores genre lines: new classical, ambient, global and experimental.",
    "health": {
     "status": "ok",
     "consecutiveFailures": 0,
     "logo": "broken",
-    "checkedAt": "2026-12-01T19:08:50Z",
+    "checkedAt": "2026-12-01T19:19:42Z",
     "nightly": false
    }
   },
@@ -396,11 +506,15 @@
    "logoURL": "https://kaansibay.github.io/radio-catalogue/logos/radio-paradise-mellow-mix.png?v=a25aa2d23d99",
    "note": null,
    "curatorNote": "Radio Paradise, slow and soft",
+   "network": "Radio Paradise Inc.",
+   "frequency": "online",
+   "website": "https://radioparadise.com/",
+   "about": "The softest channel of Radio Paradise, a non-commercial, listener-supported station. Gentle songs in one long, slow flow.",
    "health": {
     "status": "ok",
     "consecutiveFailures": 0,
     "logo": "broken",
-    "checkedAt": "2026-12-01T19:08:50Z",
+    "checkedAt": "2026-12-01T19:19:42Z",
     "nightly": false
    }
   },
@@ -413,11 +527,15 @@
    "logoURL": "https://kaansibay.github.io/radio-catalogue/logos/radio-relativa.png?v=e51f2677e72c",
    "note": null,
    "curatorNote": "Madrid's eclectic selectors",
+   "city": "Madrid",
+   "frequency": "online",
+   "website": "https://radiorelativa.eu/",
+   "about": "An independent webradio from Madrid. Each show has its own theme and style.",
    "health": {
     "status": "ok",
     "consecutiveFailures": 0,
     "logo": "broken",
-    "checkedAt": "2026-12-01T19:08:50Z",
+    "checkedAt": "2026-12-01T19:19:42Z",
     "nightly": false
    }
   },
@@ -430,11 +548,15 @@
    "logoURL": "https://kaansibay.github.io/radio-catalogue/logos/gladys-palmera.png?v=380d43fa847f",
    "note": null,
    "curatorNote": "Madrid's Latin record vault",
+   "network": "Gladys Palmera S.L.",
+   "frequency": "online",
+   "website": "https://gladyspalmera.com/",
+   "about": "A Spanish webradio of Latin and world music, with track titles. It also runs a vintage channel of vinyl sessions.",
    "health": {
     "status": "ok",
     "consecutiveFailures": 0,
     "logo": "broken",
-    "checkedAt": "2026-12-01T19:08:50Z",
+    "checkedAt": "2026-12-01T19:19:42Z",
     "nightly": false
    }
   },
@@ -447,11 +569,15 @@
    "logoURL": "https://kaansibay.github.io/radio-catalogue/logos/fip-jazz.png?v=8344eb8ff5cd",
    "note": null,
    "curatorNote": "FIP's hand-picked jazz flow",
+   "network": "Radio France",
+   "frequency": "online",
+   "website": "https://www.fip.fr/jazz/webradio",
+   "about": "The jazz webradio of FIP, Radio France's music station. Jazz of many eras in one continuous stream.",
    "health": {
     "status": "ok",
     "consecutiveFailures": 0,
     "logo": "broken",
-    "checkedAt": "2026-12-01T19:08:50Z",
+    "checkedAt": "2026-12-01T19:19:42Z",
     "nightly": false
    }
   },
@@ -464,11 +590,15 @@
    "logoURL": "https://kaansibay.github.io/radio-catalogue/logos/fip-reggae.png?v=df1a57392e6f",
    "note": null,
    "curatorNote": "Roots to dub, no talk",
+   "network": "Radio France",
+   "frequency": "online",
+   "website": "https://www.fip.fr/reggae/webradio",
+   "about": "The reggae webradio of FIP, Radio France's music station. Reggae in one continuous stream.",
    "health": {
     "status": "ok",
     "consecutiveFailures": 0,
     "logo": "broken",
-    "checkedAt": "2026-12-01T19:08:50Z",
+    "checkedAt": "2026-12-01T19:19:42Z",
     "nightly": false
    }
   },
@@ -482,11 +612,15 @@
    "note": null,
    "logoStyle": "generated",
    "curatorNote": "France Musique's jazz channel",
+   "network": "Radio France",
+   "frequency": "online",
+   "website": "https://www.radiofrance.fr/francemusique",
+   "about": "The jazz webradio of France Musique, Radio France's station for classical music and jazz. Jazz in one continuous stream.",
    "health": {
     "status": "ok",
     "consecutiveFailures": 0,
     "logo": "generated",
-    "checkedAt": "2026-12-01T19:08:50Z",
+    "checkedAt": "2026-12-01T19:19:42Z",
     "nightly": false
    }
   },
@@ -500,11 +634,15 @@
    "note": null,
    "logoStyle": "generated",
    "curatorNote": "Living composers, nonstop",
+   "network": "Radio France",
+   "frequency": "online",
+   "website": "https://www.radiofrance.fr/francemusique",
+   "about": "The contemporary webradio of France Musique, Radio France's station for classical music and jazz. Music by composers of our time.",
    "health": {
     "status": "ok",
     "consecutiveFailures": 0,
     "logo": "generated",
-    "checkedAt": "2026-12-01T19:08:50Z",
+    "checkedAt": "2026-12-01T19:19:42Z",
     "nightly": false
    }
   },
@@ -517,11 +655,15 @@
    "logoURL": "https://kaansibay.github.io/radio-catalogue/logos/lyl-radio.png?v=223943adc6ab",
    "note": null,
    "curatorNote": "Lyon's free-spirited DJ radio",
+   "city": "Lyon",
+   "frequency": "online",
+   "website": "https://lyl.live/",
+   "about": "An independent radio from Lyon. Its shows cover a wide variety of music.",
    "health": {
     "status": "ok",
     "consecutiveFailures": 0,
     "logo": "broken",
-    "checkedAt": "2026-12-01T19:08:50Z",
+    "checkedAt": "2026-12-01T19:19:42Z",
     "nightly": false
    }
   },
@@ -534,11 +676,303 @@
    "logoURL": "https://kaansibay.github.io/radio-catalogue/logos/le-mellotron.png?v=dc6541446560",
    "note": null,
    "curatorNote": "Paris jazz-to-beats selectors",
+   "city": "Paris",
+   "frequency": "online",
+   "website": "https://www.lemellotron.com/",
+   "about": "An independent webradio from Paris with an open, eclectic taste. Track titles appear as they play.",
    "health": {
     "status": "ok",
     "consecutiveFailures": 0,
     "logo": "broken",
-    "checkedAt": "2026-12-01T19:08:50Z",
+    "checkedAt": "2026-12-01T19:19:42Z",
+    "nightly": false
+   }
+  },
+  {
+   "id": "mc2",
+   "name": "MC2",
+   "country": "IT",
+   "genre": "Lounge / Soul",
+   "streamURL": "https://stream.rcs.revma.com/fxp289cp81uvv",
+   "logoURL": null,
+   "note": null,
+   "logoStyle": "generated",
+   "curatorNote": "Milan's lounge and soul radio",
+   "city": "Milan",
+   "website": "https://www.rmc2.net",
+   "about": "Radio Monte Carlo 2, the lounge station of the Radio Monte Carlo group in Milan. Soul, lounge and chill music in one smooth flow, with track titles.",
+   "health": {
+    "status": "ok",
+    "consecutiveFailures": 0,
+    "logo": "generated",
+    "checkedAt": "2026-12-01T19:19:42Z",
+    "nightly": false
+   }
+  },
+  {
+   "id": "musica-jazz-radio",
+   "name": "Musica Jazz Radio",
+   "country": "IT",
+   "genre": "Jazz",
+   "streamURL": "https://ice16.fluidstream.net/mjr.mp3",
+   "logoURL": "https://kaansibay.github.io/radio-catalogue/logos/musica-jazz-radio.png?v=21d659eaa401",
+   "note": null,
+   "curatorNote": "Jazz from Italy's jazz magazine",
+   "network": "Musica Jazz",
+   "frequency": "online",
+   "website": "https://www.musicajazz.it/radio/",
+   "about": "The radio of Musica Jazz, the Italian jazz magazine founded in 1945 and one of the oldest in the world. Jazz chosen by people who write about it.",
+   "health": {
+    "status": "ok",
+    "consecutiveFailures": 0,
+    "logo": "broken",
+    "checkedAt": "2026-12-01T19:19:42Z",
+    "nightly": false
+   }
+  },
+  {
+   "id": "lifegate-sound",
+   "name": "LifeGate Sound",
+   "country": "IT",
+   "genre": "Chill / Lounge",
+   "streamURL": "https://stream2.xdevel.com/audio0s975809-423/stream/icecast.audio",
+   "logoURL": null,
+   "note": null,
+   "logoStyle": "generated",
+   "curatorNote": "Calm Milan sounds, no chatter",
+   "city": "Lombardy",
+   "network": "LifeGate",
+   "frequency": "online",
+   "website": "https://www.lifegate.it/",
+   "about": "A music channel from LifeGate in Milan. Calm lounge and new age music, with no talk.",
+   "health": {
+    "status": "ok",
+    "consecutiveFailures": 0,
+    "logo": "generated",
+    "checkedAt": "2026-12-01T19:19:42Z",
+    "nightly": false
+   }
+  },
+  {
+   "id": "rai-radio-classica",
+   "name": "Rai Radio Classica",
+   "country": "IT",
+   "genre": "Classical",
+   "streamURL": "https://icestreaming.rai.it/5.mp3",
+   "logoURL": "https://kaansibay.github.io/radio-catalogue/logos/rai-radio-classica.png?v=f5e05e99c2c6",
+   "note": null,
+   "curatorNote": "Rai's all-classical channel",
+   "founded": "1959",
+   "network": "RAI",
+   "website": "https://www.raiplaysound.it/radio3classica",
+   "about": "Rai's classical channel, now called Rai Radio 3 Classica, which plays classical music without ads. Over the years it has also been called FD Auditorium and Rai Radio 5 Classica.",
+   "health": {
+    "status": "ok",
+    "consecutiveFailures": 0,
+    "logo": "broken",
+    "checkedAt": "2026-12-01T19:19:42Z",
+    "nightly": false
+   }
+  },
+  {
+   "id": "radio-cavolo",
+   "name": "Radio Cavolo",
+   "country": "IT",
+   "genre": "Eclectic",
+   "streamURL": "https://radiocavolo.org/stream",
+   "logoURL": "https://kaansibay.github.io/radio-catalogue/logos/radio-cavolo.png?v=a4b0966e2bc5",
+   "note": null,
+   "curatorNote": "Indie eclectic from Italy",
+   "frequency": "online",
+   "website": "https://www.radiocavolo.org/",
+   "about": "An independent Italian radio with an eclectic choice of music. It moves from electronic to pop and rock.",
+   "health": {
+    "status": "ok",
+    "consecutiveFailures": 0,
+    "logo": "broken",
+    "checkedAt": "2026-12-01T19:19:42Z",
+    "nightly": false
+   }
+  },
+  {
+   "id": "neu-radio",
+   "name": "NEU Radio",
+   "country": "IT",
+   "genre": "Indie / Eclectic",
+   "streamURL": "https://nr9.newradio.it/proxy/ebaruffa?mp=/stream",
+   "logoURL": null,
+   "note": null,
+   "logoStyle": "generated",
+   "curatorNote": "Italian indie, wide open",
+   "frequency": "online",
+   "website": "https://www.neuradio.it/",
+   "about": "An independent Italian webradio with a very wide taste. Indie, beats, jazz, ambient and more.",
+   "health": {
+    "status": "ok",
+    "consecutiveFailures": 0,
+    "logo": "generated",
+    "checkedAt": "2026-12-01T19:19:42Z",
+    "nightly": false
+   }
+  },
+  {
+   "id": "radio-mec-fm",
+   "name": "Rádio MEC FM",
+   "country": "BR",
+   "genre": "Classical",
+   "streamURL": "https://radiomecfm-stream.ebc.com.br/ebc/radiomecfm/MEC_FM-mp4a_277200_eng=20000.m3u8",
+   "logoURL": null,
+   "note": null,
+   "logoStyle": "generated",
+   "curatorNote": "Rio's public classical radio",
+   "city": "Rio de Janeiro",
+   "network": "Empresa Brasil de Comunicação (EBC)",
+   "website": "https://radios.ebc.com.br/",
+   "about": "The FM sister of Rádio MEC, Brazil's first radio station, run by the public broadcaster EBC. It focuses on classical music and jazz.",
+   "health": {
+    "status": "ok",
+    "consecutiveFailures": 0,
+    "logo": "generated",
+    "checkedAt": "2026-12-01T19:19:42Z",
+    "nightly": false
+   }
+  },
+  {
+   "id": "radio-inconfidencia-fm",
+   "name": "Rádio Inconfidência FM",
+   "country": "BR",
+   "genre": "MPB",
+   "streamURL": "https://ssl.zoeweb.net/proxy/inconfidencia?mp=/stream",
+   "logoURL": "https://kaansibay.github.io/radio-catalogue/logos/radio-inconfidencia-fm.png?v=fc1f7b746797",
+   "note": null,
+   "curatorNote": "Minas Gerais' MPB voice",
+   "city": "Belo Horizonte",
+   "network": "Empresa Mineira de Comunicação",
+   "frequency": "100.9 FM",
+   "website": "https://www.inconfidencia.com.br/",
+   "about": "The public radio of the state of Minas Gerais, broadcasting from Belo Horizonte. Its FM station plays Brazilian and foreign music.",
+   "health": {
+    "status": "ok",
+    "consecutiveFailures": 0,
+    "logo": "broken",
+    "checkedAt": "2026-12-01T19:19:42Z",
+    "nightly": false
+   }
+  },
+  {
+   "id": "radio-usp",
+   "name": "Rádio USP",
+   "country": "BR",
+   "genre": "MPB / Eclectic",
+   "streamURL": "https://flow.emm.usp.br:8008/radiousp-128.mp3",
+   "logoURL": null,
+   "note": null,
+   "logoStyle": "generated",
+   "curatorNote": "São Paulo university radio",
+   "founded": "1977",
+   "city": "São Paulo",
+   "network": "University of São Paulo",
+   "frequency": "93.7 FM",
+   "website": "https://jornal.usp.br/radio-usp/",
+   "about": "The radio of the University of São Paulo, on air since 1977. A non-commercial mix of MPB and other music.",
+   "health": {
+    "status": "ok",
+    "consecutiveFailures": 0,
+    "logo": "generated",
+    "checkedAt": "2026-12-01T19:19:42Z",
+    "nightly": false
+   }
+  },
+  {
+   "id": "horizonte-107-9",
+   "name": "Horizonte 107.9",
+   "country": "MX",
+   "genre": "Jazz",
+   "streamURL": "https://s2.mexside.net/8014/stream",
+   "logoURL": null,
+   "note": null,
+   "logoStyle": "generated",
+   "curatorNote": "Mexico City's jazz station",
+   "founded": "2000",
+   "city": "Mexico City",
+   "network": "Instituto Mexicano de la Radio (IMER)",
+   "frequency": "107.9 FM",
+   "website": "https://www.imer.mx/horizonte/",
+   "about": "Mexico City's jazz station, run by IMER, Mexico's public radio institute. It broadcasts on 107.9 FM from Ajusco, south of the city.",
+   "health": {
+    "status": "ok",
+    "consecutiveFailures": 0,
+    "logo": "generated",
+    "checkedAt": "2026-12-01T19:19:42Z",
+    "nightly": false
+   }
+  },
+  {
+   "id": "opus-94",
+   "name": "Opus 94",
+   "country": "MX",
+   "genre": "Classical",
+   "streamURL": "https://s2.mexside.net/8016/stream",
+   "logoURL": null,
+   "note": null,
+   "logoStyle": "generated",
+   "curatorNote": "Mexico's public classical FM",
+   "founded": "1986",
+   "city": "Mexico City",
+   "network": "Instituto Mexicano de la Radio (IMER)",
+   "frequency": "94.5 FM",
+   "website": "https://www.imer.mx/opus/",
+   "about": "Mexico City's public classical station, run by IMER. Classical music for the capital and online.",
+   "health": {
+    "status": "ok",
+    "consecutiveFailures": 0,
+    "logo": "generated",
+    "checkedAt": "2026-12-01T19:19:42Z",
+    "nightly": false
+   }
+  },
+  {
+   "id": "reactor-105-7",
+   "name": "Reactor 105.7",
+   "country": "MX",
+   "genre": "Alternative",
+   "streamURL": "https://s2.mexside.net/8002/stream",
+   "logoURL": null,
+   "note": null,
+   "logoStyle": "generated",
+   "curatorNote": "CDMX public alt-rock radio",
+   "founded": "1969",
+   "city": "Mexico City",
+   "network": "Instituto Mexicano de la Radio (IMER)",
+   "frequency": "105.7 FM",
+   "website": "https://www.imer.mx/reactor/",
+   "about": "IMER's station for alternative music in Mexico City. Alternative rock and hip-hop, in Spanish and English.",
+   "health": {
+    "status": "ok",
+    "consecutiveFailures": 0,
+    "logo": "generated",
+    "checkedAt": "2026-12-01T19:19:42Z",
+    "nightly": false
+   }
+  },
+  {
+   "id": "radio-raheem",
+   "name": "Radio Raheem",
+   "country": "IT",
+   "genre": "Freeform",
+   "streamURL": "https://radioraheem.out.airtime.pro/radioraheem_a",
+   "logoURL": "https://kaansibay.github.io/radio-catalogue/logos/radio-raheem.png?v=fb7e56733940",
+   "note": null,
+   "curatorNote": "Milan crate diggers, live",
+   "city": "Milan",
+   "frequency": "online",
+   "website": "https://www.radioraheem.it/",
+   "about": "An independent radio from Milan with DJs and record collectors. Balearic, downtempo, breakbeat and many other styles.",
+   "health": {
+    "status": "ok",
+    "consecutiveFailures": 0,
+    "logo": "broken",
+    "checkedAt": "2026-12-01T19:19:42Z",
     "nightly": false
    }
   }
@@ -556,11 +990,15 @@
     "drive"
    ],
    "curatorNote": "Hand-built rock flow, no ads",
+   "network": "Radio Paradise Inc.",
+   "frequency": "online",
+   "website": "https://radioparadise.com/",
+   "about": "The rock channel of Radio Paradise, a non-commercial, listener-supported station. Classic and new rock follow each other in one long flow.",
    "health": {
     "status": "ok",
     "consecutiveFailures": 0,
     "logo": "ok",
-    "checkedAt": "2026-12-01T19:08:50Z",
+    "checkedAt": "2026-12-01T19:19:42Z",
     "nightly": false
    }
   },
@@ -576,11 +1014,15 @@
     "drive"
    ],
    "curatorNote": "Stones to new indie, no host",
+   "network": "Radio France",
+   "frequency": "online",
+   "website": "https://www.fip.fr/rock/webradio",
+   "about": "The rock webradio of FIP, Radio France's music station. Rock from many decades in one continuous stream.",
    "health": {
     "status": "ok",
     "consecutiveFailures": 0,
     "logo": "ok",
-    "checkedAt": "2026-12-01T19:08:50Z",
+    "checkedAt": "2026-12-01T19:19:42Z",
     "nightly": false
    }
   },
@@ -596,11 +1038,15 @@
     "drive"
    ],
    "curatorNote": "Funk, soul and Afro-grooves",
+   "network": "Radio France",
+   "frequency": "online",
+   "website": "https://www.radiofrance.fr/fip",
+   "about": "The groove webradio of FIP, Radio France's music station. Funk, soul and related sounds in one continuous stream.",
    "health": {
     "status": "ok",
     "consecutiveFailures": 0,
     "logo": "ok",
-    "checkedAt": "2026-12-01T19:08:50Z",
+    "checkedAt": "2026-12-01T19:19:42Z",
     "nightly": false
    }
   },
@@ -616,11 +1062,16 @@
     "drive"
    ],
    "curatorNote": "Indie, soul, world, no hosts",
+   "city": "Santa Monica, California",
+   "network": "Santa Monica College",
+   "frequency": "online",
+   "website": "https://www.kcrw.com/music/shows/eclectic24",
+   "about": "A music web channel from KCRW, the public station of Santa Monica College in California. As its name says, it is eclectic, 24 hours a day.",
    "health": {
     "status": "ok",
     "consecutiveFailures": 0,
     "logo": "ok",
-    "checkedAt": "2026-12-01T19:08:50Z",
+    "checkedAt": "2026-12-01T19:19:42Z",
     "nightly": false
    }
   },
@@ -636,11 +1087,16 @@
     "drive"
    ],
    "curatorNote": "Alternative with Aussie hosts",
+   "founded": "2002",
+   "network": "Australian Broadcasting Corporation",
+   "frequency": "Digital radio (DAB+) and online",
+   "website": "https://www.abc.net.au/doublej/",
+   "about": "The grown-up sister of Australia's Triple J, run by the public broadcaster ABC. It plays a careful mix of new and older alternative music, with gems from Triple J's archive.",
    "health": {
     "status": "ok",
     "consecutiveFailures": 0,
     "logo": "ok",
-    "checkedAt": "2026-12-01T19:08:50Z",
+    "checkedAt": "2026-12-01T19:19:42Z",
     "nightly": false
    }
   },
@@ -656,11 +1112,14 @@
     "drive"
    ],
    "curatorNote": "Synthwave for night driving",
+   "frequency": "online",
+   "website": "https://nightride.fm/",
+   "about": "An internet station for synthwave and retrowave, the music of neon nights and 80s films. It is made for driving after dark.",
    "health": {
     "status": "ok",
     "consecutiveFailures": 0,
     "logo": "ok",
-    "checkedAt": "2026-12-01T19:08:50Z",
+    "checkedAt": "2026-12-01T19:19:42Z",
     "nightly": false
    }
   },
@@ -677,11 +1136,16 @@
     "drive"
    ],
    "curatorNote": "60s and 70s psych, folk, soul",
+   "city": "London",
+   "network": "NTS Live Ltd",
+   "frequency": "online",
+   "website": "https://www.nts.live/infinite-mixtapes/memory-lane",
+   "about": "One of NTS's Infinite Mixtapes: an endless, talk-free mix of folk, garage rock, psychedelia and soul. It feels like going through an old record collection.",
    "health": {
     "status": "ok",
     "consecutiveFailures": 0,
     "logo": "generated",
-    "checkedAt": "2026-12-01T19:08:50Z",
+    "checkedAt": "2026-12-01T19:19:42Z",
     "nightly": false
    }
   },
@@ -697,11 +1161,15 @@
     "drive"
    ],
    "curatorNote": "Curated by music journalists",
+   "founded": "2008",
+   "city": "Hamburg",
+   "website": "https://www.byte.fm/",
+   "about": "An independent music station from Hamburg, founded in 2008. It plays a wide range of styles, with track titles.",
    "health": {
     "status": "ok",
     "consecutiveFailures": 0,
     "logo": "ok",
-    "checkedAt": "2026-12-01T19:08:50Z",
+    "checkedAt": "2026-12-01T19:19:42Z",
     "nightly": false
    }
   },
@@ -717,11 +1185,15 @@
     "drive"
    ],
    "curatorNote": "Grooves from a ski village",
+   "founded": "2007",
+   "frequency": "online",
+   "website": "https://www.radiomeuh.com/",
+   "about": "A small French webradio with a playful, eclectic taste. Funk, electronic and old grooves sit side by side, and every track shows its title.",
    "health": {
     "status": "ok",
     "consecutiveFailures": 0,
     "logo": "ok",
-    "checkedAt": "2026-12-01T19:08:50Z",
+    "checkedAt": "2026-12-01T19:19:42Z",
     "nightly": false
    }
   },
@@ -737,11 +1209,15 @@
     "workout"
    ],
    "curatorNote": "Hip-hop classics and new names",
+   "network": "Radio France",
+   "frequency": "online",
+   "website": "https://www.radiofrance.fr/fip",
+   "about": "The hip-hop webradio of FIP, Radio France's music station. Hip-hop classics and new tracks in one continuous stream.",
    "health": {
     "status": "ok",
     "consecutiveFailures": 0,
     "logo": "ok",
-    "checkedAt": "2026-12-01T19:08:50Z",
+    "checkedAt": "2026-12-01T19:19:42Z",
     "nightly": false
    }
   },
@@ -758,11 +1234,14 @@
     "workout"
    ],
    "curatorNote": "Drum and bass at 170+ BPM",
+   "city": "Illinois",
+   "frequency": "online",
+   "about": "A drum and bass webradio with live DJ shows. The show or track name appears as it plays.",
    "health": {
     "status": "ok",
     "consecutiveFailures": 0,
     "logo": "generated",
-    "checkedAt": "2026-12-01T19:08:50Z",
+    "checkedAt": "2026-12-01T19:19:42Z",
     "nightly": false
    }
   },
@@ -778,11 +1257,16 @@
     "workout"
    ],
    "curatorNote": "House and techno, steady pulse",
+   "city": "London",
+   "network": "NTS Live Ltd",
+   "frequency": "online",
+   "website": "https://www.nts.live/infinite-mixtapes/4-to-the-floor",
+   "about": "An NTS Infinite Mixtape of house and techno, with no talk. A steady beat from start to finish.",
    "health": {
     "status": "ok",
     "consecutiveFailures": 0,
     "logo": "ok",
-    "checkedAt": "2026-12-01T19:08:50Z",
+    "checkedAt": "2026-12-01T19:19:42Z",
     "nightly": false
    }
   },
@@ -798,11 +1282,16 @@
     "workout"
    ],
    "curatorNote": "Baile funk, amapiano, club",
+   "city": "London",
+   "network": "NTS Live Ltd",
+   "frequency": "online",
+   "website": "https://www.nts.live/infinite-mixtapes/sweat",
+   "about": "An NTS Infinite Mixtape of dance music from clubs around the world. Fast, joyful and free of talk.",
    "health": {
     "status": "ok",
     "consecutiveFailures": 0,
     "logo": "ok",
-    "checkedAt": "2026-12-01T19:08:50Z",
+    "checkedAt": "2026-12-01T19:19:42Z",
     "nightly": false
    }
   },
@@ -818,11 +1307,14 @@
     "workout"
    ],
    "curatorNote": "Dark, fast cyberpunk synths",
+   "frequency": "online",
+   "website": "https://nightride.fm/",
+   "about": "Nightride FM's darker channel: heavy, driving synth music. Good for training or late-night energy.",
    "health": {
     "status": "ok",
     "consecutiveFailures": 0,
     "logo": "ok",
-    "checkedAt": "2026-12-01T19:08:50Z",
+    "checkedAt": "2026-12-01T19:19:42Z",
     "nightly": false
    }
   },
@@ -838,11 +1330,16 @@
     "workout"
    ],
    "curatorNote": "London garage, grime, club",
+   "founded": "1994",
+   "city": "London",
+   "frequency": "106.8 FM",
+   "website": "https://www.rinse.fm/",
+   "about": "A London community station that started as a pirate in 1994 and got its licence in 2010. It is the home of garage, grime, dubstep, house and UK club music.",
    "health": {
     "status": "ok",
     "consecutiveFailures": 0,
     "logo": "ok",
-    "checkedAt": "2026-12-01T19:08:50Z",
+    "checkedAt": "2026-12-01T19:19:42Z",
     "nightly": false
    }
   },
@@ -858,11 +1355,14 @@
     "workout"
    ],
    "curatorNote": "Ibiza house and techno sets",
+   "city": "Ibiza",
+   "website": "https://www.ibizaglobalradio.com/",
+   "about": "Electronic music from Ibiza, with house and techno sets from resident DJs. It brings the island's club sound home.",
    "health": {
     "status": "ok",
     "consecutiveFailures": 0,
     "logo": "ok",
-    "checkedAt": "2026-12-01T19:08:50Z",
+    "checkedAt": "2026-12-01T19:19:42Z",
     "nightly": false
    }
   },
@@ -878,11 +1378,15 @@
     "workout"
    ],
    "curatorNote": "Italo disco and boogie",
+   "city": "The Hague",
+   "frequency": "online",
+   "website": "https://intergalactic.fm",
+   "about": "A channel of the cult Dutch webradio Intergalactic FM, devoted to Italo disco and boogie. Dusty dance records you will not hear anywhere else.",
    "health": {
     "status": "ok",
     "consecutiveFailures": 0,
     "logo": "ok",
-    "checkedAt": "2026-12-01T19:08:50Z",
+    "checkedAt": "2026-12-01T19:19:42Z",
     "nightly": false
    }
   },
@@ -898,11 +1402,16 @@
     "focus"
    ],
    "curatorNote": "Beatless ambient and ragas",
+   "city": "London",
+   "network": "NTS Live Ltd",
+   "frequency": "online",
+   "website": "https://www.nts.live/infinite-mixtapes/slow-focus",
+   "about": "An NTS Infinite Mixtape of ambient music, drones and ragas. Slow, calm and without words.",
    "health": {
     "status": "ok",
     "consecutiveFailures": 0,
     "logo": "ok",
-    "checkedAt": "2026-12-01T19:08:50Z",
+    "checkedAt": "2026-12-01T19:19:42Z",
     "nightly": false
    }
   },
@@ -918,11 +1427,15 @@
     "focus"
    ],
    "curatorNote": "Downtempo and deep house",
+   "network": "Radio France",
+   "frequency": "online",
+   "website": "https://www.fip.fr/electro/webradio",
+   "about": "The electronic webradio of FIP, Radio France's music station. Electronic music in one continuous stream.",
    "health": {
     "status": "ok",
     "consecutiveFailures": 0,
     "logo": "ok",
-    "checkedAt": "2026-12-01T19:08:50Z",
+    "checkedAt": "2026-12-01T19:19:42Z",
     "nightly": false
    }
   },
@@ -938,11 +1451,14 @@
     "focus"
    ],
    "curatorNote": "Warm, slow retro synths",
+   "frequency": "online",
+   "website": "https://nightride.fm/?station=chillsynth",
+   "about": "Nightride FM's softer channel: chillsynth and chillwave, mostly instrumental. Calm music for working or winding down.",
    "health": {
     "status": "ok",
     "consecutiveFailures": 0,
     "logo": "ok",
-    "checkedAt": "2026-12-01T19:08:50Z",
+    "checkedAt": "2026-12-01T19:19:42Z",
     "nightly": false
    }
   },
@@ -959,11 +1475,16 @@
     "focus"
    ],
    "curatorNote": "Lo-fi beats and smooth R&B",
+   "city": "London",
+   "network": "NTS Live Ltd",
+   "frequency": "online",
+   "website": "https://www.nts.live/infinite-mixtapes",
+   "about": "An NTS Infinite Mixtape of lo-fi hip-hop and R&B. Soft beats that stay in the background.",
    "health": {
     "status": "ok",
     "consecutiveFailures": 0,
     "logo": "generated",
-    "checkedAt": "2026-12-01T19:08:50Z",
+    "checkedAt": "2026-12-01T19:19:42Z",
     "nightly": false
    }
   },
@@ -979,11 +1500,15 @@
     "focus"
    ],
    "curatorNote": "Film scores and library music",
+   "city": "The Hague",
+   "frequency": "online",
+   "website": "https://intergalactic.fm",
+   "about": "Intergalactic FM's channel for film scores, library music and space sounds. It feels like the soundtrack to a film that was never made.",
    "health": {
     "status": "ok",
     "consecutiveFailures": 0,
     "logo": "ok",
-    "checkedAt": "2026-12-01T19:08:50Z",
+    "checkedAt": "2026-12-01T19:19:42Z",
     "nightly": false
    }
   },
@@ -999,11 +1524,14 @@
     "focus"
    ],
    "curatorNote": "Vaporwave and city pop",
+   "frequency": "online",
+   "website": "https://plaza.one/",
+   "about": "A webradio for vaporwave, future funk and chillwave. Soft, nostalgic music from the internet's own scene.",
    "health": {
     "status": "ok",
     "consecutiveFailures": 0,
     "logo": "ok",
-    "checkedAt": "2026-12-01T19:08:50Z",
+    "checkedAt": "2026-12-01T19:19:42Z",
     "nightly": false
    }
   },
@@ -1019,11 +1547,15 @@
     "focus"
    ],
    "curatorNote": "Instrumental post-rock",
+   "city": "North Rhine-Westphalia",
+   "frequency": "online",
+   "website": "https://postrocknation.com/radio",
+   "about": "A webradio for post-rock: long, instrumental songs that build slowly. It also plays ambient and experimental music.",
    "health": {
     "status": "ok",
     "consecutiveFailures": 0,
     "logo": "ok",
-    "checkedAt": "2026-12-01T19:08:50Z",
+    "checkedAt": "2026-12-01T19:19:42Z",
     "nightly": false
    }
   },
@@ -1039,11 +1571,14 @@
     "focus"
    ],
    "curatorNote": "Ambient and neo-classical",
+   "frequency": "online",
+   "website": "https://ambientmodern.com/",
+   "about": "A non-commercial webradio of modern ambient music. Calm, spacious and without talk.",
    "health": {
     "status": "ok",
     "consecutiveFailures": 0,
     "logo": "ok",
-    "checkedAt": "2026-12-01T19:08:50Z",
+    "checkedAt": "2026-12-01T19:19:42Z",
     "nightly": false
    }
   },
@@ -1059,11 +1594,14 @@
     "reading"
    ],
    "curatorNote": "Classical, no talk, no ads",
+   "network": "Swiss Broadcasting Corporation (SRG SSR)",
+   "website": "https://www.radioswissclassic.ch/",
+   "about": "The classical music station of Switzerland's public broadcaster SRG SSR. Each track shows the composer and the work.",
    "health": {
     "status": "ok",
     "consecutiveFailures": 0,
     "logo": "ok",
-    "checkedAt": "2026-12-01T19:08:50Z",
+    "checkedAt": "2026-12-01T19:19:42Z",
     "nightly": false
    }
   },
@@ -1079,11 +1617,14 @@
     "reading"
    ],
    "curatorNote": "Chamber music from Venice",
+   "frequency": "online",
+   "website": "https://www.veniceclassicradio.eu/",
+   "about": "A classical webradio from Italy that plays whole works, not just famous parts. Each title shows the composer and the work.",
    "health": {
     "status": "ok",
     "consecutiveFailures": 0,
     "logo": "ok",
-    "checkedAt": "2026-12-01T19:08:50Z",
+    "checkedAt": "2026-12-01T19:19:42Z",
     "nightly": false
    }
   },
@@ -1099,11 +1640,15 @@
     "reading"
    ],
    "curatorNote": "Classical, no presenters",
+   "network": "Australian Broadcasting Corporation",
+   "frequency": "online",
+   "website": "https://www.abc.net.au/classic",
+   "about": "A second channel from ABC Classic, the classical station of Australia's public broadcaster. Classical music, streamed online.",
    "health": {
     "status": "ok",
     "consecutiveFailures": 0,
     "logo": "ok",
-    "checkedAt": "2026-12-01T19:08:50Z",
+    "checkedAt": "2026-12-01T19:19:42Z",
     "nightly": false
    }
   },
@@ -1120,11 +1665,15 @@
     "reading"
    ],
    "curatorNote": "Bach, Vivaldi, Handel",
+   "network": "Radio France",
+   "frequency": "online",
+   "website": "https://www.radiofrance.fr/francemusique",
+   "about": "The Baroque webradio of France Musique, Radio France's classical and jazz station. Baroque music in one continuous stream.",
    "health": {
     "status": "ok",
     "consecutiveFailures": 0,
     "logo": "generated",
-    "checkedAt": "2026-12-01T19:08:50Z",
+    "checkedAt": "2026-12-01T19:19:42Z",
     "nightly": false
    }
   },
@@ -1141,11 +1690,15 @@
     "reading"
    ],
    "curatorNote": "Gentle, well-known classics",
+   "network": "Radio France",
+   "frequency": "online",
+   "website": "https://www.radiofrance.fr/francemusique",
+   "about": "The easy classical webradio of France Musique, Radio France's classical and jazz station. Well-loved classical pieces, one after another.",
    "health": {
     "status": "ok",
     "consecutiveFailures": 0,
     "logo": "generated",
-    "checkedAt": "2026-12-01T19:08:50Z",
+    "checkedAt": "2026-12-01T19:19:42Z",
     "nightly": false
    }
   },
@@ -1161,11 +1714,16 @@
     "reading"
    ],
    "curatorNote": "Grieg and the Nordic calm",
+   "founded": "1995",
+   "network": "NRK (Norwegian Broadcasting Corporation)",
+   "frequency": "Digital radio and online",
+   "website": "https://radio.nrk.no/direkte/klassisk",
+   "about": "Norway's public classical channel, playing classical music 24 hours a day. Only a short news bulletin each hour breaks the music.",
    "health": {
     "status": "ok",
     "consecutiveFailures": 0,
     "logo": "ok",
-    "checkedAt": "2026-12-01T19:08:50Z",
+    "checkedAt": "2026-12-01T19:19:42Z",
     "nightly": false
    }
   },
@@ -1181,11 +1739,16 @@
     "reading"
    ],
    "curatorNote": "Satie to Arvo Pärt",
+   "city": "London",
+   "network": "NTS Live Ltd",
+   "frequency": "online",
+   "website": "https://www.nts.live/infinite-mixtapes/sheet-music",
+   "about": "An NTS Infinite Mixtape of classical and contemporary classical music. Quiet and without talk.",
    "health": {
     "status": "ok",
     "consecutiveFailures": 0,
     "logo": "ok",
-    "checkedAt": "2026-12-01T19:08:50Z",
+    "checkedAt": "2026-12-01T19:19:42Z",
     "nightly": false
    }
   },
@@ -1202,11 +1765,16 @@
     "reading"
    ],
    "curatorNote": "Classical from a Rio archive",
+   "city": "Rio de Janeiro",
+   "network": "Instituto Moreira Salles",
+   "frequency": "online",
+   "website": "https://radiobatuta.com.br/",
+   "about": "The classical channel of Rádio Batuta, the webradio of Brazil's Instituto Moreira Salles. It plays classical music with full titles.",
    "health": {
     "status": "ok",
     "consecutiveFailures": 0,
     "logo": "generated",
-    "checkedAt": "2026-12-01T19:08:50Z",
+    "checkedAt": "2026-12-01T19:19:42Z",
     "nightly": false
    }
   },
@@ -1222,11 +1790,17 @@
     "reading"
    ],
    "curatorNote": "Classical day and night",
+   "founded": "1978",
+   "city": "Raleigh, North Carolina",
+   "network": "Educational Information Corporation",
+   "frequency": "89.7 FM",
+   "website": "https://theclassicalstation.org/",
+   "about": "A listener-supported classical station from North Carolina, known as The Classical Station. It is non-commercial and plays classical music around the clock.",
    "health": {
     "status": "ok",
     "consecutiveFailures": 0,
     "logo": "ok",
-    "checkedAt": "2026-12-01T19:08:50Z",
+    "checkedAt": "2026-12-01T19:19:42Z",
     "nightly": false
    }
   },
@@ -1243,11 +1817,15 @@
     "reading"
    ],
    "curatorNote": "Traditional music of the world",
+   "network": "Radio France",
+   "frequency": "online",
+   "website": "https://www.radiofrance.fr/francemusique",
+   "about": "The world music webradio of France Musique, named after Radio France's Ocora label for traditional music. Traditional music from around the world.",
    "health": {
     "status": "ok",
     "consecutiveFailures": 0,
     "logo": "generated",
-    "checkedAt": "2026-12-01T19:08:50Z",
+    "checkedAt": "2026-12-01T19:19:42Z",
     "nightly": false
    }
   },
@@ -1263,11 +1841,14 @@
     "cafe"
    ],
    "curatorNote": "Jazz and soul, no talk",
+   "network": "Swiss Broadcasting Corporation (SRG SSR)",
+   "website": "https://www.radioswissjazz.ch/",
+   "about": "The jazz station of Switzerland's public broadcaster SRG SSR. Each track shows the artist and title.",
    "health": {
     "status": "ok",
     "consecutiveFailures": 0,
     "logo": "ok",
-    "checkedAt": "2026-12-01T19:08:50Z",
+    "checkedAt": "2026-12-01T19:19:42Z",
     "nightly": false
    }
   },
@@ -1284,11 +1865,16 @@
     "cafe"
    ],
    "curatorNote": "Samba and bossa, Rio archive",
+   "city": "Rio de Janeiro",
+   "network": "Instituto Moreira Salles",
+   "frequency": "online",
+   "website": "https://radiobatuta.com.br/",
+   "about": "The MPB and samba channel of Rádio Batuta, the webradio of Brazil's Instituto Moreira Salles. It draws on the institute's music collection.",
    "health": {
     "status": "ok",
     "consecutiveFailures": 0,
     "logo": "generated",
-    "checkedAt": "2026-12-01T19:08:50Z",
+    "checkedAt": "2026-12-01T19:19:42Z",
     "nightly": false
    }
   },
@@ -1304,11 +1890,16 @@
     "cafe"
    ],
    "curatorNote": "Balearic for sunny afternoons",
+   "city": "London",
+   "network": "NTS Live Ltd",
+   "frequency": "online",
+   "website": "https://www.nts.live/infinite-mixtapes/poolside",
+   "about": "An NTS Infinite Mixtape of Balearic, sunny sounds. Easy, warm music without talk.",
    "health": {
     "status": "ok",
     "consecutiveFailures": 0,
     "logo": "ok",
-    "checkedAt": "2026-12-01T19:08:50Z",
+    "checkedAt": "2026-12-01T19:19:42Z",
     "nightly": false
    }
   },
@@ -1324,11 +1915,15 @@
     "cafe"
    ],
    "curatorNote": "World music in one gentle flow",
+   "network": "Radio France",
+   "frequency": "online",
+   "website": "https://www.radiofrance.fr/fip",
+   "about": "The world music webradio of FIP, Radio France's music station. Music from around the world in one continuous stream.",
    "health": {
     "status": "ok",
     "consecutiveFailures": 0,
     "logo": "ok",
-    "checkedAt": "2026-12-01T19:08:50Z",
+    "checkedAt": "2026-12-01T19:19:42Z",
     "nightly": false
    }
   },
@@ -1345,11 +1940,15 @@
     "cafe"
    ],
    "curatorNote": "Arab music and dabke, Bethlehem",
+   "city": "Bethlehem",
+   "frequency": "online",
+   "website": "https://radioalhara.net/",
+   "about": "An independent community radio from Bethlehem focused on music and culture. Show names appear as they play.",
    "health": {
     "status": "ok",
     "consecutiveFailures": 0,
     "logo": "generated",
-    "checkedAt": "2026-12-01T19:08:50Z",
+    "checkedAt": "2026-12-01T19:19:42Z",
     "nightly": false
    }
   },
@@ -1366,11 +1965,16 @@
     "cafe"
    ],
    "curatorNote": "Danish jazz, played with care",
+   "founded": "2011",
+   "network": "DR (Danish Broadcasting Corporation)",
+   "frequency": "Digital radio and online",
+   "website": "https://www.dr.dk/p8jazz",
+   "about": "Denmark's public jazz channel, started in 2011. Jazz from the classics to today, with track titles.",
    "health": {
     "status": "ok",
     "consecutiveFailures": 0,
     "logo": "generated",
-    "checkedAt": "2026-12-01T19:08:50Z",
+    "checkedAt": "2026-12-01T19:19:42Z",
     "nightly": false
    }
   },
@@ -1386,11 +1990,15 @@
     "cafe"
    ],
    "curatorNote": "Songs from every continent",
+   "network": "Radio Paradise Inc.",
+   "frequency": "online",
+   "website": "https://radioparadise.com/",
+   "about": "The world music channel of Radio Paradise, a non-commercial, listener-supported station. Music from many countries flows together in one long mix.",
    "health": {
     "status": "ok",
     "consecutiveFailures": 0,
     "logo": "ok",
-    "checkedAt": "2026-12-01T19:08:50Z",
+    "checkedAt": "2026-12-01T19:19:42Z",
     "nightly": false
    }
   },
@@ -1406,11 +2014,16 @@
     "cafe"
    ],
    "curatorNote": "Gilles Peterson's global soul",
+   "founded": "2016",
+   "city": "London",
+   "frequency": "online",
+   "website": "https://www.worldwidefm.net/",
+   "about": "A freeform internet station founded in 2016 by DJ Gilles Peterson. DJs from around the world share underground music, from jazz and soul to electronic.",
    "health": {
     "status": "ok",
     "consecutiveFailures": 0,
     "logo": "ok",
-    "checkedAt": "2026-12-01T19:08:50Z",
+    "checkedAt": "2026-12-01T19:19:42Z",
     "nightly": false
    }
   },
@@ -1427,11 +2040,14 @@
     "cafe"
    ],
    "curatorNote": "Showa-era jazz, Tokyo café",
+   "frequency": "online",
+   "website": "https://asiadreamradio.torontocast.stream/",
+   "about": "A webradio of Japanese jazz, part of the Asia Dream Radio family. It plays Japanese jazz musicians across the decades.",
    "health": {
     "status": "ok",
     "consecutiveFailures": 0,
     "logo": "generated",
-    "checkedAt": "2026-12-01T19:08:50Z",
+    "checkedAt": "2026-12-01T19:19:42Z",
     "nightly": false
    }
   },
@@ -1447,11 +2063,14 @@
     "sleep"
    ],
    "curatorNote": "Slow ambient made for sleep",
+   "frequency": "online",
+   "website": "https://ambientsleepingpill.com/",
+   "about": "A webradio of slow, beatless ambient music, made for sleep. Nothing sudden, nothing loud.",
    "health": {
     "status": "ok",
     "consecutiveFailures": 0,
     "logo": "ok",
-    "checkedAt": "2026-12-01T19:08:50Z",
+    "checkedAt": "2026-12-01T19:19:42Z",
     "nightly": false
    }
   },
@@ -1467,11 +2086,16 @@
     "sleep"
    ],
    "curatorNote": "Rain, forests, night insects",
+   "city": "London",
+   "network": "NTS Live Ltd",
+   "frequency": "online",
+   "website": "https://www.nts.live/infinite-mixtapes",
+   "about": "An NTS Infinite Mixtape of field recordings: sounds of places, nature and life. A quiet way to drift off.",
    "health": {
     "status": "ok",
     "consecutiveFailures": 0,
     "logo": "ok",
-    "checkedAt": "2026-12-01T19:08:50Z",
+    "checkedAt": "2026-12-01T19:19:42Z",
     "nightly": false
    }
   },
@@ -1487,11 +2111,14 @@
     "sleep"
    ],
    "curatorNote": "Soft, wide deep-space ambient",
+   "frequency": "online",
+   "website": "https://radio.ambiland.space/",
+   "about": "A small ambient webradio with a calm, spacious sound. It plays ambient music without talk.",
    "health": {
     "status": "ok",
     "consecutiveFailures": 0,
     "logo": "ok",
-    "checkedAt": "2026-12-01T19:08:50Z",
+    "checkedAt": "2026-12-01T19:19:42Z",
     "nightly": false
    }
   },
@@ -1507,11 +2134,15 @@
     "sleep"
    ],
    "curatorNote": "Long ambient sessions",
+   "city": "Nevada",
+   "frequency": "online",
+   "website": "https://ambient.fm/",
+   "about": "A webradio of ambient mixes. Its stream calls itself \"made by humans\".",
    "health": {
     "status": "ok",
     "consecutiveFailures": 0,
     "logo": "ok",
-    "checkedAt": "2026-12-01T19:08:50Z",
+    "checkedAt": "2026-12-01T19:19:42Z",
     "nightly": false
    }
   },
@@ -1527,11 +2158,16 @@
     "sleep"
    ],
    "curatorNote": "The Ibiza sunset, quiet side",
+   "city": "Ibiza",
+   "network": "Café del Mar",
+   "frequency": "online",
+   "website": "https://cafedelmar.com/radio",
+   "about": "A calm channel from Café del Mar, the Ibiza bar whose chillout records became famous around the world. Soft, slow music for the end of the day.",
    "health": {
     "status": "ok",
     "consecutiveFailures": 0,
     "logo": "ok",
-    "checkedAt": "2026-12-01T19:08:50Z",
+    "checkedAt": "2026-12-01T19:19:42Z",
     "nightly": false
    }
   },
@@ -1547,11 +2183,16 @@
     "sleep"
    ],
    "curatorNote": "Dr. Atmo's dreamy ambient",
+   "city": "Berlin",
+   "network": "FluxFM",
+   "frequency": "online",
+   "website": "https://www.fluxfm.de/",
+   "about": "FluxFM's dreamy channel of ambient, electronica and dream pop. Calm and gentle, for the night.",
    "health": {
     "status": "ok",
     "consecutiveFailures": 0,
     "logo": "ok",
-    "checkedAt": "2026-12-01T19:08:50Z",
+    "checkedAt": "2026-12-01T19:19:42Z",
     "nightly": false
    }
   },
@@ -1567,11 +2208,15 @@
     "sleep"
    ],
    "curatorNote": "Rain, rivers and forest sounds",
+   "network": "myNoise (Stéphane Pigeon)",
+   "frequency": "online",
+   "website": "https://mynoise.net/",
+   "about": "Nature sounds from myNoise, the noise and soundscape project by Stéphane Pigeon. Rain, wind and water instead of music.",
    "health": {
     "status": "ok",
     "consecutiveFailures": 0,
     "logo": "ok",
-    "checkedAt": "2026-12-01T19:08:50Z",
+    "checkedAt": "2026-12-01T19:19:42Z",
     "nightly": false
    }
   },
@@ -1587,11 +2232,14 @@
     "sleep"
    ],
    "curatorNote": "Non-stop ambient, 320 kbps",
+   "frequency": "online",
+   "website": "https://isekoi-radio.com/",
+   "about": "The ambient channel of ISEKOI Radio. Non-stop ambient music in high quality.",
    "health": {
     "status": "ok",
     "consecutiveFailures": 0,
     "logo": "ok",
-    "checkedAt": "2026-12-01T19:08:50Z",
+    "checkedAt": "2026-12-01T19:19:42Z",
     "nightly": false
    }
   },
@@ -1607,11 +2255,15 @@
     "workout"
    ],
    "curatorNote": "Lisbon's club and diaspora",
+   "city": "Lisbon",
+   "frequency": "online",
+   "website": "https://www.radioquantica.com/",
+   "about": "An independent community radio from Lisbon. It focuses on electronic and club music.",
    "health": {
     "status": "ok",
     "consecutiveFailures": 0,
     "logo": "broken",
-    "checkedAt": "2026-12-01T19:08:50Z",
+    "checkedAt": "2026-12-01T19:19:42Z",
     "nightly": false
    }
   },
@@ -1628,11 +2280,14 @@
     "workout"
    ],
    "curatorNote": "Liquid, atmospheric DnB",
+   "frequency": "online",
+   "website": "http://brokenbeats.net/",
+   "about": "A webradio of atmospheric drum and bass and downtempo. Calm melodies over fast, light beats.",
    "health": {
     "status": "ok",
     "consecutiveFailures": 0,
     "logo": "generated",
-    "checkedAt": "2026-12-01T19:08:50Z",
+    "checkedAt": "2026-12-01T19:19:42Z",
     "nightly": false
    }
   },
@@ -1648,11 +2303,14 @@
     "focus"
    ],
    "curatorNote": "Psybient for wordless hours",
+   "frequency": "online",
+   "website": "https://www.psyndora.com/",
+   "about": "A Greek webradio of psybient, psydub and chillout. Slow, spacey music without words.",
    "health": {
     "status": "ok",
     "consecutiveFailures": 0,
     "logo": "broken",
-    "checkedAt": "2026-12-01T19:08:50Z",
+    "checkedAt": "2026-12-01T19:19:42Z",
     "nightly": false
    }
   },
@@ -1668,11 +2326,14 @@
     "cafe"
    ],
    "curatorNote": "Swiss lounge and nu-jazz",
+   "frequency": "online",
+   "website": "https://www.lounge-radio.com/",
+   "about": "A Swiss lounge webradio, \"swiss made\" in its own words. Lounge and nu-jazz without talk.",
    "health": {
     "status": "ok",
     "consecutiveFailures": 0,
     "logo": "broken",
-    "checkedAt": "2026-12-01T19:08:50Z",
+    "checkedAt": "2026-12-01T19:19:42Z",
     "nightly": false
    }
   }
@@ -1995,11 +2656,14 @@
    "logoURL": "https://kaansibay.github.io/radio-catalogue/logos/ibiza-sonica.png?v=f503bf14dc2f",
    "note": null,
    "curatorNote": "Ibiza electronic since 2006",
+   "city": "Ibiza",
+   "website": "https://ibizasonica.com/",
+   "about": "Ibiza's own electronic music station. Chill and electronic music from the island.",
    "health": {
     "status": "ok",
     "consecutiveFailures": 0,
     "logo": "ok",
-    "checkedAt": "2026-12-01T19:08:50Z",
+    "checkedAt": "2026-12-01T19:19:42Z",
     "nightly": false
    }
   },
@@ -2012,11 +2676,16 @@
    "logoURL": "https://kaansibay.github.io/radio-catalogue/logos/cafe-del-mar-radio.png?v=bb1f461204d7",
    "note": null,
    "curatorNote": "Sunset sounds of Sant Antoni",
+   "city": "Sant Antoni de Portmany, Ibiza",
+   "network": "Café del Mar",
+   "frequency": "online",
+   "website": "https://cafedelmar.com/",
+   "about": "The radio of Café del Mar, the Ibiza sunset bar opened in 1980 whose chillout CDs became famous. Smooth Balearic music, made for watching the sun go down.",
    "health": {
     "status": "ok",
     "consecutiveFailures": 0,
     "logo": "ok",
-    "checkedAt": "2026-12-01T19:08:50Z",
+    "checkedAt": "2026-12-01T19:19:42Z",
     "nightly": false
    }
   },
@@ -2029,11 +2698,15 @@
    "logoURL": "https://kaansibay.github.io/radio-catalogue/logos/ibiza-live-radio.png?v=958739ebf8ec",
    "note": null,
    "curatorNote": "DJ shows from Ibiza's clubs",
+   "city": "Ibiza",
+   "frequency": "online",
+   "website": "https://ibizaliveradio.com/",
+   "about": "An Ibiza webradio of house and deep house. It airs DJ shows and mixes.",
    "health": {
     "status": "ok",
     "consecutiveFailures": 0,
     "logo": "ok",
-    "checkedAt": "2026-12-01T19:08:50Z",
+    "checkedAt": "2026-12-01T19:19:42Z",
     "nightly": false
    }
   },
@@ -2047,11 +2720,16 @@
    "note": null,
    "curatorNote": "Cala Jondal beach club sessions",
    "logoStyle": "generated",
+   "city": "Ibiza",
+   "network": "Blue Marlin Ibiza",
+   "frequency": "online",
+   "website": "https://www.bluemarlinibiza.com/radio/",
+   "about": "The radio of the Blue Marlin beach club in Ibiza. DJ sessions of house and chillout.",
    "health": {
     "status": "ok",
     "consecutiveFailures": 0,
     "logo": "generated",
-    "checkedAt": "2026-12-01T19:08:50Z",
+    "checkedAt": "2026-12-01T19:19:42Z",
     "nightly": false
    }
   },
@@ -2064,11 +2742,15 @@
    "logoURL": "https://kaansibay.github.io/radio-catalogue/logos/refuge-worldwide.png?v=9c04702d0bf3",
    "note": null,
    "curatorNote": "Neukölln's community club radio",
+   "city": "Berlin",
+   "frequency": "online",
+   "website": "https://refugeworldwide.com/",
+   "about": "A Berlin community radio with DJs and shows from the city's music scene. Its sounds range widely, from club music to experiments.",
    "health": {
     "status": "ok",
     "consecutiveFailures": 0,
     "logo": "ok",
-    "checkedAt": "2026-12-01T19:08:50Z",
+    "checkedAt": "2026-12-01T19:19:42Z",
     "nightly": false
    }
   },
@@ -2081,11 +2763,16 @@
    "logoURL": "https://kaansibay.github.io/radio-catalogue/logos/fluxfm-sound-of-berlin.png?v=c1eb42c2dfd5",
    "note": null,
    "curatorNote": "Berlin club sounds, 24/7",
+   "city": "Berlin",
+   "network": "FluxFM",
+   "frequency": "online",
+   "website": "https://www.fluxfm.de/",
+   "about": "FluxFM's channel for Berlin's club sound, house and techno. A steady beat, with track titles.",
    "health": {
     "status": "ok",
     "consecutiveFailures": 0,
     "logo": "ok",
-    "checkedAt": "2026-12-01T19:08:50Z",
+    "checkedAt": "2026-12-01T19:19:42Z",
     "nightly": false
    }
   },
@@ -2098,11 +2785,16 @@
    "logoURL": "https://kaansibay.github.io/radio-catalogue/logos/fluxfm-techno-underground.png?v=e4d05c6acbdf",
    "note": null,
    "curatorNote": "Pure techno, around the clock",
+   "city": "Berlin",
+   "network": "FluxFM",
+   "frequency": "online",
+   "website": "https://www.fluxfm.de/",
+   "about": "FluxFM's techno channel. Deep, underground techno, track after track.",
    "health": {
     "status": "ok",
     "consecutiveFailures": 0,
     "logo": "ok",
-    "checkedAt": "2026-12-01T19:08:50Z",
+    "checkedAt": "2026-12-01T19:19:42Z",
     "nightly": false
    }
   },
@@ -2115,11 +2807,15 @@
    "logoURL": "https://kaansibay.github.io/radio-catalogue/logos/cashmere-radio.png?v=74c9ece4c81c",
    "note": null,
    "curatorNote": "Berlin's experimental radio",
+   "city": "Berlin",
+   "frequency": "online",
+   "website": "https://cashmereradio.com/",
+   "about": "An experimental community radio from Berlin. Its hosts play avant-garde, ambient and strange, beautiful music.",
    "health": {
     "status": "ok",
     "consecutiveFailures": 0,
     "logo": "ok",
-    "checkedAt": "2026-12-01T19:08:50Z",
+    "checkedAt": "2026-12-01T19:19:42Z",
     "nightly": false
    }
   },
@@ -2132,11 +2828,15 @@
    "logoURL": "https://kaansibay.github.io/radio-catalogue/logos/mykonos-live-radio.png?v=40a7bb0acc62",
    "note": null,
    "curatorNote": "House is a feeling, Mykonos",
+   "city": "Mykonos",
+   "frequency": "online",
+   "website": "https://mykonosliveradio.com/",
+   "about": "A Mykonos webradio of house and techno. DJ mixes in high quality, made for the island's nights.",
    "health": {
     "status": "ok",
     "consecutiveFailures": 0,
     "logo": "ok",
-    "checkedAt": "2026-12-01T19:08:50Z",
+    "checkedAt": "2026-12-01T19:19:42Z",
     "nightly": false
    }
   },
@@ -2149,11 +2849,16 @@
    "logoURL": "https://kaansibay.github.io/radio-catalogue/logos/cavo-paradiso-radio.png?v=09692e835c83",
    "note": null,
    "curatorNote": "Paradise Beach club radio",
+   "city": "Mykonos",
+   "network": "Cavo Paradiso",
+   "frequency": "online",
+   "website": "https://cavoparadiso.gr/",
+   "about": "The radio of Cavo Paradiso, the Mykonos open-air club. House and club music from the club's world.",
    "health": {
     "status": "ok",
     "consecutiveFailures": 0,
     "logo": "ok",
-    "checkedAt": "2026-12-01T19:08:50Z",
+    "checkedAt": "2026-12-01T19:19:42Z",
     "nightly": false
    }
   },
@@ -2166,11 +2871,14 @@
    "logoURL": "https://kaansibay.github.io/radio-catalogue/logos/venus-mykonos.png?v=1cfb51693e51",
    "note": null,
    "curatorNote": "Beach house from Mykonos",
+   "frequency": "online",
+   "website": "https://streamee.com/radio/venus/",
+   "about": "A Greek webradio of beach house. Warm, easy dance music.",
    "health": {
     "status": "ok",
     "consecutiveFailures": 0,
     "logo": "ok",
-    "checkedAt": "2026-12-01T19:08:50Z",
+    "checkedAt": "2026-12-01T19:19:42Z",
     "nightly": false
    }
   },
@@ -2184,11 +2892,15 @@
    "note": null,
    "logoStyle": "generated",
    "curatorNote": "Formentera beach-bar Balearic",
+   "city": "Formentera",
+   "frequency": "online",
+   "website": "https://www.instagram.com/delicious.beach/",
+   "about": "A Balearic lounge radio from Formentera, the small island next to Ibiza. Bossa nova, jazz and chillout for a beach afternoon.",
    "health": {
     "status": "ok",
     "consecutiveFailures": 0,
     "logo": "generated",
-    "checkedAt": "2026-12-01T19:08:50Z",
+    "checkedAt": "2026-12-01T19:19:42Z",
     "nightly": false
    }
   },
@@ -2201,11 +2913,16 @@
    "logoURL": "https://kaansibay.github.io/radio-catalogue/logos/wfmu-give-the-drummer-radio.png?v=92ad23ddf10f",
    "note": null,
    "curatorNote": "Funk and breaks from WFMU",
+   "city": "Jersey City, New Jersey",
+   "network": "Auricle Communications",
+   "frequency": "online",
+   "website": "https://wfmu.org/",
+   "about": "A WFMU web channel of funk, soul, psych and breaks. WFMU DJs host the shows.",
    "health": {
     "status": "ok",
     "consecutiveFailures": 0,
     "logo": "broken",
-    "checkedAt": "2026-12-01T19:08:50Z",
+    "checkedAt": "2026-12-01T19:19:42Z",
     "nightly": false
    }
   },
@@ -2218,11 +2935,16 @@
    "logoURL": "https://kaansibay.github.io/radio-catalogue/logos/wfmu-rock-n-soul-radio.png?v=92ad23ddf10f",
    "note": null,
    "curatorNote": "Soul, R&B and rock'n'roll gems",
+   "city": "Jersey City, New Jersey",
+   "network": "Auricle Communications",
+   "frequency": "online",
+   "website": "https://wfmu.org/",
+   "about": "A WFMU web channel of rock'n'roll and soul rarities. WFMU DJs host the shows.",
    "health": {
     "status": "ok",
     "consecutiveFailures": 0,
     "logo": "broken",
-    "checkedAt": "2026-12-01T19:08:50Z",
+    "checkedAt": "2026-12-01T19:19:42Z",
     "nightly": false
    }
   },
@@ -2240,7 +2962,7 @@
     "status": "ok",
     "consecutiveFailures": 0,
     "logo": "generated",
-    "checkedAt": "2026-12-01T19:08:50Z",
+    "checkedAt": "2026-12-01T19:19:42Z",
     "nightly": false
    }
   },
@@ -2257,7 +2979,7 @@
     "status": "ok",
     "consecutiveFailures": 0,
     "logo": "broken",
-    "checkedAt": "2026-12-01T19:08:50Z",
+    "checkedAt": "2026-12-01T19:19:42Z",
     "nightly": false
    }
   },
@@ -2270,11 +2992,16 @@
    "logoURL": "https://kaansibay.github.io/radio-catalogue/logos/kiosk-radio.png?v=d114d01299f5",
    "note": null,
    "curatorNote": "DJs live from a Brussels kiosk",
+   "city": "Brussels",
+   "network": "Kiosk Radio",
+   "frequency": "online",
+   "website": "https://kioskradio.com/",
+   "about": "An independent radio from Brussels with live DJ sets. Its shows cover electro and many other styles.",
    "health": {
     "status": "ok",
     "consecutiveFailures": 0,
     "logo": "broken",
-    "checkedAt": "2026-12-01T19:08:50Z",
+    "checkedAt": "2026-12-01T19:19:42Z",
     "nightly": false
    }
   },
@@ -2288,11 +3015,15 @@
    "note": null,
    "logoStyle": "generated",
    "curatorNote": "Accra's independent radio",
+   "city": "Accra",
+   "frequency": "online",
+   "website": "https://oroko.live/",
+   "about": "An independent community radio from Accra, Ghana. Its shows bring a wide variety of music.",
    "health": {
     "status": "ok",
     "consecutiveFailures": 0,
     "logo": "generated",
-    "checkedAt": "2026-12-01T19:08:50Z",
+    "checkedAt": "2026-12-01T19:19:42Z",
     "nightly": false
    }
   },
@@ -2305,11 +3036,14 @@
    "logoURL": "https://kaansibay.github.io/radio-catalogue/logos/pure-lounge-radio.png?v=67aa8f115d06",
    "note": null,
    "curatorNote": "Lounge in full 320k sound",
+   "frequency": "online",
+   "website": "https://www.pureloungeradio.com/",
+   "about": "A Dutch lounge webradio in high quality, with a lossless stream too. Smooth lounge and chillout, track after track.",
    "health": {
     "status": "ok",
     "consecutiveFailures": 0,
     "logo": "broken",
-    "checkedAt": "2026-12-01T19:08:50Z",
+    "checkedAt": "2026-12-01T19:19:42Z",
     "nightly": false
    }
   },
@@ -2322,28 +3056,15 @@
    "logoURL": "https://kaansibay.github.io/radio-catalogue/logos/deep-radio.png?v=3c8d9aa522e2",
    "note": null,
    "curatorNote": "Deep house for late hours",
+   "network": "Deep Radio (Vincent Bruijnes)",
+   "frequency": "online",
+   "website": "https://deep.radio/",
+   "about": "A Dutch webradio of deep house and downtempo. A steady late-night sound, in high quality.",
    "health": {
     "status": "ok",
     "consecutiveFailures": 0,
     "logo": "broken",
-    "checkedAt": "2026-12-01T19:08:50Z",
-    "nightly": false
-   }
-  },
-  {
-   "id": "radio-raheem",
-   "name": "Radio Raheem",
-   "country": "IT",
-   "genre": "Freeform",
-   "streamURL": "https://radioraheem.out.airtime.pro/radioraheem_a",
-   "logoURL": "https://kaansibay.github.io/radio-catalogue/logos/radio-raheem.png?v=fb7e56733940",
-   "note": null,
-   "curatorNote": "Milan crate diggers, live",
-   "health": {
-    "status": "ok",
-    "consecutiveFailures": 0,
-    "logo": "broken",
-    "checkedAt": "2026-12-01T19:08:50Z",
+    "checkedAt": "2026-12-01T19:19:42Z",
     "nightly": false
    }
   },
@@ -2356,11 +3077,16 @@
    "logoURL": "https://kaansibay.github.io/radio-catalogue/logos/radio-80000.png?v=9cce7ccfaaa4",
    "note": null,
    "curatorNote": "Munich's freeform community",
+   "city": "Bavaria",
+   "network": "80000 e.V.",
+   "frequency": "online",
+   "website": "https://www.radio80k.de/",
+   "about": "A community radio from Bavaria, run by the association 80000 e.V. Free-form shows with many kinds of music.",
    "health": {
     "status": "ok",
     "consecutiveFailures": 0,
     "logo": "broken",
-    "checkedAt": "2026-12-01T19:08:50Z",
+    "checkedAt": "2026-12-01T19:19:42Z",
     "nightly": false
    }
   }
@@ -2369,7 +3095,42 @@
   {
    "stationID": "wfmu",
    "startsOn": "2026-12-01",
-   "note": "The longest-running freeform station in America, run by its listeners since 1958. Every DJ plays only what they love, from 1930s blues to noise."
+   "note": "The longest-running freeform station in America, run by its listeners since 1958. Every DJ plays only what they love, so any style can turn up."
+  },
+  {
+   "stationID": "gladys-palmera",
+   "startsOn": "2026-12-14",
+   "note": "A Spanish webradio devoted to Latin and world music. Latin, Afro-Latin and global sounds, each track with its name on screen."
+  },
+  {
+   "stationID": "bbc-radio-3",
+   "startsOn": "2026-12-21",
+   "note": "The BBC's home for classical music and opera, with jazz and world music too. A warm companion for the long nights around the end of the year."
+  },
+  {
+   "stationID": "mc2",
+   "startsOn": "2026-12-28",
+   "note": "Radio Monte Carlo's lounge station from Milan. Soul, lounge and chill in one smooth flow, for the quiet days between the holidays."
+  },
+  {
+   "stationID": "radio-batuta-mpb",
+   "startsOn": "2027-01-04",
+   "note": "The webradio of Brazil's Instituto Moreira Salles, built on its music collection. MPB and samba from the classics to rare recordings."
+  },
+  {
+   "stationID": "radio-nova",
+   "startsOn": "2027-01-11",
+   "note": "A Paris station started in 1981 by Jean-François Bizot. Electro, reggae, jazz and hip-hop from artists you rarely hear on mainstream radio."
+  },
+  {
+   "stationID": "horizonte-107-9",
+   "startsOn": "2027-01-18",
+   "note": "Mexico City's jazz station, run by IMER, Mexico's public radio institute. Jazz on 107.9 FM, broadcast from Ajusco, south of the city."
+  },
+  {
+   "stationID": "double-j",
+   "startsOn": "2027-01-25",
+   "note": "The grown-up sister of Australia's Triple J, from the public broadcaster ABC. A careful mix of new and older alternative music."
   }
  ]
 }
