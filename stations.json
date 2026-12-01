@@ -1,7 +1,7 @@
 {
  "schemaVersion": 1,
- "version": "2026-11-30T10:56:03Z",
- "generatedAt": "2026-11-30T10:56:03Z",
+ "version": "2026-12-01T06:56:55Z",
+ "generatedAt": "2026-12-01T06:56:55Z",
  "stations": [
   {
    "id": "bbc-radio-1",
@@ -1965,6 +1965,489 @@
     "sleep"
    ],
    "curatorNote": "Non-stop ambient, 320 kbps"
+  }
+ ],
+ "groupStations": [
+  {
+   "id": "ibiza-sonica",
+   "name": "Ibiza Sonica",
+   "country": "ES",
+   "genre": "Electronic / Balearic",
+   "streamURL": "https://ibizasonica.streaming-pro.com:8000/ibizasonica",
+   "logoURL": "https://kaansibay.github.io/radio-catalogue/logos/ibiza-sonica.png?v=f503bf14dc2f",
+   "note": null,
+   "curatorNote": "Ibiza electronic since 2006",
+   "health": {
+    "status": "ok",
+    "consecutiveFailures": 0,
+    "logo": "ok",
+    "checkedAt": "2026-12-01T06:56:55Z",
+    "nightly": false
+   }
+  },
+  {
+   "id": "cafe-del-mar-radio",
+   "name": "Café del Mar Radio",
+   "country": "ES",
+   "genre": "Balearic / Chill-out",
+   "streamURL": "https://streams.radio.co/se1a320b47/listen",
+   "logoURL": "https://kaansibay.github.io/radio-catalogue/logos/cafe-del-mar-radio.png?v=bb1f461204d7",
+   "note": null,
+   "curatorNote": "Sunset sounds of Sant Antoni",
+   "health": {
+    "status": "ok",
+    "consecutiveFailures": 0,
+    "logo": "ok",
+    "checkedAt": "2026-12-01T06:56:55Z",
+    "nightly": false
+   }
+  },
+  {
+   "id": "pure-ibiza-radio",
+   "name": "Pure Ibiza Radio",
+   "country": "ES",
+   "genre": "House",
+   "streamURL": "https://pureibizaradio.clubbingradios.com:9518/PureIbizaRadio",
+   "logoURL": "https://kaansibay.github.io/radio-catalogue/logos/pure-ibiza-radio.png?v=26c41de51189",
+   "note": null,
+   "curatorNote": "Club sounds of the White Isle",
+   "health": {
+    "status": "ok",
+    "consecutiveFailures": 0,
+    "logo": "ok",
+    "checkedAt": "2026-12-01T06:56:55Z",
+    "nightly": false
+   }
+  },
+  {
+   "id": "ibiza-live-radio",
+   "name": "Ibiza Live Radio",
+   "country": "ES",
+   "genre": "Deep house",
+   "streamURL": "https://uksoutha.streaming.broadcast.radio/ibiza-live-radio",
+   "logoURL": "https://kaansibay.github.io/radio-catalogue/logos/ibiza-live-radio.png?v=958739ebf8ec",
+   "note": null,
+   "curatorNote": "DJ shows from Ibiza's clubs",
+   "health": {
+    "status": "ok",
+    "consecutiveFailures": 0,
+    "logo": "ok",
+    "checkedAt": "2026-12-01T06:56:55Z",
+    "nightly": false
+   }
+  },
+  {
+   "id": "blue-marlin-ibiza",
+   "name": "Blue Marlin Ibiza",
+   "country": "ES",
+   "genre": "Beach club / House",
+   "streamURL": "https://ibizasonica.streaming-pro.com:8001/bluemarlin",
+   "logoURL": null,
+   "note": null,
+   "curatorNote": "Cala Jondal beach club sessions",
+   "logoStyle": "generated",
+   "health": {
+    "status": "ok",
+    "consecutiveFailures": 0,
+    "logo": "generated",
+    "checkedAt": "2026-12-01T06:56:55Z",
+    "nightly": false
+   }
+  },
+  {
+   "id": "zeta-92-3",
+   "name": "Zeta 92.3",
+   "country": "US",
+   "genre": "Latin hits",
+   "streamURL": "https://liveaudio.lamusica.com/MIA_WCMQ_icy",
+   "logoURL": "https://kaansibay.github.io/radio-catalogue/logos/zeta-92-3.png?v=a442ee23f4f1",
+   "note": null,
+   "curatorNote": "Miami's Latin party classics",
+   "health": {
+    "status": "ok",
+    "consecutiveFailures": 0,
+    "logo": "ok",
+    "checkedAt": "2026-12-01T06:56:55Z",
+    "nightly": false
+   }
+  },
+  {
+   "id": "ritmo-95-7",
+   "name": "Ritmo 95.7",
+   "country": "US",
+   "genre": "Reggaeton / Cubatón",
+   "streamURL": "https://liveaudio.lamusica.com/MIA_WRMA_icy",
+   "logoURL": "https://kaansibay.github.io/radio-catalogue/logos/ritmo-95-7.png?v=b9a50ae82370",
+   "note": null,
+   "curatorNote": "Cubatón and reggaeton, Miami",
+   "health": {
+    "status": "ok",
+    "consecutiveFailures": 0,
+    "logo": "ok",
+    "checkedAt": "2026-12-01T06:56:55Z",
+    "nightly": false
+   }
+  },
+  {
+   "id": "el-zol-106-7",
+   "name": "El Zol 106.7",
+   "country": "US",
+   "genre": "Salsa / Tropical",
+   "streamURL": "https://liveaudio.lamusica.com/MIA_WXDJ_icy",
+   "logoURL": "https://kaansibay.github.io/radio-catalogue/logos/el-zol-106-7.png?v=e357052d83ab",
+   "note": null,
+   "curatorNote": "Salsa and tropical, Miami",
+   "health": {
+    "status": "ok",
+    "consecutiveFailures": 0,
+    "logo": "ok",
+    "checkedAt": "2026-12-01T06:56:55Z",
+    "nightly": false
+   }
+  },
+  {
+   "id": "revolution-93-5",
+   "name": "Revolution 93.5",
+   "country": "US",
+   "genre": "Dance / EDM",
+   "streamURL": "https://2radio.shoutcastservices.com/proxy/rev935/stream",
+   "logoURL": "https://kaansibay.github.io/radio-catalogue/logos/revolution-93-5.png?v=a2d7cf33ba31",
+   "note": null,
+   "curatorNote": "Miami's dance and EDM station",
+   "health": {
+    "status": "ok",
+    "consecutiveFailures": 0,
+    "logo": "ok",
+    "checkedAt": "2026-12-01T06:56:55Z",
+    "nightly": false
+   }
+  },
+  {
+   "id": "miami-beach-radio",
+   "name": "Miami Beach Radio",
+   "country": "US",
+   "genre": "Hits",
+   "streamURL": "https://streaming.radiostreamlive.com/miamibeachradio_devices",
+   "logoURL": "https://kaansibay.github.io/radio-catalogue/logos/miami-beach-radio.png?v=0e830fecb9a7",
+   "note": null,
+   "curatorNote": "Ocean Drive hits, South Beach",
+   "health": {
+    "status": "ok",
+    "consecutiveFailures": 0,
+    "logo": "ok",
+    "checkedAt": "2026-12-01T06:56:55Z",
+    "nightly": false
+   }
+  },
+  {
+   "id": "refuge-worldwide",
+   "name": "Refuge Worldwide",
+   "country": "DE",
+   "genre": "Club / Community",
+   "streamURL": "https://streaming.radio.co/s3699c5e49/listen",
+   "logoURL": "https://kaansibay.github.io/radio-catalogue/logos/refuge-worldwide.png?v=9c04702d0bf3",
+   "note": null,
+   "curatorNote": "Neukölln's community club radio",
+   "health": {
+    "status": "ok",
+    "consecutiveFailures": 0,
+    "logo": "ok",
+    "checkedAt": "2026-12-01T06:56:55Z",
+    "nightly": false
+   }
+  },
+  {
+   "id": "fluxfm-sound-of-berlin",
+   "name": "FluxFM: Sound of Berlin",
+   "country": "DE",
+   "genre": "House / Techno",
+   "streamURL": "https://fluxmusic.api.radiosphere.io/channels/sound-of-berlin/stream.aac?quality=10",
+   "logoURL": "https://kaansibay.github.io/radio-catalogue/logos/fluxfm-sound-of-berlin.png?v=c1eb42c2dfd5",
+   "note": null,
+   "curatorNote": "Berlin club sounds, 24/7",
+   "health": {
+    "status": "ok",
+    "consecutiveFailures": 0,
+    "logo": "ok",
+    "checkedAt": "2026-12-01T06:56:55Z",
+    "nightly": false
+   }
+  },
+  {
+   "id": "fluxfm-techno-underground",
+   "name": "FluxFM: Techno Underground",
+   "country": "DE",
+   "genre": "Techno",
+   "streamURL": "https://fluxmusic.api.radiosphere.io/channels/techno-underground/stream.aac?quality=10",
+   "logoURL": "https://kaansibay.github.io/radio-catalogue/logos/fluxfm-techno-underground.png?v=e4d05c6acbdf",
+   "note": null,
+   "curatorNote": "Pure techno, around the clock",
+   "health": {
+    "status": "ok",
+    "consecutiveFailures": 0,
+    "logo": "ok",
+    "checkedAt": "2026-12-01T06:56:55Z",
+    "nightly": false
+   }
+  },
+  {
+   "id": "98-8-kiss-fm-berlin",
+   "name": "98.8 KISS FM Berlin",
+   "country": "DE",
+   "genre": "Hip-hop / R'n'B",
+   "streamURL": "https://stream.kissfm.de/kissfm/mp3-128/internetradio/",
+   "logoURL": "https://kaansibay.github.io/radio-catalogue/logos/98-8-kiss-fm-berlin.png?v=87f6da6c9ed7",
+   "note": null,
+   "curatorNote": "Berlin hip-hop and R'n'B",
+   "health": {
+    "status": "ok",
+    "consecutiveFailures": 0,
+    "logo": "ok",
+    "checkedAt": "2026-12-01T06:56:55Z",
+    "nightly": false
+   }
+  },
+  {
+   "id": "cashmere-radio",
+   "name": "Cashmere Radio",
+   "country": "DE",
+   "genre": "Experimental",
+   "streamURL": "https://cashmereradio.out.airtime.pro/cashmereradio_b",
+   "logoURL": "https://kaansibay.github.io/radio-catalogue/logos/cashmere-radio.png?v=74c9ece4c81c",
+   "note": null,
+   "curatorNote": "Berlin's experimental radio",
+   "health": {
+    "status": "ok",
+    "consecutiveFailures": 0,
+    "logo": "ok",
+    "checkedAt": "2026-12-01T06:56:55Z",
+    "nightly": false
+   }
+  },
+  {
+   "id": "mykonos-live-radio",
+   "name": "Mykonos Live Radio",
+   "country": "GR",
+   "genre": "House",
+   "streamURL": "https://solid55.streamupsolutions.com/proxy/lsdmuqhb?mp=/stream",
+   "logoURL": "https://kaansibay.github.io/radio-catalogue/logos/mykonos-live-radio.png?v=40a7bb0acc62",
+   "note": null,
+   "curatorNote": "House is a feeling, Mykonos",
+   "health": {
+    "status": "ok",
+    "consecutiveFailures": 0,
+    "logo": "ok",
+    "checkedAt": "2026-12-01T06:56:55Z",
+    "nightly": false
+   }
+  },
+  {
+   "id": "cavo-paradiso-radio",
+   "name": "Cavo Paradiso Radio",
+   "country": "GR",
+   "genre": "Club / House",
+   "streamURL": "https://neos.win:48488/1",
+   "logoURL": "https://kaansibay.github.io/radio-catalogue/logos/cavo-paradiso-radio.png?v=09692e835c83",
+   "note": null,
+   "curatorNote": "Paradise Beach club radio",
+   "health": {
+    "status": "ok",
+    "consecutiveFailures": 0,
+    "logo": "ok",
+    "checkedAt": "2026-12-01T06:56:55Z",
+    "nightly": false
+   }
+  },
+  {
+   "id": "venus-mykonos",
+   "name": "Venus Mykonos",
+   "country": "GR",
+   "genre": "Beach house",
+   "streamURL": "https://politismedia-sec.live24.gr/streameemykonos",
+   "logoURL": "https://kaansibay.github.io/radio-catalogue/logos/venus-mykonos.png?v=1cfb51693e51",
+   "note": null,
+   "curatorNote": "Beach house from Mykonos",
+   "health": {
+    "status": "ok",
+    "consecutiveFailures": 0,
+    "logo": "ok",
+    "checkedAt": "2026-12-01T06:56:55Z",
+    "nightly": false
+   }
+  }
+ ],
+ "groups": [
+  {
+   "id": "moods",
+   "title": "Moods",
+   "order": 1,
+   "items": [
+    {
+     "id": "drive",
+     "name": "Drive",
+     "emoji": "🚗",
+     "subtitle": "Long roads, steady energy",
+     "stationIDs": [
+      "radio-paradise-rock-mix",
+      "fip-rock",
+      "fip-groove",
+      "kcrw-eclectic-24",
+      "double-j",
+      "nightride-fm",
+      "nts-memory-lane",
+      "fm4",
+      "bytefm",
+      "radio-meuh"
+     ]
+    },
+    {
+     "id": "workout",
+     "name": "Move",
+     "emoji": "🏃",
+     "subtitle": "Tempo for your body",
+     "stationIDs": [
+      "fip-hip-hop",
+      "bassdrive",
+      "nts-4-to-the-floor",
+      "nts-sweat",
+      "nightride-fm-darksynth",
+      "radio-fg",
+      "rinse-fm",
+      "ibiza-global-radio",
+      "technobase-fm",
+      "intergalactic-fm-disco-fetish"
+     ]
+    },
+    {
+     "id": "focus",
+     "name": "Focus",
+     "emoji": "🎯",
+     "subtitle": "Few words, steady flow",
+     "stationIDs": [
+      "nts-slow-focus",
+      "fip-electro",
+      "nightride-fm-chillsynth",
+      "nts-low-key",
+      "fluxfm-chillhop",
+      "intergalactic-fm-the-dream-machine",
+      "nightwave-plaza",
+      "post-rock-nation-radio",
+      "ambient-modern",
+      "fluxfm-chillout-radio"
+     ]
+    },
+    {
+     "id": "reading",
+     "name": "Read",
+     "emoji": "📖",
+     "subtitle": "Quiet music for long pages",
+     "stationIDs": [
+      "radio-swiss-classic",
+      "venice-classic-radio",
+      "abc-classic-2",
+      "france-musique-la-baroque",
+      "france-musique-classique-easy",
+      "nrk-klassisk",
+      "nts-sheet-music",
+      "radio-batuta-classicos",
+      "wcpe-the-classical-station",
+      "france-musique-ocora-musiques-du-monde"
+     ]
+    },
+    {
+     "id": "cafe",
+     "name": "Café",
+     "emoji": "☕",
+     "subtitle": "Warm sounds from around the world",
+     "stationIDs": [
+      "radio-swiss-jazz",
+      "tsf-jazz",
+      "radio-batuta-mpb",
+      "nts-poolside",
+      "fip-monde-fip-world",
+      "radio-alhara",
+      "dr-p8-jazz",
+      "radio-paradise-global-mix",
+      "worldwide-fm",
+      "jazz-sakura"
+     ]
+    },
+    {
+     "id": "sleep",
+     "name": "Sleep",
+     "emoji": "🌙",
+     "subtitle": "No talk, no ads, just drift",
+     "stationIDs": [
+      "ambient-sleeping-pill",
+      "radio-paradise-serenity",
+      "nts-field-recordings",
+      "ambiland-spatial",
+      "ambient-fm",
+      "cafe-del-mar-calm",
+      "ambiland-live",
+      "fluxfm-traumerei",
+      "mynoise-pure-nature",
+      "isekoi-radio-non-stop-ambient"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "nightlife",
+   "title": "Nightlife",
+   "order": 2,
+   "items": [
+    {
+     "id": "ibiza",
+     "name": "Ibiza",
+     "emoji": "🏝️",
+     "subtitle": "Sunset to sunrise on the island",
+     "stationIDs": [
+      "ibiza-sonica",
+      "cafe-del-mar-radio",
+      "pure-ibiza-radio",
+      "ibiza-live-radio",
+      "blue-marlin-ibiza"
+     ]
+    },
+    {
+     "id": "miami",
+     "name": "Miami",
+     "emoji": "🌴",
+     "subtitle": "Latin nights and South Beach",
+     "stationIDs": [
+      "zeta-92-3",
+      "ritmo-95-7",
+      "el-zol-106-7",
+      "revolution-93-5",
+      "miami-beach-radio"
+     ]
+    },
+    {
+     "id": "berlin",
+     "name": "Berlin",
+     "emoji": "🌃",
+     "subtitle": "Techno and club radio",
+     "stationIDs": [
+      "refuge-worldwide",
+      "fluxfm-sound-of-berlin",
+      "fluxfm-techno-underground",
+      "98-8-kiss-fm-berlin",
+      "cashmere-radio"
+     ]
+    },
+    {
+     "id": "mykonos",
+     "name": "Mykonos",
+     "emoji": "🏖️",
+     "subtitle": "Beach house by the Aegean",
+     "stationIDs": [
+      "mykonos-live-radio",
+      "cavo-paradiso-radio",
+      "venus-mykonos"
+     ]
+    }
+   ]
   }
  ]
 }
