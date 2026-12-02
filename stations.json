@@ -1,7 +1,7 @@
 {
  "schemaVersion": 1,
- "version": "2026-12-02T01:54:48Z",
- "generatedAt": "2026-12-02T01:54:48Z",
+ "version": "2026-12-02T06:22:11Z",
+ "generatedAt": "2026-12-02T06:22:11Z",
  "stations": [
   {
    "id": "kexp",
@@ -182,7 +182,7 @@
    "health": {
     "status": "ok",
     "consecutiveFailures": 0,
-    "logo": "broken",
+    "logo": "ok",
     "checkedAt": "2026-12-01T19:19:42Z",
     "nightly": false
    }
@@ -203,7 +203,7 @@
    "health": {
     "status": "ok",
     "consecutiveFailures": 0,
-    "logo": "broken",
+    "logo": "ok",
     "checkedAt": "2026-12-01T19:19:42Z",
     "nightly": false
    }
@@ -226,7 +226,7 @@
    "health": {
     "status": "ok",
     "consecutiveFailures": 0,
-    "logo": "broken",
+    "logo": "ok",
     "checkedAt": "2026-12-01T19:19:42Z",
     "nightly": false
    }
@@ -249,7 +249,7 @@
    "health": {
     "status": "ok",
     "consecutiveFailures": 0,
-    "logo": "broken",
+    "logo": "ok",
     "checkedAt": "2026-12-01T19:19:42Z",
     "nightly": false
    }
@@ -270,7 +270,7 @@
    "health": {
     "status": "ok",
     "consecutiveFailures": 0,
-    "logo": "broken",
+    "logo": "ok",
     "checkedAt": "2026-12-01T19:19:42Z",
     "nightly": false
    }
@@ -291,7 +291,7 @@
    "health": {
     "status": "ok",
     "consecutiveFailures": 0,
-    "logo": "broken",
+    "logo": "ok",
     "checkedAt": "2026-12-01T19:19:42Z",
     "nightly": false
    }
@@ -312,7 +312,7 @@
    "health": {
     "status": "ok",
     "consecutiveFailures": 0,
-    "logo": "broken",
+    "logo": "ok",
     "checkedAt": "2026-12-01T19:19:42Z",
     "nightly": false
    }
@@ -334,7 +334,7 @@
    "health": {
     "status": "ok",
     "consecutiveFailures": 0,
-    "logo": "broken",
+    "logo": "ok",
     "checkedAt": "2026-12-01T19:19:42Z",
     "nightly": false
    }
@@ -357,7 +357,7 @@
    "health": {
     "status": "ok",
     "consecutiveFailures": 0,
-    "logo": "broken",
+    "logo": "ok",
     "checkedAt": "2026-12-01T19:19:42Z",
     "nightly": false
    }
@@ -380,7 +380,7 @@
    "health": {
     "status": "ok",
     "consecutiveFailures": 0,
-    "logo": "broken",
+    "logo": "ok",
     "checkedAt": "2026-12-01T19:19:42Z",
     "nightly": false
    }
@@ -402,7 +402,7 @@
    "health": {
     "status": "ok",
     "consecutiveFailures": 0,
-    "logo": "broken",
+    "logo": "ok",
     "checkedAt": "2026-12-01T19:19:42Z",
     "nightly": false
    }
@@ -425,7 +425,7 @@
    "health": {
     "status": "ok",
     "consecutiveFailures": 0,
-    "logo": "broken",
+    "logo": "ok",
     "checkedAt": "2026-12-01T19:19:42Z",
     "nightly": false
    }
@@ -448,7 +448,7 @@
    "health": {
     "status": "ok",
     "consecutiveFailures": 0,
-    "logo": "broken",
+    "logo": "ok",
     "checkedAt": "2026-12-01T19:19:42Z",
     "nightly": false
    }
@@ -470,7 +470,7 @@
    "health": {
     "status": "ok",
     "consecutiveFailures": 0,
-    "logo": "broken",
+    "logo": "ok",
     "checkedAt": "2026-12-01T19:19:42Z",
     "nightly": false
    }
@@ -492,7 +492,7 @@
    "health": {
     "status": "ok",
     "consecutiveFailures": 0,
-    "logo": "broken",
+    "logo": "ok",
     "checkedAt": "2026-12-01T19:19:42Z",
     "nightly": false
    }
@@ -513,7 +513,7 @@
    "health": {
     "status": "ok",
     "consecutiveFailures": 0,
-    "logo": "broken",
+    "logo": "ok",
     "checkedAt": "2026-12-01T19:19:42Z",
     "nightly": false
    }
@@ -534,7 +534,7 @@
    "health": {
     "status": "ok",
     "consecutiveFailures": 0,
-    "logo": "broken",
+    "logo": "ok",
     "checkedAt": "2026-12-01T19:19:42Z",
     "nightly": false
    }
@@ -555,7 +555,7 @@
    "health": {
     "status": "ok",
     "consecutiveFailures": 0,
-    "logo": "broken",
+    "logo": "ok",
     "checkedAt": "2026-12-01T19:19:42Z",
     "nightly": false
    }
@@ -576,7 +576,7 @@
    "health": {
     "status": "ok",
     "consecutiveFailures": 0,
-    "logo": "broken",
+    "logo": "ok",
     "checkedAt": "2026-12-01T19:19:42Z",
     "nightly": false
    }
@@ -597,7 +597,7 @@
    "health": {
     "status": "ok",
     "consecutiveFailures": 0,
-    "logo": "broken",
+    "logo": "ok",
     "checkedAt": "2026-12-01T19:19:42Z",
     "nightly": false
    }
@@ -618,7 +618,7 @@
    "health": {
     "status": "ok",
     "consecutiveFailures": 0,
-    "logo": "generated",
+    "logo": "ok",
     "checkedAt": "2026-12-01T19:19:42Z",
     "nightly": false
    }
@@ -639,7 +639,7 @@
    "health": {
     "status": "ok",
     "consecutiveFailures": 0,
-    "logo": "generated",
+    "logo": "ok",
     "checkedAt": "2026-12-01T19:19:42Z",
     "nightly": false
    }
@@ -660,7 +660,7 @@
    "health": {
     "status": "ok",
     "consecutiveFailures": 0,
-    "logo": "broken",
+    "logo": "ok",
     "checkedAt": "2026-12-01T19:19:42Z",
     "nightly": false
    }
@@ -681,7 +681,7 @@
    "health": {
     "status": "ok",
     "consecutiveFailures": 0,
-    "logo": "broken",
+    "logo": "ok",
     "checkedAt": "2026-12-01T19:19:42Z",
     "nightly": false
    }
@@ -701,7 +701,7 @@
    "health": {
     "status": "ok",
     "consecutiveFailures": 0,
-    "logo": "generated",
+    "logo": "ok",
     "checkedAt": "2026-12-01T19:19:42Z",
     "nightly": false
    }
@@ -722,7 +722,7 @@
    "health": {
     "status": "ok",
     "consecutiveFailures": 0,
-    "logo": "broken",
+    "logo": "ok",
     "checkedAt": "2026-12-01T19:19:42Z",
     "nightly": false
    }
@@ -733,9 +733,8 @@
    "country": "IT",
    "genre": "Chill / Lounge",
    "streamURL": "https://stream2.xdevel.com/audio0s975809-423/stream/icecast.audio",
-   "logoURL": null,
+   "logoURL": "https://kaansibay.github.io/radio-catalogue/logos/lifegate-sound.png?v=e14e66d47fe2",
    "note": null,
-   "logoStyle": "generated",
    "curatorNote": "Calm Milan sounds, no chatter",
    "city": "Lombardy",
    "network": "LifeGate",
@@ -745,7 +744,7 @@
    "health": {
     "status": "ok",
     "consecutiveFailures": 0,
-    "logo": "generated",
+    "logo": "ok",
     "checkedAt": "2026-12-01T19:19:42Z",
     "nightly": false
    }
@@ -766,7 +765,7 @@
    "health": {
     "status": "ok",
     "consecutiveFailures": 0,
-    "logo": "broken",
+    "logo": "ok",
     "checkedAt": "2026-12-01T19:19:42Z",
     "nightly": false
    }
@@ -786,7 +785,7 @@
    "health": {
     "status": "ok",
     "consecutiveFailures": 0,
-    "logo": "broken",
+    "logo": "ok",
     "checkedAt": "2026-12-01T19:19:42Z",
     "nightly": false
    }
@@ -806,7 +805,7 @@
    "health": {
     "status": "ok",
     "consecutiveFailures": 0,
-    "logo": "generated",
+    "logo": "ok",
     "checkedAt": "2026-12-01T19:19:42Z",
     "nightly": false
    }
@@ -827,7 +826,7 @@
    "health": {
     "status": "ok",
     "consecutiveFailures": 0,
-    "logo": "generated",
+    "logo": "ok",
     "checkedAt": "2026-12-01T19:19:42Z",
     "nightly": false
    }
@@ -849,7 +848,7 @@
    "health": {
     "status": "ok",
     "consecutiveFailures": 0,
-    "logo": "broken",
+    "logo": "ok",
     "checkedAt": "2026-12-01T19:19:42Z",
     "nightly": false
    }
@@ -860,9 +859,8 @@
    "country": "BR",
    "genre": "MPB / Eclectic",
    "streamURL": "https://flow.emm.usp.br:8008/radiousp-128.mp3",
-   "logoURL": null,
+   "logoURL": "https://kaansibay.github.io/radio-catalogue/logos/radio-usp.png?v=b6194b8fde2a",
    "note": null,
-   "logoStyle": "generated",
    "curatorNote": "São Paulo university radio",
    "founded": "1977",
    "city": "São Paulo",
@@ -873,7 +871,7 @@
    "health": {
     "status": "ok",
     "consecutiveFailures": 0,
-    "logo": "generated",
+    "logo": "ok",
     "checkedAt": "2026-12-01T19:19:42Z",
     "nightly": false
    }
@@ -884,9 +882,8 @@
    "country": "MX",
    "genre": "Jazz",
    "streamURL": "https://s2.mexside.net/8014/stream",
-   "logoURL": null,
+   "logoURL": "https://kaansibay.github.io/radio-catalogue/logos/horizonte-107-9.png?v=a4d9188501ec",
    "note": null,
-   "logoStyle": "generated",
    "curatorNote": "Mexico City's jazz station",
    "founded": "2000",
    "city": "Mexico City",
@@ -897,7 +894,7 @@
    "health": {
     "status": "ok",
     "consecutiveFailures": 0,
-    "logo": "generated",
+    "logo": "ok",
     "checkedAt": "2026-12-01T19:19:42Z",
     "nightly": false
    }
@@ -908,9 +905,8 @@
    "country": "MX",
    "genre": "Classical",
    "streamURL": "https://s2.mexside.net/8016/stream",
-   "logoURL": null,
+   "logoURL": "https://kaansibay.github.io/radio-catalogue/logos/opus-94.png?v=f30b10c650ea",
    "note": null,
-   "logoStyle": "generated",
    "curatorNote": "Mexico's public classical FM",
    "founded": "1986",
    "city": "Mexico City",
@@ -921,7 +917,7 @@
    "health": {
     "status": "ok",
     "consecutiveFailures": 0,
-    "logo": "generated",
+    "logo": "ok",
     "checkedAt": "2026-12-01T19:19:42Z",
     "nightly": false
    }
@@ -944,7 +940,7 @@
    "health": {
     "status": "ok",
     "consecutiveFailures": 0,
-    "logo": "generated",
+    "logo": "ok",
     "checkedAt": "2026-12-01T19:19:42Z",
     "nightly": false
    }
@@ -965,7 +961,7 @@
    "health": {
     "status": "ok",
     "consecutiveFailures": 0,
-    "logo": "broken",
+    "logo": "ok",
     "checkedAt": "2026-12-01T19:19:42Z",
     "nightly": false
    }
@@ -1137,7 +1133,7 @@
    "health": {
     "status": "ok",
     "consecutiveFailures": 0,
-    "logo": "generated",
+    "logo": "ok",
     "checkedAt": "2026-12-01T19:19:42Z",
     "nightly": false
    }
@@ -1232,7 +1228,7 @@
    "health": {
     "status": "ok",
     "consecutiveFailures": 0,
-    "logo": "generated",
+    "logo": "ok",
     "checkedAt": "2026-12-01T19:19:42Z",
     "nightly": false
    }
@@ -1474,7 +1470,7 @@
    "health": {
     "status": "ok",
     "consecutiveFailures": 0,
-    "logo": "generated",
+    "logo": "ok",
     "checkedAt": "2026-12-01T19:19:42Z",
     "nightly": false
    }
@@ -1662,7 +1658,7 @@
    "health": {
     "status": "ok",
     "consecutiveFailures": 0,
-    "logo": "generated",
+    "logo": "ok",
     "checkedAt": "2026-12-01T19:19:42Z",
     "nightly": false
    }
@@ -1686,7 +1682,7 @@
    "health": {
     "status": "ok",
     "consecutiveFailures": 0,
-    "logo": "generated",
+    "logo": "ok",
     "checkedAt": "2026-12-01T19:19:42Z",
     "nightly": false
    }
@@ -1761,7 +1757,7 @@
    "health": {
     "status": "ok",
     "consecutiveFailures": 0,
-    "logo": "generated",
+    "logo": "ok",
     "checkedAt": "2026-12-01T19:19:42Z",
     "nightly": false
    }
@@ -1811,7 +1807,7 @@
    "health": {
     "status": "ok",
     "consecutiveFailures": 0,
-    "logo": "generated",
+    "logo": "ok",
     "checkedAt": "2026-12-01T19:19:42Z",
     "nightly": false
    }
@@ -1859,7 +1855,7 @@
    "health": {
     "status": "ok",
     "consecutiveFailures": 0,
-    "logo": "generated",
+    "logo": "ok",
     "checkedAt": "2026-12-01T19:19:42Z",
     "nightly": false
    }
@@ -1919,9 +1915,8 @@
    "country": "PS",
    "genre": "Arabic / Eclectic",
    "streamURL": "https://stream.radioalhara.net/ra",
-   "logoURL": null,
+   "logoURL": "https://kaansibay.github.io/radio-catalogue/logos/radio-alhara.png?v=df836a8fadc1",
    "note": null,
-   "logoStyle": "generated",
    "moods": [
     "cafe"
    ],
@@ -1933,7 +1928,7 @@
    "health": {
     "status": "ok",
     "consecutiveFailures": 0,
-    "logo": "generated",
+    "logo": "ok",
     "checkedAt": "2026-12-01T19:19:42Z",
     "nightly": false
    }
@@ -1958,7 +1953,7 @@
    "health": {
     "status": "ok",
     "consecutiveFailures": 0,
-    "logo": "generated",
+    "logo": "ok",
     "checkedAt": "2026-12-01T19:19:42Z",
     "nightly": false
    }
@@ -2030,7 +2025,7 @@
    "health": {
     "status": "ok",
     "consecutiveFailures": 0,
-    "logo": "generated",
+    "logo": "ok",
     "checkedAt": "2026-12-01T19:19:42Z",
     "nightly": false
    }
@@ -2246,7 +2241,7 @@
    "health": {
     "status": "ok",
     "consecutiveFailures": 0,
-    "logo": "broken",
+    "logo": "ok",
     "checkedAt": "2026-12-01T19:19:42Z",
     "nightly": false
    }
@@ -2257,9 +2252,8 @@
    "country": "INT",
    "genre": "Atmospheric DnB",
    "streamURL": "https://stream.brokenbeats.net/tune",
-   "logoURL": null,
+   "logoURL": "https://kaansibay.github.io/radio-catalogue/logos/brokenbeats.png?v=7b39b4a0a593",
    "note": null,
-   "logoStyle": "generated",
    "moods": [
     "workout"
    ],
@@ -2270,7 +2264,7 @@
    "health": {
     "status": "ok",
     "consecutiveFailures": 0,
-    "logo": "generated",
+    "logo": "ok",
     "checkedAt": "2026-12-01T19:19:42Z",
     "nightly": false
    }
@@ -2293,7 +2287,7 @@
    "health": {
     "status": "ok",
     "consecutiveFailures": 0,
-    "logo": "broken",
+    "logo": "ok",
     "checkedAt": "2026-12-01T19:19:42Z",
     "nightly": false
    }
@@ -2316,7 +2310,7 @@
    "health": {
     "status": "ok",
     "consecutiveFailures": 0,
-    "logo": "broken",
+    "logo": "ok",
     "checkedAt": "2026-12-01T19:19:42Z",
     "nightly": false
    }
@@ -2700,10 +2694,9 @@
    "country": "ES",
    "genre": "Beach club / House",
    "streamURL": "https://ibizasonica.streaming-pro.com:8001/bluemarlin",
-   "logoURL": null,
+   "logoURL": "https://kaansibay.github.io/radio-catalogue/logos/blue-marlin-ibiza.png?v=a545b75c3d0f",
    "note": null,
    "curatorNote": "Cala Jondal beach club sessions",
-   "logoStyle": "generated",
    "city": "Ibiza",
    "network": "Blue Marlin Ibiza",
    "frequency": "online",
@@ -2712,7 +2705,7 @@
    "health": {
     "status": "ok",
     "consecutiveFailures": 0,
-    "logo": "generated",
+    "logo": "ok",
     "checkedAt": "2026-12-01T19:19:42Z",
     "nightly": false
    }
@@ -2872,9 +2865,8 @@
    "country": "ES",
    "genre": "Balearic lounge",
    "streamURL": "https://server31435.streamplus.de/;stream.mp3",
-   "logoURL": null,
+   "logoURL": "https://kaansibay.github.io/radio-catalogue/logos/delicious-beach.png?v=4ff77b4b9aaa",
    "note": null,
-   "logoStyle": "generated",
    "curatorNote": "Formentera beach-bar Balearic",
    "city": "Formentera",
    "frequency": "online",
@@ -2883,7 +2875,7 @@
    "health": {
     "status": "ok",
     "consecutiveFailures": 0,
-    "logo": "generated",
+    "logo": "ok",
     "checkedAt": "2026-12-01T19:19:42Z",
     "nightly": false
    }
@@ -2905,7 +2897,7 @@
    "health": {
     "status": "ok",
     "consecutiveFailures": 0,
-    "logo": "broken",
+    "logo": "ok",
     "checkedAt": "2026-12-01T19:19:42Z",
     "nightly": false
    }
@@ -2927,7 +2919,7 @@
    "health": {
     "status": "ok",
     "consecutiveFailures": 0,
-    "logo": "broken",
+    "logo": "ok",
     "checkedAt": "2026-12-01T19:19:42Z",
     "nightly": false
    }
@@ -2944,7 +2936,7 @@
    "health": {
     "status": "ok",
     "consecutiveFailures": 0,
-    "logo": "generated",
+    "logo": "ok",
     "checkedAt": "2026-12-01T19:19:42Z",
     "nightly": false
    }
@@ -2961,7 +2953,7 @@
    "health": {
     "status": "ok",
     "consecutiveFailures": 0,
-    "logo": "broken",
+    "logo": "ok",
     "checkedAt": "2026-12-01T19:19:42Z",
     "nightly": false
    }
@@ -2983,7 +2975,7 @@
    "health": {
     "status": "ok",
     "consecutiveFailures": 0,
-    "logo": "broken",
+    "logo": "ok",
     "checkedAt": "2026-12-01T19:19:42Z",
     "nightly": false
    }
@@ -3004,7 +2996,7 @@
    "health": {
     "status": "ok",
     "consecutiveFailures": 0,
-    "logo": "generated",
+    "logo": "ok",
     "checkedAt": "2026-12-01T19:19:42Z",
     "nightly": false
    }
@@ -3024,7 +3016,7 @@
    "health": {
     "status": "ok",
     "consecutiveFailures": 0,
-    "logo": "broken",
+    "logo": "ok",
     "checkedAt": "2026-12-01T19:19:42Z",
     "nightly": false
    }
@@ -3045,7 +3037,7 @@
    "health": {
     "status": "ok",
     "consecutiveFailures": 0,
-    "logo": "broken",
+    "logo": "ok",
     "checkedAt": "2026-12-01T19:19:42Z",
     "nightly": false
    }
@@ -3067,7 +3059,7 @@
    "health": {
     "status": "ok",
     "consecutiveFailures": 0,
-    "logo": "broken",
+    "logo": "ok",
     "checkedAt": "2026-12-01T19:19:42Z",
     "nightly": false
    }
