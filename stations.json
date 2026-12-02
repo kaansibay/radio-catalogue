@@ -1,7 +1,7 @@
 {
  "schemaVersion": 1,
- "version": "2026-12-01T19:19:42Z",
- "generatedAt": "2026-12-01T19:19:42Z",
+ "version": "2026-12-02T01:54:48Z",
+ "generatedAt": "2026-12-02T01:54:48Z",
  "stations": [
   {
    "id": "kexp",
@@ -608,9 +608,8 @@
    "country": "FR",
    "genre": "Jazz",
    "streamURL": "https://icecast.radiofrance.fr/francemusiquelajazz-hifi.aac",
-   "logoURL": null,
+   "logoURL": "https://kaansibay.github.io/radio-catalogue/logos/france-musique-la-jazz.png?v=11298fd4cab8",
    "note": null,
-   "logoStyle": "generated",
    "curatorNote": "France Musique's jazz channel",
    "network": "Radio France",
    "frequency": "online",
@@ -630,9 +629,8 @@
    "country": "FR",
    "genre": "Contemporary classical",
    "streamURL": "https://icecast.radiofrance.fr/francemusiquelacontemporaine-hifi.aac",
-   "logoURL": null,
+   "logoURL": "https://kaansibay.github.io/radio-catalogue/logos/france-musique-la-contemporaine.png?v=11298fd4cab8",
    "note": null,
-   "logoStyle": "generated",
    "curatorNote": "Living composers, nonstop",
    "network": "Radio France",
    "frequency": "online",
@@ -694,9 +692,8 @@
    "country": "IT",
    "genre": "Lounge / Soul",
    "streamURL": "https://stream.rcs.revma.com/fxp289cp81uvv",
-   "logoURL": null,
+   "logoURL": "https://kaansibay.github.io/radio-catalogue/logos/mc2.png?v=dcc8568d9175",
    "note": null,
-   "logoStyle": "generated",
    "curatorNote": "Milan's lounge and soul radio",
    "city": "Milan",
    "website": "https://www.rmc2.net",
@@ -800,9 +797,8 @@
    "country": "IT",
    "genre": "Indie / Eclectic",
    "streamURL": "https://nr9.newradio.it/proxy/ebaruffa?mp=/stream",
-   "logoURL": null,
+   "logoURL": "https://kaansibay.github.io/radio-catalogue/logos/neu-radio.png?v=8a347c47e255",
    "note": null,
-   "logoStyle": "generated",
    "curatorNote": "Italian indie, wide open",
    "frequency": "online",
    "website": "https://www.neuradio.it/",
@@ -821,9 +817,8 @@
    "country": "BR",
    "genre": "Classical",
    "streamURL": "https://radiomecfm-stream.ebc.com.br/ebc/radiomecfm/MEC_FM-mp4a_277200_eng=20000.m3u8",
-   "logoURL": null,
+   "logoURL": "https://kaansibay.github.io/radio-catalogue/logos/radio-mec-fm.png?v=333a19a0a1c7",
    "note": null,
-   "logoStyle": "generated",
    "curatorNote": "Rio's public classical radio",
    "city": "Rio de Janeiro",
    "network": "Empresa Brasil de Comunicação (EBC)",
@@ -937,9 +932,8 @@
    "country": "MX",
    "genre": "Alternative",
    "streamURL": "https://s2.mexside.net/8002/stream",
-   "logoURL": null,
+   "logoURL": "https://kaansibay.github.io/radio-catalogue/logos/reactor-105-7.png?v=3fce21fb658e",
    "note": null,
-   "logoStyle": "generated",
    "curatorNote": "CDMX public alt-rock radio",
    "founded": "1969",
    "city": "Mexico City",
@@ -1129,9 +1123,8 @@
    "country": "UK",
    "genre": "Psych / Rock",
    "streamURL": "https://stream-mixtape-geo.ntslive.net/mixtape6",
-   "logoURL": null,
+   "logoURL": "https://kaansibay.github.io/radio-catalogue/logos/nts-memory-lane.png?v=996cbebdf51b",
    "note": null,
-   "logoStyle": "generated",
    "moods": [
     "drive"
    ],
@@ -1227,9 +1220,8 @@
    "country": "INT",
    "genre": "Drum & bass",
    "streamURL": "https://bassdrive.radioca.st/stream",
-   "logoURL": null,
+   "logoURL": "https://kaansibay.github.io/radio-catalogue/logos/bassdrive.png?v=8860de354cee",
    "note": null,
-   "logoStyle": "generated",
    "moods": [
     "workout"
    ],
@@ -1468,9 +1460,8 @@
    "country": "UK",
    "genre": "Lo-fi hip-hop",
    "streamURL": "https://stream-mixtape-geo.ntslive.net/mixtape2",
-   "logoURL": null,
+   "logoURL": "https://kaansibay.github.io/radio-catalogue/logos/nts-low-key.png?v=996cbebdf51b",
    "note": null,
-   "logoStyle": "generated",
    "moods": [
     "focus"
    ],
@@ -1658,9 +1649,8 @@
    "country": "FR",
    "genre": "Baroque",
    "streamURL": "https://icecast.radiofrance.fr/francemusiquebaroque-hifi.aac",
-   "logoURL": null,
+   "logoURL": "https://kaansibay.github.io/radio-catalogue/logos/france-musique-la-baroque.png?v=11298fd4cab8",
    "note": null,
-   "logoStyle": "generated",
    "moods": [
     "reading"
    ],
@@ -1683,9 +1673,8 @@
    "country": "FR",
    "genre": "Classical",
    "streamURL": "https://icecast.radiofrance.fr/francemusiqueeasyclassique-hifi.aac",
-   "logoURL": null,
+   "logoURL": "https://kaansibay.github.io/radio-catalogue/logos/france-musique-classique-easy.png?v=11298fd4cab8",
    "note": null,
-   "logoStyle": "generated",
    "moods": [
     "reading"
    ],
@@ -1758,9 +1747,8 @@
    "country": "BR",
    "genre": "Classical",
    "streamURL": "https://classicoims.out.airtime.pro/classicoims_a",
-   "logoURL": null,
+   "logoURL": "https://kaansibay.github.io/radio-catalogue/logos/radio-batuta-classicos.png?v=9a36ce4bbc16",
    "note": null,
-   "logoStyle": "generated",
    "moods": [
     "reading"
    ],
@@ -1810,9 +1798,8 @@
    "country": "FR",
    "genre": "World traditional",
    "streamURL": "https://icecast.radiofrance.fr/francemusiqueocoramonde-hifi.aac",
-   "logoURL": null,
+   "logoURL": "https://kaansibay.github.io/radio-catalogue/logos/france-musique-ocora-musiques-du-monde.png?v=11298fd4cab8",
    "note": null,
-   "logoStyle": "generated",
    "moods": [
     "reading"
    ],
@@ -1858,9 +1845,8 @@
    "country": "BR",
    "genre": "MPB / Samba",
    "streamURL": "https://radioims.out.airtime.pro/radioims_a",
-   "logoURL": null,
+   "logoURL": "https://kaansibay.github.io/radio-catalogue/logos/radio-batuta-mpb.png?v=9a36ce4bbc16",
    "note": null,
-   "logoStyle": "generated",
    "moods": [
     "cafe"
    ],
@@ -1958,9 +1944,8 @@
    "country": "DK",
    "genre": "Jazz",
    "streamURL": "https://live-icy.dr.dk/A/A22H.mp3",
-   "logoURL": null,
+   "logoURL": "https://kaansibay.github.io/radio-catalogue/logos/dr-p8-jazz.png?v=46d1fe5bb89f",
    "note": null,
-   "logoStyle": "generated",
    "moods": [
     "cafe"
    ],
@@ -2033,9 +2018,8 @@
    "country": "JP",
    "genre": "Japanese jazz",
    "streamURL": "https://kathy.torontocast.com:3330/;",
-   "logoURL": null,
+   "logoURL": "https://kaansibay.github.io/radio-catalogue/logos/jazz-sakura.png?v=812876fac34c",
    "note": null,
-   "logoStyle": "generated",
    "moods": [
     "cafe"
    ],
@@ -2954,9 +2938,8 @@
    "country": "UK",
    "genre": "Jazz-funk / Soul",
    "streamURL": "https://s2.radio.co/s22ae5a8a6/listen",
-   "logoURL": null,
+   "logoURL": "https://kaansibay.github.io/radio-catalogue/logos/jfsr-jazz-funk-soul-radio.png?v=b91b0d94fb7a",
    "note": null,
-   "logoStyle": "generated",
    "curatorNote": "Jazz-funk and soul at 320k",
    "health": {
     "status": "ok",
@@ -3011,9 +2994,8 @@
    "country": "GH",
    "genre": "Global",
    "streamURL": "https://oroko-radio.radiocult.fm/stream",
-   "logoURL": null,
+   "logoURL": "https://kaansibay.github.io/radio-catalogue/logos/oroko-radio.png?v=b3c7d7a4e1b6",
    "note": null,
-   "logoStyle": "generated",
    "curatorNote": "Accra's independent radio",
    "city": "Accra",
    "frequency": "online",
