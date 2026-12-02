@@ -1,7 +1,7 @@
 {
  "schemaVersion": 1,
- "version": "2026-12-02T16:28:24Z",
- "generatedAt": "2026-12-02T16:28:24Z",
+ "version": "2026-12-02T16:34:26Z",
+ "generatedAt": "2026-12-02T16:34:26Z",
  "stations": [
   {
    "id": "kexp",
@@ -1085,7 +1085,7 @@
    "country": "AU",
    "genre": "Jazz",
    "streamURL": "https://streaming.abc-cdn.net.au/audio/hls/abcjazz.m3u8",
-   "logoURL": "https://kaansibay.github.io/radio-catalogue/logos/abc-jazz.png?v=f9bcb1bb6366",
+   "logoURL": "https://kaansibay.github.io/radio-catalogue/logos/abc-jazz.png?v=ad4bbe792ec9",
    "note": null,
    "curatorNote": "Jazz, music only",
    "network": "Australian Broadcasting Corporation",
@@ -2499,7 +2499,11 @@
       "lyl-radio",
       "radio-raheem",
       "radio-80000",
-      "radio-relativa"
+      "radio-relativa",
+      "the-current",
+      "wfuv",
+      "wyep",
+      "88nine"
      ]
     }
    ]
@@ -2524,7 +2528,9 @@
       "nts-memory-lane",
       "bytefm",
       "radio-meuh",
-      "dandelion-radio"
+      "dandelion-radio",
+      "the-current",
+      "fm4"
      ]
     },
     {
@@ -2542,7 +2548,8 @@
       "ibiza-global-radio",
       "intergalactic-fm-disco-fetish",
       "radio-quantica",
-      "brokenbeats"
+      "brokenbeats",
+      "88nine"
      ]
     },
     {
@@ -2560,7 +2567,8 @@
       "post-rock-nation-radio",
       "ambient-modern",
       "new-sounds",
-      "psyndora-chillout"
+      "psyndora-chillout",
+      "abc-jazz"
      ]
     },
     {
@@ -2578,7 +2586,8 @@
       "nts-sheet-music",
       "radio-batuta-classicos",
       "wcpe-the-classical-station",
-      "france-musique-ocora-musiques-du-monde"
+      "france-musique-ocora-musiques-du-monde",
+      "nrk-jazz"
      ]
     },
     {
@@ -2596,7 +2605,8 @@
       "radio-paradise-global-mix",
       "worldwide-fm",
       "jazz-sakura",
-      "lounge-radio-com"
+      "lounge-radio-com",
+      "wfuv"
      ]
     },
     {
@@ -2680,7 +2690,9 @@
       "france-musique-la-jazz",
       "radio-swiss-jazz",
       "dr-p8-jazz",
-      "jazz-sakura"
+      "jazz-sakura",
+      "nrk-jazz",
+      "abc-jazz"
      ]
     },
     {
