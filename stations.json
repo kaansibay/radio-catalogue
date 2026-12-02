@@ -1,7 +1,7 @@
 {
  "schemaVersion": 1,
- "version": "2026-12-02T06:22:11Z",
- "generatedAt": "2026-12-02T06:22:11Z",
+ "version": "2026-12-02T16:28:24Z",
+ "generatedAt": "2026-12-02T16:28:24Z",
  "stations": [
   {
    "id": "kexp",
@@ -519,6 +519,98 @@
    }
   },
   {
+   "id": "the-current",
+   "name": "The Current",
+   "country": "US",
+   "genre": "Indie / AAA",
+   "streamURL": "https://current.stream.publicradio.org/current.mp3",
+   "logoURL": "https://kaansibay.github.io/radio-catalogue/logos/the-current.png?v=6a71f9d697c5",
+   "note": null,
+   "curatorNote": "Minnesota's music station",
+   "founded": "2005",
+   "city": "Saint Paul",
+   "network": "Minnesota Public Radio",
+   "frequency": "89.3 FM",
+   "website": "https://www.thecurrent.org/",
+   "about": "Minnesota Public Radio's music station, where the hosts pick the songs: indie, rock, hip-hop and local Minnesota artists side by side. Named the best non-commercial AAA station by FMQB four years running.",
+   "health": {
+    "status": "ok",
+    "consecutiveFailures": 0,
+    "logo": "ok",
+    "checkedAt": "2026-12-02T16:28:24Z",
+    "nightly": false
+   }
+  },
+  {
+   "id": "88nine",
+   "name": "88Nine Radio Milwaukee",
+   "country": "US",
+   "genre": "Hip-hop / Indie",
+   "streamURL": "https://wyms.streamguys1.com/live?platform=88nine",
+   "logoURL": "https://kaansibay.github.io/radio-catalogue/logos/88nine.png?v=f8ab67b5ee82",
+   "note": null,
+   "curatorNote": "Hip-hop, soul and indie from Milwaukee",
+   "founded": "2007",
+   "city": "Milwaukee",
+   "network": "Radio Milwaukee",
+   "frequency": "88.9 FM",
+   "website": "https://radiomilwaukee.org/",
+   "about": "A non-commercial Milwaukee station that mixes hip-hop, soul and indie, with a strong ear for local artists. Voted the best radio station in Milwaukee by the readers of the Shepherd Express.",
+   "health": {
+    "status": "ok",
+    "consecutiveFailures": 0,
+    "logo": "ok",
+    "checkedAt": "2026-12-02T16:28:24Z",
+    "nightly": false
+   }
+  },
+  {
+   "id": "wfuv",
+   "name": "WFUV",
+   "country": "US",
+   "genre": "AAA / Folk",
+   "streamURL": "https://onair.wfuv.org/onair-hi",
+   "logoURL": "https://kaansibay.github.io/radio-catalogue/logos/wfuv.png?v=f2dfb345c54d",
+   "note": null,
+   "curatorNote": "New York's public music station",
+   "founded": "1947",
+   "city": "New York",
+   "network": "Fordham University",
+   "frequency": "90.7 FM",
+   "website": "https://wfuv.org/",
+   "about": "Fordham University's public music station in New York: singer-songwriters, folk, rock and new artists, chosen by its hosts. Second on Paste's list of public radio stations you wish were in your town.",
+   "health": {
+    "status": "ok",
+    "consecutiveFailures": 0,
+    "logo": "ok",
+    "checkedAt": "2026-12-02T16:28:24Z",
+    "nightly": false
+   }
+  },
+  {
+   "id": "wyep",
+   "name": "WYEP",
+   "country": "US",
+   "genre": "AAA",
+   "streamURL": "https://wyep.org/stream",
+   "logoURL": "https://kaansibay.github.io/radio-catalogue/logos/wyep.png?v=07efb1e90c05",
+   "note": null,
+   "curatorNote": "Pittsburgh's independent music station",
+   "founded": "1974",
+   "city": "Pittsburgh",
+   "network": "Pittsburgh Community Broadcasting",
+   "frequency": "91.3 FM",
+   "website": "https://wyep.org/",
+   "about": "Pittsburgh's community music station, playing rock, folk, soul and new artists picked by its hosts. Named the best music station in Pittsburgh by the City Paper.",
+   "health": {
+    "status": "ok",
+    "consecutiveFailures": 0,
+    "logo": "ok",
+    "checkedAt": "2026-12-02T16:28:24Z",
+    "nightly": false
+   }
+  },
+  {
    "id": "radio-relativa",
    "name": "Radio Relativa",
    "country": "ES",
@@ -963,6 +1055,71 @@
     "consecutiveFailures": 0,
     "logo": "ok",
     "checkedAt": "2026-12-01T19:19:42Z",
+    "nightly": false
+   }
+  },
+  {
+   "id": "nrk-jazz",
+   "name": "NRK Jazz",
+   "country": "NO",
+   "genre": "Jazz",
+   "streamURL": "https://lyd.nrk.no/nrk_radio_jazz_mp3_h",
+   "logoURL": "https://kaansibay.github.io/radio-catalogue/logos/nrk-jazz.png?v=15ad76c74c1a",
+   "note": null,
+   "curatorNote": "Nordic jazz, all day",
+   "network": "NRK (Norwegian Broadcasting Corporation)",
+   "frequency": "Digital radio (DAB+) and online",
+   "website": "https://radio.nrk.no/direkte/jazz",
+   "about": "Norway's public jazz channel, playing jazz 24 hours a day, from the classics to new Nordic players.",
+   "health": {
+    "status": "ok",
+    "consecutiveFailures": 0,
+    "logo": "ok",
+    "checkedAt": "2026-12-02T16:28:24Z",
+    "nightly": false
+   }
+  },
+  {
+   "id": "abc-jazz",
+   "name": "ABC Jazz",
+   "country": "AU",
+   "genre": "Jazz",
+   "streamURL": "https://streaming.abc-cdn.net.au/audio/hls/abcjazz.m3u8",
+   "logoURL": "https://kaansibay.github.io/radio-catalogue/logos/abc-jazz.png?v=f9bcb1bb6366",
+   "note": null,
+   "curatorNote": "Jazz, music only",
+   "network": "Australian Broadcasting Corporation",
+   "frequency": "Digital radio (DAB+) and online",
+   "website": "https://www.abc.net.au/jazz",
+   "about": "The jazz channel of Australia's public broadcaster ABC. Jazz around the clock, from standards to Australian players, with no talk between the tracks.",
+   "health": {
+    "status": "ok",
+    "consecutiveFailures": 0,
+    "logo": "ok",
+    "checkedAt": "2026-12-02T16:28:24Z",
+    "nightly": false
+   }
+  },
+  {
+   "id": "fm4",
+   "name": "FM4",
+   "country": "AT",
+   "genre": "Alternative",
+   "streamURL": "https://orf-live.ors-shoutcast.at/fm4-q2a",
+   "logoURL": "https://kaansibay.github.io/radio-catalogue/logos/fm4.png?v=15c472552d3c",
+   "note": null,
+   "curatorNote": "Europe's ear for new music",
+   "founded": "1995",
+   "city": "Vienna",
+   "network": "ORF (Austrian Broadcasting Corporation)",
+   "frequency": "103.8 FM (Vienna)",
+   "website": "https://fm4.orf.at/",
+   "about": "Austria's alternative station from the public broadcaster ORF, in English and German. A reference in Europe for new indie, electronic and hip-hop.",
+   "health": {
+    "status": "ok",
+    "consecutiveFailures": 0,
+    "logo": "ok",
+    "checkedAt": "2026-12-02T16:28:24Z",
     "nightly": false
    }
   }
