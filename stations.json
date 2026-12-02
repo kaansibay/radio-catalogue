@@ -2822,6 +2822,24 @@
       "cavo-paradiso-radio",
       "venus-mykonos"
      ]
+    },
+    {
+     "id": "paris",
+     "name": "Paris",
+     "emoji": "🥐",
+     "subtitle": "French house and club sounds",
+     "stationIDs": [
+      "radio-fg-underground"
+     ]
+    },
+    {
+     "id": "tomorrowland",
+     "name": "Tomorrowland",
+     "emoji": "🎪",
+     "subtitle": "Festival radio from Boom, Belgium",
+     "stationIDs": [
+      "one-world-radio-daybreak"
+     ]
     }
    ],
    "emoji": "🪩"
