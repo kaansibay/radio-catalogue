@@ -1,7 +1,7 @@
 {
  "schemaVersion": 1,
- "version": "2026-12-02T17:02:38Z",
- "generatedAt": "2026-12-02T17:02:38Z",
+ "version": "2026-12-02T17:08:26Z",
+ "generatedAt": "2026-12-02T17:08:26Z",
  "stations": [
   {
    "id": "kexp",
@@ -2557,6 +2557,30 @@
    ]
   },
   {
+   "id": "christmas",
+   "title": "Christmas",
+   "order": 0,
+   "emoji": "🎄",
+   "window": {
+    "from": "12-01",
+    "to": "12-31"
+   },
+   "items": [
+    {
+     "id": "christmas",
+     "name": "Christmas",
+     "emoji": "🎄",
+     "subtitle": "Holiday music for December",
+     "stationIDs": [
+      "yourclassical-holiday",
+      "folk-alley-holiday",
+      "wqxr-holiday",
+      "jazz-radio-christmas-jazz"
+     ]
+    }
+   ]
+  },
+  {
    "id": "moods",
    "title": "Moods",
    "order": 1,
@@ -2661,6 +2685,29 @@
      ]
     },
     {
+     "id": "sunday",
+     "name": "Sunday",
+     "emoji": "🌤️",
+     "subtitle": "Slow, warm, acoustic",
+     "stationIDs": [
+      "folk-alley",
+      "folk-alley-classic-folk",
+      "radio-paradise-mellow-mix"
+     ]
+    },
+    {
+     "id": "dinner",
+     "name": "Dinner",
+     "emoji": "🍷",
+     "subtitle": "Evening jazz and soul",
+     "stationIDs": [
+      "cro-jazz",
+      "kcsm-jazz-91",
+      "fip-jazz",
+      "nts-feelings"
+     ]
+    },
+    {
      "id": "sleep",
      "name": "Sleep",
      "emoji": "🌙",
@@ -2680,9 +2727,64 @@
    "emoji": "🌈"
   },
   {
+   "id": "themes",
+   "title": "Themes",
+   "order": 2,
+   "emoji": "✨",
+   "items": [
+    {
+     "id": "decades",
+     "name": "Decades",
+     "emoji": "📻",
+     "subtitle": "The 60s to the 90s, by curators",
+     "stationIDs": [
+      "nova-classics",
+      "pinguin-classics",
+      "classic21-80s-new-wave",
+      "classic21-60s"
+     ]
+    },
+    {
+     "id": "film-tv",
+     "name": "Film & TV",
+     "emoji": "🎬",
+     "subtitle": "Scores from the screen",
+     "stationIDs": [
+      "france-musique-musiques-de-films",
+      "cinemix",
+      "classic-fm-movies"
+     ]
+    },
+    {
+     "id": "new-music",
+     "name": "New Music",
+     "emoji": "🌱",
+     "subtitle": "Fresh songs, found by people",
+     "stationIDs": [
+      "triple-j-unearthed",
+      "couleur3",
+      "amazing-radio",
+      "the-current",
+      "fm4",
+      "88nine"
+     ]
+    },
+    {
+     "id": "hits-now",
+     "name": "Hits Now",
+     "emoji": "🔥",
+     "subtitle": "What's big right now",
+     "stationIDs": [
+      "bbc-radio-1",
+      "triple-j"
+     ]
+    }
+   ]
+  },
+  {
    "id": "nightlife",
    "title": "Nightlife",
-   "order": 2,
+   "order": 3,
    "items": [
     {
      "id": "ibiza",
@@ -2727,7 +2829,7 @@
   {
    "id": "genres",
    "title": "Genres",
-   "order": 3,
+   "order": 4,
    "emoji": "🎼",
    "items": [
     {
