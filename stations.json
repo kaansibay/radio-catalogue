@@ -89,7 +89,7 @@
    "country": "FR",
    "genre": "Eclectic",
    "streamURL": "https://stream.radiofrance.fr/fip/fip.m3u8",
-   "logoURL": "https://kaansibay.github.io/radio-catalogue/logos/fip.png?v=ef1ef7d70929",
+   "logoURL": "https://kaansibay.github.io/radio-catalogue/logos/fip.png?v=0a0f71ce9d36",
    "note": "HLS",
    "founded": "1971",
    "city": "Paris",
@@ -110,7 +110,7 @@
    "country": "FR",
    "genre": "Eclectic",
    "streamURL": "https://novazz.ice.infomaniak.ch/novazz-128.mp3",
-   "logoURL": "https://kaansibay.github.io/radio-catalogue/logos/radio-nova.png?v=85093d42c3ad",
+   "logoURL": "https://kaansibay.github.io/radio-catalogue/logos/radio-nova.png?v=0f9f4c2b50f2",
    "note": null,
    "founded": "1981",
    "city": "Paris",
@@ -131,7 +131,7 @@
    "country": "BR",
    "genre": "MPB",
    "streamURL": "https://playerservices.streamtheworld.com/api/livestream-redirect/NOVABRASIL_SPAAC.aac",
-   "logoURL": "https://kaansibay.github.io/radio-catalogue/logos/nova-brasil-fm.png?v=a668d3a4839e",
+   "logoURL": "https://kaansibay.github.io/radio-catalogue/logos/nova-brasil-fm.png?v=042fc1839d6f",
    "note": null,
    "city": "São Paulo",
    "website": "https://novabrasilfm.com.br/",
@@ -150,7 +150,7 @@
    "country": "MX",
    "genre": "Alternative",
    "streamURL": "https://noasrv.caster.fm:10182/stream",
-   "logoURL": "https://kaansibay.github.io/radio-catalogue/logos/ibero-90-9.png?v=ef858da6d916",
+   "logoURL": "https://kaansibay.github.io/radio-catalogue/logos/ibero-90-9.png?v=a1f1fc9b6bcf",
    "note": null,
    "city": "Mexico City",
    "network": "Universidad Iberoamericana",
@@ -214,7 +214,7 @@
    "country": "UK",
    "genre": "Freeform",
    "streamURL": "https://stream-relay-geo.ntslive.net/stream",
-   "logoURL": "https://kaansibay.github.io/radio-catalogue/logos/nts-1.png?v=e42e3cb57659",
+   "logoURL": "https://kaansibay.github.io/radio-catalogue/logos/nts-1.png?v=74281af5be0a",
    "note": null,
    "curatorNote": "London's freeform DJ radio",
    "founded": "2011",
@@ -237,7 +237,7 @@
    "country": "UK",
    "genre": "Freeform",
    "streamURL": "https://stream-relay-geo.ntslive.net/stream2",
-   "logoURL": "https://kaansibay.github.io/radio-catalogue/logos/nts-2.png?v=e42e3cb57659",
+   "logoURL": "https://kaansibay.github.io/radio-catalogue/logos/nts-2.png?v=74281af5be0a",
    "note": null,
    "curatorNote": "NTS's second live channel",
    "founded": "2011",
@@ -260,7 +260,7 @@
    "country": "UK",
    "genre": "Freeform",
    "streamURL": "https://noods-radio.radiocult.fm/stream",
-   "logoURL": "https://kaansibay.github.io/radio-catalogue/logos/noods-radio.png?v=c0625ee3a443",
+   "logoURL": "https://kaansibay.github.io/radio-catalogue/logos/noods-radio.png?v=dca03983dee2",
    "note": null,
    "curatorNote": "Bristol's DIY selector radio",
    "network": "Noods Radio LTD",
@@ -391,7 +391,7 @@
    "country": "US",
    "genre": "Freeform",
    "streamURL": "https://live-test.thelotradio.com/live/vaudio/index.m3u8",
-   "logoURL": "https://kaansibay.github.io/radio-catalogue/logos/the-lot-radio.png?v=319ca69eb38a",
+   "logoURL": "https://kaansibay.github.io/radio-catalogue/logos/the-lot-radio.png?v=7c6c8352c3db",
    "note": null,
    "curatorNote": "DJs live from a NYC lot",
    "city": "Brooklyn, New York",
@@ -436,7 +436,7 @@
    "country": "US",
    "genre": "Jazz & roots",
    "streamURL": "https://wwoz-sc.streamguys1.com/wwoz-hi.mp3",
-   "logoURL": "https://kaansibay.github.io/radio-catalogue/logos/wwoz.png?v=2bff6881c62c",
+   "logoURL": "https://kaansibay.github.io/radio-catalogue/logos/wwoz.png?v=8c5fe76b304d",
    "note": null,
    "curatorNote": "New Orleans jazz and roots",
    "founded": "1980",
@@ -459,7 +459,7 @@
    "country": "US",
    "genre": "Jazz",
    "streamURL": "https://knkx-live-a.edge.audiocdn.com/6285_256k",
-   "logoURL": "https://kaansibay.github.io/radio-catalogue/logos/jazz24.png?v=d3e89d729a49",
+   "logoURL": "https://kaansibay.github.io/radio-catalogue/logos/jazz24.png?v=e6cb24285768",
    "note": null,
    "curatorNote": "Jazz classics, 24 hours",
    "city": "Tacoma, Washington",
@@ -503,7 +503,7 @@
    "country": "US",
    "genre": "Mellow / Chill",
    "streamURL": "https://stream.radioparadise.com/mellow-320",
-   "logoURL": "https://kaansibay.github.io/radio-catalogue/logos/radio-paradise-mellow-mix.png?v=a25aa2d23d99",
+   "logoURL": "https://kaansibay.github.io/radio-catalogue/logos/radio-paradise-mellow-mix.png?v=757fda7edb17",
    "note": null,
    "curatorNote": "Radio Paradise, slow and soft",
    "network": "Radio Paradise Inc.",
@@ -637,7 +637,7 @@
    "country": "ES",
    "genre": "Latin / World",
    "streamURL": "https://streamer.radio.co/sb28a7fb81/listen",
-   "logoURL": "https://kaansibay.github.io/radio-catalogue/logos/gladys-palmera.png?v=380d43fa847f",
+   "logoURL": "https://kaansibay.github.io/radio-catalogue/logos/gladys-palmera.png?v=54a660efb349",
    "note": null,
    "curatorNote": "Madrid's Latin record vault",
    "network": "Gladys Palmera S.L.",
@@ -658,7 +658,7 @@
    "country": "FR",
    "genre": "Jazz",
    "streamURL": "https://icecast.radiofrance.fr/fipjazz-hifi.aac",
-   "logoURL": "https://kaansibay.github.io/radio-catalogue/logos/fip-jazz.png?v=8344eb8ff5cd",
+   "logoURL": "https://kaansibay.github.io/radio-catalogue/logos/fip-jazz.png?v=f8227e32f1b6",
    "note": null,
    "curatorNote": "FIP's hand-picked jazz flow",
    "network": "Radio France",
@@ -679,7 +679,7 @@
    "country": "FR",
    "genre": "Reggae",
    "streamURL": "https://icecast.radiofrance.fr/fipreggae-hifi.aac",
-   "logoURL": "https://kaansibay.github.io/radio-catalogue/logos/fip-reggae.png?v=df1a57392e6f",
+   "logoURL": "https://kaansibay.github.io/radio-catalogue/logos/fip-reggae.png?v=fb9cebec0251",
    "note": null,
    "curatorNote": "Roots to dub, no talk",
    "network": "Radio France",
@@ -763,7 +763,7 @@
    "country": "FR",
    "genre": "Jazz & beats",
    "streamURL": "https://www.lemellotron.com/stream",
-   "logoURL": "https://kaansibay.github.io/radio-catalogue/logos/le-mellotron.png?v=dc6541446560",
+   "logoURL": "https://kaansibay.github.io/radio-catalogue/logos/le-mellotron.png?v=11e2ebde7ddf",
    "note": null,
    "curatorNote": "Paris jazz-to-beats selectors",
    "city": "Paris",
@@ -804,7 +804,7 @@
    "country": "IT",
    "genre": "Jazz",
    "streamURL": "https://ice16.fluidstream.net/mjr.mp3",
-   "logoURL": "https://kaansibay.github.io/radio-catalogue/logos/musica-jazz-radio.png?v=21d659eaa401",
+   "logoURL": "https://kaansibay.github.io/radio-catalogue/logos/musica-jazz-radio.png?v=2b53fdc78f3a",
    "note": null,
    "curatorNote": "Jazz from Italy's jazz magazine",
    "network": "Musica Jazz",
@@ -847,7 +847,7 @@
    "country": "IT",
    "genre": "Classical",
    "streamURL": "https://icestreaming.rai.it/5.mp3",
-   "logoURL": "https://kaansibay.github.io/radio-catalogue/logos/rai-radio-classica.png?v=f5e05e99c2c6",
+   "logoURL": "https://kaansibay.github.io/radio-catalogue/logos/rai-radio-classica.png?v=2f1f2a880510",
    "note": null,
    "curatorNote": "Rai's all-classical channel",
    "founded": "1959",
@@ -1131,7 +1131,7 @@
    "country": "US",
    "genre": "Rock",
    "streamURL": "https://stream.radioparadise.com/rock-320",
-   "logoURL": "https://kaansibay.github.io/radio-catalogue/logos/radio-paradise-rock-mix.png?v=42e6fda95eb6",
+   "logoURL": "https://kaansibay.github.io/radio-catalogue/logos/radio-paradise-rock-mix.png?v=7095354a4f3b",
    "note": null,
    "moods": [
     "drive"
@@ -1155,7 +1155,7 @@
    "country": "FR",
    "genre": "Rock",
    "streamURL": "https://icecast.radiofrance.fr/fiprock-hifi.aac",
-   "logoURL": "https://kaansibay.github.io/radio-catalogue/logos/fip-rock.png?v=ef1ef7d70929",
+   "logoURL": "https://kaansibay.github.io/radio-catalogue/logos/fip-rock.png?v=0a0f71ce9d36",
    "note": null,
    "moods": [
     "drive"
@@ -1179,7 +1179,7 @@
    "country": "FR",
    "genre": "Funk / Soul",
    "streamURL": "https://icecast.radiofrance.fr/fipgroove-hifi.aac",
-   "logoURL": "https://kaansibay.github.io/radio-catalogue/logos/fip-groove.png?v=ef1ef7d70929",
+   "logoURL": "https://kaansibay.github.io/radio-catalogue/logos/fip-groove.png?v=0a0f71ce9d36",
    "note": null,
    "moods": [
     "drive"
@@ -1203,7 +1203,7 @@
    "country": "US",
    "genre": "Eclectic",
    "streamURL": "https://streams.kcrw.com/e24_mp3",
-   "logoURL": "https://kaansibay.github.io/radio-catalogue/logos/kcrw-eclectic-24.png?v=a54b185dd1e8",
+   "logoURL": "https://kaansibay.github.io/radio-catalogue/logos/kcrw-eclectic-24.png?v=f75e8b9f7751",
    "note": null,
    "moods": [
     "drive"
@@ -1228,7 +1228,7 @@
    "country": "AU",
    "genre": "Alternative",
    "streamURL": "https://mediaserviceslive.akamaized.net/hls/live/2038342/doublejnsw/index.m3u8",
-   "logoURL": "https://kaansibay.github.io/radio-catalogue/logos/double-j.png?v=b53073d3496f",
+   "logoURL": "https://kaansibay.github.io/radio-catalogue/logos/double-j.png?v=06bc26e04164",
    "note": null,
    "moods": [
     "drive"
@@ -1301,7 +1301,7 @@
    "country": "DE",
    "genre": "Eclectic",
    "streamURL": "https://streams.byte.fm/live/mp3-128/",
-   "logoURL": "https://kaansibay.github.io/radio-catalogue/logos/bytefm.png?v=e5a053260b4e",
+   "logoURL": "https://kaansibay.github.io/radio-catalogue/logos/bytefm.png?v=38b192c159da",
    "note": null,
    "moods": [
     "drive"
@@ -1325,7 +1325,7 @@
    "country": "FR",
    "genre": "Eclectic groove",
    "streamURL": "https://radiomeuh.ice.infomaniak.ch/radiomeuh-128.mp3",
-   "logoURL": "https://kaansibay.github.io/radio-catalogue/logos/radio-meuh.png?v=12bdd8028e1d",
+   "logoURL": "https://kaansibay.github.io/radio-catalogue/logos/radio-meuh.png?v=204e96dca732",
    "note": null,
    "moods": [
     "drive"
@@ -1349,7 +1349,7 @@
    "country": "FR",
    "genre": "Hip-hop",
    "streamURL": "https://icecast.radiofrance.fr/fiphiphop-hifi.aac",
-   "logoURL": "https://kaansibay.github.io/radio-catalogue/logos/fip-hip-hop.png?v=ef1ef7d70929",
+   "logoURL": "https://kaansibay.github.io/radio-catalogue/logos/fip-hip-hop.png?v=0a0f71ce9d36",
    "note": null,
    "moods": [
     "workout"
@@ -1396,7 +1396,7 @@
    "country": "UK",
    "genre": "House / Techno",
    "streamURL": "https://stream-mixtape-geo.ntslive.net/mixtape5",
-   "logoURL": "https://kaansibay.github.io/radio-catalogue/logos/nts-4-to-the-floor.png?v=2c1600264504",
+   "logoURL": "https://kaansibay.github.io/radio-catalogue/logos/nts-4-to-the-floor.png?v=61101c9d8513",
    "note": null,
    "moods": [
     "workout"
@@ -1421,7 +1421,7 @@
    "country": "UK",
    "genre": "Global club",
    "streamURL": "https://stream-mixtape-geo.ntslive.net/mixtape24",
-   "logoURL": "https://kaansibay.github.io/radio-catalogue/logos/nts-sweat.png?v=8ab0689d737c",
+   "logoURL": "https://kaansibay.github.io/radio-catalogue/logos/nts-sweat.png?v=4f0aa6be4bc1",
    "note": null,
    "moods": [
     "workout"
@@ -1541,7 +1541,7 @@
    "country": "UK",
    "genre": "Ambient",
    "streamURL": "https://stream-mixtape-geo.ntslive.net/mixtape",
-   "logoURL": "https://kaansibay.github.io/radio-catalogue/logos/nts-slow-focus.png?v=f41fca563d44",
+   "logoURL": "https://kaansibay.github.io/radio-catalogue/logos/nts-slow-focus.png?v=102c3231d366",
    "note": null,
    "moods": [
     "focus"
@@ -1566,7 +1566,7 @@
    "country": "FR",
    "genre": "Electronic",
    "streamURL": "https://icecast.radiofrance.fr/fipelectro-hifi.aac",
-   "logoURL": "https://kaansibay.github.io/radio-catalogue/logos/fip-electro.png?v=ef1ef7d70929",
+   "logoURL": "https://kaansibay.github.io/radio-catalogue/logos/fip-electro.png?v=0a0f71ce9d36",
    "note": null,
    "moods": [
     "focus"
@@ -1709,7 +1709,7 @@
    "country": "US",
    "genre": "Modern ambient",
    "streamURL": "https://radio.stereoscenic.com/mod-h",
-   "logoURL": "https://kaansibay.github.io/radio-catalogue/logos/ambient-modern.png?v=e2dede7c21b2",
+   "logoURL": "https://kaansibay.github.io/radio-catalogue/logos/ambient-modern.png?v=92b5a5ebe3b0",
    "note": null,
    "moods": [
     "focus"
@@ -1732,7 +1732,7 @@
    "country": "CH",
    "genre": "Classical",
    "streamURL": "https://stream.srg-ssr.ch/srgssr/rsc_de/aac/192",
-   "logoURL": "https://kaansibay.github.io/radio-catalogue/logos/radio-swiss-classic.png?v=5c2e850414f5",
+   "logoURL": "https://kaansibay.github.io/radio-catalogue/logos/radio-swiss-classic.png?v=548e562161af",
    "note": null,
    "moods": [
     "reading"
@@ -1755,7 +1755,7 @@
    "country": "IT",
    "genre": "Classical",
    "streamURL": "https://uk2.streamingpulse.com/ssl/vcr1",
-   "logoURL": "https://kaansibay.github.io/radio-catalogue/logos/venice-classic-radio.png?v=3b121dc654c6",
+   "logoURL": "https://kaansibay.github.io/radio-catalogue/logos/venice-classic-radio.png?v=a9ba9c5f0b22",
    "note": null,
    "moods": [
     "reading"
@@ -1850,7 +1850,7 @@
    "country": "NO",
    "genre": "Classical",
    "streamURL": "https://cdn0-47115-liveicecast0.dna.contentdelivery.net/klassisk_mp3_h",
-   "logoURL": "https://kaansibay.github.io/radio-catalogue/logos/nrk-klassisk.png?v=e37391eefb35",
+   "logoURL": "https://kaansibay.github.io/radio-catalogue/logos/nrk-klassisk.png?v=1a017c7992eb",
    "note": null,
    "moods": [
     "reading"
@@ -1875,7 +1875,7 @@
    "country": "UK",
    "genre": "Contemporary classical",
    "streamURL": "https://stream-mixtape-geo.ntslive.net/mixtape35",
-   "logoURL": "https://kaansibay.github.io/radio-catalogue/logos/nts-sheet-music.png?v=fe4e531de079",
+   "logoURL": "https://kaansibay.github.io/radio-catalogue/logos/nts-sheet-music.png?v=99ec0588190e",
    "note": null,
    "moods": [
     "reading"
@@ -1925,7 +1925,7 @@
    "country": "US",
    "genre": "Classical",
    "streamURL": "https://audio-mp3.ibiblio.org/wcpe.mp3",
-   "logoURL": "https://kaansibay.github.io/radio-catalogue/logos/wcpe-the-classical-station.png?v=69513fdd5743",
+   "logoURL": "https://kaansibay.github.io/radio-catalogue/logos/wcpe-the-classical-station.png?v=5f85047d0e78",
    "note": null,
    "moods": [
     "reading"
@@ -1975,7 +1975,7 @@
    "country": "CH",
    "genre": "Jazz",
    "streamURL": "https://stream.srg-ssr.ch/srgssr/rsj/aac/192",
-   "logoURL": "https://kaansibay.github.io/radio-catalogue/logos/radio-swiss-jazz.png?v=1d1a7b390f42",
+   "logoURL": "https://kaansibay.github.io/radio-catalogue/logos/radio-swiss-jazz.png?v=2ce13783c9fc",
    "note": null,
    "moods": [
     "cafe"
@@ -2023,7 +2023,7 @@
    "country": "UK",
    "genre": "Balearic",
    "streamURL": "https://stream-mixtape-geo.ntslive.net/mixtape4",
-   "logoURL": "https://kaansibay.github.io/radio-catalogue/logos/nts-poolside.png?v=240d9fd630db",
+   "logoURL": "https://kaansibay.github.io/radio-catalogue/logos/nts-poolside.png?v=74746bd1ddfb",
    "note": null,
    "moods": [
     "cafe"
@@ -2048,7 +2048,7 @@
    "country": "FR",
    "genre": "World",
    "streamURL": "https://icecast.radiofrance.fr/fipworld-hifi.aac",
-   "logoURL": "https://kaansibay.github.io/radio-catalogue/logos/fip-monde-fip-world.png?v=ef1ef7d70929",
+   "logoURL": "https://kaansibay.github.io/radio-catalogue/logos/fip-monde-fip-world.png?v=0a0f71ce9d36",
    "note": null,
    "moods": [
     "cafe"
@@ -2121,7 +2121,7 @@
    "country": "US",
    "genre": "World / Eclectic",
    "streamURL": "https://stream.radioparadise.com/global-320",
-   "logoURL": "https://kaansibay.github.io/radio-catalogue/logos/radio-paradise-global-mix.png?v=42e6fda95eb6",
+   "logoURL": "https://kaansibay.github.io/radio-catalogue/logos/radio-paradise-global-mix.png?v=7095354a4f3b",
    "note": null,
    "moods": [
     "cafe"
@@ -2216,7 +2216,7 @@
    "country": "UK",
    "genre": "Field recordings",
    "streamURL": "https://stream-mixtape-geo.ntslive.net/mixtape23",
-   "logoURL": "https://kaansibay.github.io/radio-catalogue/logos/nts-field-recordings.png?v=e620784225aa",
+   "logoURL": "https://kaansibay.github.io/radio-catalogue/logos/nts-field-recordings.png?v=cdd0ecdcf0ca",
    "note": null,
    "moods": [
     "sleep"
@@ -2241,7 +2241,7 @@
    "country": "SI",
    "genre": "Ambient",
    "streamURL": "https://radio.ambiland.space/spatial.mp3",
-   "logoURL": "https://kaansibay.github.io/radio-catalogue/logos/ambiland-spatial.png?v=2c3e5a359d21",
+   "logoURL": "https://kaansibay.github.io/radio-catalogue/logos/ambiland-spatial.png?v=69eefe0e07c2",
    "note": null,
    "moods": [
     "sleep"
@@ -2313,7 +2313,7 @@
    "country": "DE",
    "genre": "Ambient",
    "streamURL": "https://fluxmusic.api.radiosphere.io/channels/traumerei/stream.mp3?quality=10",
-   "logoURL": "https://kaansibay.github.io/radio-catalogue/logos/fluxfm-traumerei.png?v=f1c7afcb6566",
+   "logoURL": "https://kaansibay.github.io/radio-catalogue/logos/fluxfm-traumerei.png?v=99d38c8924e7",
    "note": null,
    "moods": [
     "sleep"
@@ -2362,7 +2362,7 @@
    "country": "FR",
    "genre": "Ambient",
    "streamURL": "https://public.isekoi-radio.com/listen/ambient/ambientradio.mp3",
-   "logoURL": "https://kaansibay.github.io/radio-catalogue/logos/isekoi-radio-non-stop-ambient.png?v=c0f4ace28c87",
+   "logoURL": "https://kaansibay.github.io/radio-catalogue/logos/isekoi-radio-non-stop-ambient.png?v=716e8329f4e1",
    "note": null,
    "moods": [
     "sleep"
@@ -3016,7 +3016,7 @@
    "country": "ES",
    "genre": "Deep house",
    "streamURL": "https://uksoutha.streaming.broadcast.radio/ibiza-live-radio",
-   "logoURL": "https://kaansibay.github.io/radio-catalogue/logos/ibiza-live-radio.png?v=958739ebf8ec",
+   "logoURL": "https://kaansibay.github.io/radio-catalogue/logos/ibiza-live-radio.png?v=64196f1d0f3c",
    "note": null,
    "curatorNote": "DJ shows from Ibiza's clubs",
    "city": "Ibiza",
@@ -3059,7 +3059,7 @@
    "country": "DE",
    "genre": "Club / Community",
    "streamURL": "https://streaming.radio.co/s3699c5e49/listen",
-   "logoURL": "https://kaansibay.github.io/radio-catalogue/logos/refuge-worldwide.png?v=9c04702d0bf3",
+   "logoURL": "https://kaansibay.github.io/radio-catalogue/logos/refuge-worldwide.png?v=fa669d40f3fe",
    "note": null,
    "curatorNote": "Neukölln's community club radio",
    "city": "Berlin",
@@ -3080,7 +3080,7 @@
    "country": "DE",
    "genre": "House / Techno",
    "streamURL": "https://fluxmusic.api.radiosphere.io/channels/sound-of-berlin/stream.aac?quality=10",
-   "logoURL": "https://kaansibay.github.io/radio-catalogue/logos/fluxfm-sound-of-berlin.png?v=c1eb42c2dfd5",
+   "logoURL": "https://kaansibay.github.io/radio-catalogue/logos/fluxfm-sound-of-berlin.png?v=9da3b7ce9a38",
    "note": null,
    "curatorNote": "Berlin club sounds, 24/7",
    "city": "Berlin",
@@ -3102,7 +3102,7 @@
    "country": "DE",
    "genre": "Techno",
    "streamURL": "https://fluxmusic.api.radiosphere.io/channels/techno-underground/stream.aac?quality=10",
-   "logoURL": "https://kaansibay.github.io/radio-catalogue/logos/fluxfm-techno-underground.png?v=e4d05c6acbdf",
+   "logoURL": "https://kaansibay.github.io/radio-catalogue/logos/fluxfm-techno-underground.png?v=46f637673fd9",
    "note": null,
    "curatorNote": "Pure techno, around the clock",
    "city": "Berlin",
@@ -3166,7 +3166,7 @@
    "country": "GR",
    "genre": "Club / House",
    "streamURL": "https://neos.win:48488/1",
-   "logoURL": "https://kaansibay.github.io/radio-catalogue/logos/cavo-paradiso-radio.png?v=09692e835c83",
+   "logoURL": "https://kaansibay.github.io/radio-catalogue/logos/cavo-paradiso-radio.png?v=a27943d10e40",
    "note": null,
    "curatorNote": "Paradise Beach club radio",
    "city": "Mykonos",
@@ -3188,7 +3188,7 @@
    "country": "GR",
    "genre": "Beach house",
    "streamURL": "https://politismedia-sec.live24.gr/streameemykonos",
-   "logoURL": "https://kaansibay.github.io/radio-catalogue/logos/venus-mykonos.png?v=1cfb51693e51",
+   "logoURL": "https://kaansibay.github.io/radio-catalogue/logos/venus-mykonos.png?v=fe155f616e03",
    "note": null,
    "curatorNote": "Beach house from Mykonos",
    "frequency": "online",
@@ -3370,7 +3370,7 @@
    "country": "NL",
    "genre": "Deep house / Downtempo",
    "streamURL": "https://stream.deep.radio/hd",
-   "logoURL": "https://kaansibay.github.io/radio-catalogue/logos/deep-radio.png?v=3c8d9aa522e2",
+   "logoURL": "https://kaansibay.github.io/radio-catalogue/logos/deep-radio.png?v=390f5d8bae45",
    "note": null,
    "curatorNote": "Deep house for late hours",
    "network": "Deep Radio (Vincent Bruijnes)",
@@ -3391,7 +3391,7 @@
    "country": "DE",
    "genre": "Freeform",
    "streamURL": "https://radio80k.out.airtime.pro/radio80k_a",
-   "logoURL": "https://kaansibay.github.io/radio-catalogue/logos/radio-80000.png?v=9cce7ccfaaa4",
+   "logoURL": "https://kaansibay.github.io/radio-catalogue/logos/radio-80000.png?v=38656ad482c9",
    "note": null,
    "curatorNote": "Munich's freeform community",
    "city": "Bavaria",
