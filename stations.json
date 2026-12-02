@@ -1,7 +1,7 @@
 {
  "schemaVersion": 1,
- "version": "2026-12-02T16:34:26Z",
- "generatedAt": "2026-12-02T16:34:26Z",
+ "version": "2026-12-02T17:02:38Z",
+ "generatedAt": "2026-12-02T17:02:38Z",
  "stations": [
   {
    "id": "kexp",
@@ -2471,6 +2471,54 @@
     "checkedAt": "2026-12-01T19:19:42Z",
     "nightly": false
    }
+  },
+  {
+   "id": "jazz-radio-latin-jazz",
+   "name": "Jazz Radio Latin Jazz",
+   "country": "FR",
+   "genre": "Bossa nova / Latin jazz",
+   "streamURL": "https://jazz-wr09.ice.infomaniak.ch/jazz-wr09-128.mp3",
+   "logoURL": "https://kaansibay.github.io/radio-catalogue/logos/jazz-radio-latin-jazz.png?v=2afdd5a94da0",
+   "note": null,
+   "moods": [
+    "cafe"
+   ],
+   "curatorNote": "Bossa nova for the afternoon",
+   "network": "Jazz Radio",
+   "frequency": "online",
+   "website": "https://www.jazzradio.fr/",
+   "about": "A Latin jazz and bossa nova channel from France's Jazz Radio, programmed by its team.",
+   "health": {
+    "status": "ok",
+    "consecutiveFailures": 0,
+    "logo": "ok",
+    "checkedAt": "2026-12-02T17:02:38Z",
+    "nightly": false
+   }
+  },
+  {
+   "id": "jazz-radio-piano-jazz",
+   "name": "Jazz Radio Piano Jazz",
+   "country": "FR",
+   "genre": "Piano jazz",
+   "streamURL": "https://jzr-piano.ice.infomaniak.ch/jzr-piano.mp3",
+   "logoURL": "https://kaansibay.github.io/radio-catalogue/logos/jazz-radio-piano-jazz.png?v=2afdd5a94da0",
+   "note": null,
+   "moods": [
+    "cafe"
+   ],
+   "curatorNote": "Quiet piano jazz",
+   "network": "Jazz Radio",
+   "frequency": "online",
+   "website": "https://www.jazzradio.fr/",
+   "about": "Piano jazz from France's Jazz Radio: trios and solo piano at a quiet, conversational volume.",
+   "health": {
+    "status": "ok",
+    "consecutiveFailures": 0,
+    "logo": "ok",
+    "checkedAt": "2026-12-02T17:02:38Z",
+    "nightly": false
+   }
   }
  ],
  "groups": [
@@ -2606,7 +2654,10 @@
       "worldwide-fm",
       "jazz-sakura",
       "lounge-radio-com",
-      "wfuv"
+      "wfuv",
+      "abc-jazz",
+      "jazz-radio-latin-jazz",
+      "jazz-radio-piano-jazz"
      ]
     },
     {
@@ -2643,7 +2694,8 @@
       "cafe-del-mar-radio",
       "ibiza-live-radio",
       "blue-marlin-ibiza",
-      "delicious-beach"
+      "delicious-beach",
+      "cafe-mambo-radio"
      ]
     },
     {
@@ -2739,7 +2791,9 @@
       "radio-batuta-mpb",
       "worldwide-fm",
       "oroko-radio",
-      "fip-reggae"
+      "fip-reggae",
+      "latina-salsa",
+      "flamenco-radio"
      ]
     },
     {
@@ -3230,6 +3284,557 @@
     "consecutiveFailures": 0,
     "logo": "ok",
     "checkedAt": "2026-12-01T19:19:42Z",
+    "nightly": false
+   }
+  },
+  {
+   "id": "latina-salsa",
+   "name": "Latina Salsa",
+   "country": "FR",
+   "genre": "Salsa",
+   "streamURL": "https://latinasalsa.ice.infomaniak.ch/latinasalsa.mp3",
+   "logoURL": "https://kaansibay.github.io/radio-catalogue/logos/latina-salsa.png?v=22dfb0c0e48e",
+   "note": null,
+   "curatorNote": "Classic and modern salsa",
+   "network": "Latina",
+   "frequency": "online",
+   "website": "https://www.latina.fr/",
+   "about": "The salsa webradio of Paris station Latina, with classic and modern salsa and no talk.",
+   "health": {
+    "status": "ok",
+    "consecutiveFailures": 0,
+    "logo": "ok",
+    "checkedAt": "2026-12-02T17:02:38Z",
+    "nightly": false
+   }
+  },
+  {
+   "id": "flamenco-radio",
+   "name": "Flamenco Radio",
+   "country": "ES",
+   "genre": "Flamenco",
+   "streamURL": "https://rtva-live-radio.flumotion.com/rtva/flamenco.mp3",
+   "logoURL": "https://kaansibay.github.io/radio-catalogue/logos/flamenco-radio.png?v=ca7fd9eeafba",
+   "note": null,
+   "curatorNote": "Andalusia's flamenco station",
+   "network": "Canal Sur (RTVA)",
+   "frequency": "online",
+   "website": "https://www.canalsur.es/radio/",
+   "about": "Andalusia's public 24-hour flamenco station, curated by Canal Sur.",
+   "health": {
+    "status": "ok",
+    "consecutiveFailures": 0,
+    "logo": "ok",
+    "checkedAt": "2026-12-02T17:02:38Z",
+    "nightly": false
+   }
+  },
+  {
+   "id": "cafe-mambo-radio",
+   "name": "Café Mambo Ibiza Radio",
+   "country": "ES",
+   "genre": "Balearic house",
+   "streamURL": "https://streamer.radio.co/sd7b28e5f3/listen",
+   "logoURL": "https://kaansibay.github.io/radio-catalogue/logos/cafe-mambo-radio.png?v=f844a1f1b5f8",
+   "note": null,
+   "curatorNote": "From the Mambo DJ booth",
+   "city": "Ibiza",
+   "network": "Café Mambo",
+   "frequency": "online",
+   "website": "https://cafemamboibiza.com/",
+   "about": "The radio of Café Mambo, the San Antonio sunset bar in Ibiza: live sessions from the Mambo DJ booth and studio, with DJ shows in between.",
+   "health": {
+    "status": "ok",
+    "consecutiveFailures": 0,
+    "logo": "ok",
+    "checkedAt": "2026-12-02T17:02:38Z",
+    "nightly": false
+   }
+  },
+  {
+   "id": "one-world-radio-daybreak",
+   "name": "One World Radio Daybreak",
+   "country": "BE",
+   "genre": "Melodic house",
+   "streamURL": "https://playerservices.streamtheworld.com/api/livestream-redirect/OWR_DAYBREAK.mp3",
+   "logoURL": "https://kaansibay.github.io/radio-catalogue/logos/one-world-radio-daybreak.png?v=5eecd43aceca",
+   "note": null,
+   "curatorNote": "Sunrise sets from Tomorrowland",
+   "network": "Tomorrowland One World Radio",
+   "frequency": "online",
+   "website": "https://oneworldradio.tomorrowland.com/",
+   "about": "Tomorrowland's sunrise channel: melodic and deep house sets recorded at the festival and in the studio, live on festival weekends.",
+   "health": {
+    "status": "ok",
+    "consecutiveFailures": 0,
+    "logo": "ok",
+    "checkedAt": "2026-12-02T17:02:38Z",
+    "nightly": false
+   }
+  },
+  {
+   "id": "radio-fg-underground",
+   "name": "Radio FG Underground",
+   "country": "FR",
+   "genre": "House / tech house",
+   "streamURL": "https://radiofg.impek.com/ufg.mp3",
+   "logoURL": "https://kaansibay.github.io/radio-catalogue/logos/radio-fg-underground.png?v=4ca31a46df3f",
+   "note": null,
+   "curatorNote": "Paris club radio, underground",
+   "city": "Paris",
+   "network": "Radio FG",
+   "frequency": "online",
+   "website": "https://www.radiofg.com/",
+   "about": "The underground channel of Radio FG, Paris club radio since 1981: house and tech house picked by its resident DJs.",
+   "health": {
+    "status": "ok",
+    "consecutiveFailures": 0,
+    "logo": "ok",
+    "checkedAt": "2026-12-02T17:02:38Z",
+    "nightly": false
+   }
+  },
+  {
+   "id": "yourclassical-holiday",
+   "name": "YourClassical Holiday",
+   "country": "US",
+   "genre": "Classical Christmas",
+   "streamURL": "https://holiday.stream.publicradio.org/holiday.mp3",
+   "logoURL": "https://kaansibay.github.io/radio-catalogue/logos/yourclassical-holiday.png?v=25ed518de619",
+   "note": null,
+   "curatorNote": "Carols and choirs",
+   "network": "Minnesota Public Radio",
+   "frequency": "online",
+   "website": "https://www.yourclassical.org/",
+   "about": "Classical Christmas music, choirs and carols from YourClassical, the classical service of Minnesota Public Radio.",
+   "health": {
+    "status": "ok",
+    "consecutiveFailures": 0,
+    "logo": "ok",
+    "checkedAt": "2026-12-02T17:02:38Z",
+    "nightly": false
+   }
+  },
+  {
+   "id": "folk-alley-holiday",
+   "name": "Folk Alley Holiday",
+   "country": "US",
+   "genre": "Folk Christmas",
+   "streamURL": "https://freshgrass.streamguys1.com/folkalley-holiday-128mp3",
+   "logoURL": "https://kaansibay.github.io/radio-catalogue/logos/folk-alley-holiday.png?v=74499cd77f05",
+   "note": null,
+   "curatorNote": "Wintry acoustic songs",
+   "network": "Folk Alley",
+   "frequency": "online",
+   "website": "https://www.folkalley.com/",
+   "about": "Folk Alley's holiday channel: acoustic and folk songs for Christmas and winter, wintry rather than jingly.",
+   "health": {
+    "status": "ok",
+    "consecutiveFailures": 0,
+    "logo": "ok",
+    "checkedAt": "2026-12-02T17:02:38Z",
+    "nightly": false
+   }
+  },
+  {
+   "id": "wqxr-holiday",
+   "name": "WQXR Holiday",
+   "country": "US",
+   "genre": "Classical Christmas",
+   "streamURL": "https://stream.wqxr.org/qxr-special",
+   "logoURL": "https://kaansibay.github.io/radio-catalogue/logos/wqxr-holiday.png?v=499a246ba4c7",
+   "note": null,
+   "curatorNote": "New York's classical Christmas",
+   "city": "New York",
+   "network": "New York Public Radio",
+   "frequency": "online",
+   "website": "https://www.wqxr.org/",
+   "about": "The holiday channel of WQXR, New York's public classical station: classical and choral Christmas music.",
+   "health": {
+    "status": "ok",
+    "consecutiveFailures": 0,
+    "logo": "ok",
+    "checkedAt": "2026-12-02T17:02:38Z",
+    "nightly": false
+   }
+  },
+  {
+   "id": "jazz-radio-christmas-jazz",
+   "name": "Jazz Radio Christmas Jazz",
+   "country": "FR",
+   "genre": "Christmas jazz",
+   "streamURL": "https://jzr-events-01.ice.infomaniak.ch/jzr-events-01.mp3",
+   "logoURL": "https://kaansibay.github.io/radio-catalogue/logos/jazz-radio-christmas-jazz.png?v=2afdd5a94da0",
+   "note": null,
+   "curatorNote": "Swing and vocal Christmas",
+   "network": "Jazz Radio",
+   "frequency": "online",
+   "website": "https://www.jazzradio.fr/",
+   "about": "Christmas jazz standards from France's Jazz Radio: swing and vocal jazz for the holidays.",
+   "health": {
+    "status": "ok",
+    "consecutiveFailures": 0,
+    "logo": "ok",
+    "checkedAt": "2026-12-02T17:02:38Z",
+    "nightly": false
+   }
+  },
+  {
+   "id": "nova-classics",
+   "name": "Nova Classics",
+   "country": "FR",
+   "genre": "Soul / funk / hip-hop",
+   "streamURL": "https://nova-vnt.ice.infomaniak.ch/nova-vnt-128.mp3",
+   "logoURL": "https://kaansibay.github.io/radio-catalogue/logos/nova-classics.png?v=b9a3f5e12a41",
+   "note": null,
+   "curatorNote": "Nova's own classics",
+   "city": "Paris",
+   "network": "Radio Nova",
+   "frequency": "online",
+   "website": "https://www.nova.fr/",
+   "about": "Radio Nova's classics channel: soul, funk, hip-hop and rock from its back catalogue, picked by the Nova team.",
+   "health": {
+    "status": "ok",
+    "consecutiveFailures": 0,
+    "logo": "ok",
+    "checkedAt": "2026-12-02T17:02:38Z",
+    "nightly": false
+   }
+  },
+  {
+   "id": "pinguin-classics",
+   "name": "Pinguin Classics",
+   "country": "NL",
+   "genre": "Alternative classics",
+   "streamURL": "https://streams.pinguinradio.com/PinguinClassics192.mp3",
+   "logoURL": "https://kaansibay.github.io/radio-catalogue/logos/pinguin-classics.png?v=049f75681f70",
+   "note": null,
+   "curatorNote": "Alternative from the 60s to 90s",
+   "network": "Pinguin Radio",
+   "frequency": "online",
+   "website": "https://pinguinradio.com/",
+   "about": "An independent Dutch non-profit playing hand-picked alternative classics from the 60s to the 90s.",
+   "health": {
+    "status": "ok",
+    "consecutiveFailures": 0,
+    "logo": "ok",
+    "checkedAt": "2026-12-02T17:02:38Z",
+    "nightly": false
+   }
+  },
+  {
+   "id": "classic21-80s-new-wave",
+   "name": "Classic 21 80s New Wave",
+   "country": "BE",
+   "genre": "New wave / synth-pop",
+   "streamURL": "https://radio.rtbf.be/c21-80nw/mp3-128/me",
+   "logoURL": "https://kaansibay.github.io/radio-catalogue/logos/classic21-80s-new-wave.png?v=72785dcc709d",
+   "note": null,
+   "curatorNote": "New wave and synth-pop",
+   "network": "RTBF",
+   "frequency": "online",
+   "website": "https://www.rtbf.be/classic21",
+   "about": "A webradio from Belgium's public broadcaster RTBF: 80s new wave and synth-pop, deeper than an 80s hits channel.",
+   "health": {
+    "status": "ok",
+    "consecutiveFailures": 0,
+    "logo": "ok",
+    "checkedAt": "2026-12-02T17:02:38Z",
+    "nightly": false
+   }
+  },
+  {
+   "id": "classic21-60s",
+   "name": "Classic 21 60s",
+   "country": "BE",
+   "genre": "60s rock and pop",
+   "streamURL": "https://radios.rtbf.be/wr-c21-60-128.mp3",
+   "logoURL": "https://kaansibay.github.io/radio-catalogue/logos/classic21-60s.png?v=ea2f17f8fb4d",
+   "note": null,
+   "curatorNote": "The 60s, rock-programmed",
+   "network": "RTBF",
+   "frequency": "online",
+   "website": "https://www.rtbf.be/classic21",
+   "about": "Belgian public broadcaster RTBF's 60s channel: rock and pop from the decade, programmed by Classic 21.",
+   "health": {
+    "status": "ok",
+    "consecutiveFailures": 0,
+    "logo": "ok",
+    "checkedAt": "2026-12-02T17:02:38Z",
+    "nightly": false
+   }
+  },
+  {
+   "id": "france-musique-musiques-de-films",
+   "name": "France Musique Musiques de Films",
+   "country": "FR",
+   "genre": "Film scores",
+   "streamURL": "https://icecast.radiofrance.fr/francemusiquelabo-hifi.aac",
+   "logoURL": "https://kaansibay.github.io/radio-catalogue/logos/france-musique-musiques-de-films.png?v=0b7fea86f890",
+   "note": null,
+   "curatorNote": "Film scores, no ads",
+   "network": "Radio France",
+   "frequency": "online",
+   "website": "https://www.radiofrance.fr/francemusique",
+   "about": "France Musique's film music channel: scores and soundtracks from well-known films, from Radio France, with no ads.",
+   "health": {
+    "status": "ok",
+    "consecutiveFailures": 0,
+    "logo": "ok",
+    "checkedAt": "2026-12-02T17:02:38Z",
+    "nightly": false
+   }
+  },
+  {
+   "id": "cinemix",
+   "name": "Cinemix",
+   "country": "US",
+   "genre": "Film scores",
+   "streamURL": "https://kathy.torontocast.com:1825/stream",
+   "logoURL": "https://kaansibay.github.io/radio-catalogue/logos/cinemix.png?v=6288ad36d264",
+   "note": null,
+   "curatorNote": "Deep cuts from film scores",
+   "network": "Cinemix",
+   "frequency": "online",
+   "website": "https://www.cinemix.fr/",
+   "about": "A station devoted to soundtracks, with European and lesser-known scores as well as the big ones.",
+   "health": {
+    "status": "ok",
+    "consecutiveFailures": 0,
+    "logo": "ok",
+    "checkedAt": "2026-12-02T17:02:38Z",
+    "nightly": false
+   }
+  },
+  {
+   "id": "classic-fm-movies",
+   "name": "Classic FM Movies",
+   "country": "UK",
+   "genre": "Film scores",
+   "streamURL": "https://media-ice.musicradio.com/ClassicFMMoviesMP3",
+   "logoURL": "https://kaansibay.github.io/radio-catalogue/logos/classic-fm-movies.png?v=e89343cf3f86",
+   "note": null,
+   "curatorNote": "The best-known movie scores",
+   "network": "Global",
+   "frequency": "online",
+   "website": "https://www.classicfm.com/",
+   "about": "Classic FM's movie channel: well-known film scores, from John Williams to Hans Zimmer.",
+   "health": {
+    "status": "ok",
+    "consecutiveFailures": 0,
+    "logo": "ok",
+    "checkedAt": "2026-12-02T17:02:38Z",
+    "nightly": false
+   }
+  },
+  {
+   "id": "folk-alley",
+   "name": "Folk Alley",
+   "country": "US",
+   "genre": "Folk / Americana",
+   "streamURL": "https://freshgrass.streamguys1.com/folkalley-128mp3",
+   "logoURL": "https://kaansibay.github.io/radio-catalogue/logos/folk-alley.png?v=74499cd77f05",
+   "note": null,
+   "curatorNote": "Gentle acoustic songs",
+   "network": "Freshgrass Foundation",
+   "frequency": "online",
+   "website": "https://www.folkalley.com/",
+   "about": "A non-profit folk and Americana station: gentle acoustic songs, picked by its hosts.",
+   "health": {
+    "status": "ok",
+    "consecutiveFailures": 0,
+    "logo": "ok",
+    "checkedAt": "2026-12-02T17:02:38Z",
+    "nightly": false
+   }
+  },
+  {
+   "id": "folk-alley-classic-folk",
+   "name": "Folk Alley Classic Folk",
+   "country": "US",
+   "genre": "Classic folk",
+   "streamURL": "https://freshgrass.streamguys1.com/ss1-128mp3",
+   "logoURL": "https://kaansibay.github.io/radio-catalogue/logos/folk-alley-classic-folk.png?v=74499cd77f05",
+   "note": null,
+   "curatorNote": "Older, warmer folk",
+   "network": "Freshgrass Foundation",
+   "frequency": "online",
+   "website": "https://www.folkalley.com/",
+   "about": "Folk Alley's classic folk channel: older, warmer folk songs from the same team.",
+   "health": {
+    "status": "ok",
+    "consecutiveFailures": 0,
+    "logo": "ok",
+    "checkedAt": "2026-12-02T17:02:38Z",
+    "nightly": false
+   }
+  },
+  {
+   "id": "cro-jazz",
+   "name": "Český rozhlas Jazz",
+   "country": "CZ",
+   "genre": "Jazz",
+   "streamURL": "https://rozhlas.stream/jazz.mp3",
+   "logoURL": "https://kaansibay.github.io/radio-catalogue/logos/cro-jazz.png?v=cda40d4a6047",
+   "note": null,
+   "curatorNote": "European jazz, almost no talk",
+   "network": "Český rozhlas (Czech Radio)",
+   "frequency": "Digital radio (DAB+) and online",
+   "website": "https://jazz.rozhlas.cz/",
+   "about": "Czech Radio's public jazz station: vocal, swing and European jazz, with almost no talk and no ads.",
+   "health": {
+    "status": "ok",
+    "consecutiveFailures": 0,
+    "logo": "ok",
+    "checkedAt": "2026-12-02T17:02:38Z",
+    "nightly": false
+   }
+  },
+  {
+   "id": "kcsm-jazz-91",
+   "name": "KCSM Jazz 91",
+   "country": "US",
+   "genre": "Jazz",
+   "streamURL": "https://ice7.securenetsystems.net/KCSM2",
+   "logoURL": "https://kaansibay.github.io/radio-catalogue/logos/kcsm-jazz-91.png?v=353e153d2c90",
+   "note": null,
+   "curatorNote": "Bay Area jazz, hosts with taste",
+   "city": "San Mateo",
+   "network": "College of San Mateo",
+   "frequency": "91.1 FM",
+   "website": "https://kcsm.org/",
+   "about": "A non-commercial jazz station from the College of San Mateo, near San Francisco, with hosts who know their jazz.",
+   "health": {
+    "status": "ok",
+    "consecutiveFailures": 0,
+    "logo": "ok",
+    "checkedAt": "2026-12-02T17:02:38Z",
+    "nightly": false
+   }
+  },
+  {
+   "id": "nts-feelings",
+   "name": "NTS Feelings",
+   "country": "UK",
+   "genre": "Soul / gospel",
+   "streamURL": "https://stream-mixtape-geo.ntslive.net/mixtape27",
+   "logoURL": "https://kaansibay.github.io/radio-catalogue/logos/nts-feelings.png?v=34aec9a76b29",
+   "note": null,
+   "curatorNote": "Sweet soul and gospel",
+   "network": "NTS",
+   "frequency": "online",
+   "website": "https://www.nts.live/infinite-mixtapes/feelings",
+   "about": "An NTS infinite mixtape of sweet soul, gospel and boogie: warm, slow and a little uplifting.",
+   "health": {
+    "status": "ok",
+    "consecutiveFailures": 0,
+    "logo": "ok",
+    "checkedAt": "2026-12-02T17:02:38Z",
+    "nightly": false
+   }
+  },
+  {
+   "id": "triple-j-unearthed",
+   "name": "triple j Unearthed",
+   "country": "AU",
+   "genre": "New music",
+   "streamURL": "https://streaming.abc-cdn.net.au/audio/hls/triplejunearthed.m3u8",
+   "logoURL": "https://kaansibay.github.io/radio-catalogue/logos/triple-j-unearthed.png?v=ef296e8c9000",
+   "note": null,
+   "curatorNote": "Unsigned Australian artists",
+   "network": "Australian Broadcasting Corporation",
+   "frequency": "Digital radio (DAB+) and online",
+   "website": "https://www.abc.net.au/triplejunearthed",
+   "about": "The ABC's station for unsigned Australian artists: only uploads from new musicians, no ads and no talk. It helped launch Flume and Courtney Barnett.",
+   "health": {
+    "status": "ok",
+    "consecutiveFailures": 0,
+    "logo": "ok",
+    "checkedAt": "2026-12-02T17:02:38Z",
+    "nightly": false
+   }
+  },
+  {
+   "id": "couleur3",
+   "name": "Couleur3",
+   "country": "CH",
+   "genre": "Alternative",
+   "streamURL": "https://stream.srg-ssr.ch/srgssr/couleur3/aac/96",
+   "logoURL": "https://kaansibay.github.io/radio-catalogue/logos/couleur3.png?v=706ee74feeba",
+   "note": null,
+   "curatorNote": "Switzerland's daring new music",
+   "network": "RTS (Swiss Broadcasting)",
+   "frequency": "FM and online",
+   "website": "https://www.rts.ch/couleur3/",
+   "about": "The cult youth station of Swiss public broadcaster RTS, known in Europe for daring new music, in French.",
+   "health": {
+    "status": "ok",
+    "consecutiveFailures": 0,
+    "logo": "ok",
+    "checkedAt": "2026-12-02T17:02:38Z",
+    "nightly": false
+   }
+  },
+  {
+   "id": "amazing-radio",
+   "name": "Amazing Radio",
+   "country": "UK",
+   "genre": "New music",
+   "streamURL": "https://stream5.amazingradio.com:8443/stream.mp3",
+   "logoURL": "https://kaansibay.github.io/radio-catalogue/logos/amazing-radio.png?v=06cde1463c99",
+   "note": null,
+   "curatorNote": "Only emerging artists",
+   "network": "Amazing Media Group",
+   "frequency": "DAB and online",
+   "website": "https://amazingradio.com/",
+   "about": "A station that plays only emerging artists, with human presenters: the best new music, around the clock.",
+   "health": {
+    "status": "ok",
+    "consecutiveFailures": 0,
+    "logo": "ok",
+    "checkedAt": "2026-12-02T17:02:38Z",
+    "nightly": false
+   }
+  },
+  {
+   "id": "bbc-radio-1",
+   "name": "BBC Radio 1",
+   "country": "UK",
+   "genre": "Pop / new music",
+   "streamURL": "https://as-hls-ww-live.akamaized.net/pool_01505109/live/ww/bbc_radio_one/bbc_radio_one.isml/bbc_radio_one-audio%3d320000.norewind.m3u8",
+   "logoURL": "https://kaansibay.github.io/radio-catalogue/logos/bbc-radio-1.png?v=4d0ce10fcfe0",
+   "note": null,
+   "curatorNote": "The UK's hits, first",
+   "network": "BBC",
+   "frequency": "97–99 FM",
+   "website": "https://www.bbc.co.uk/sounds/play/live:bbc_radio_one",
+   "about": "The BBC's station for new music and today's hits. A weekly playlist committee breaks most of the UK's hits, with no ads.",
+   "health": {
+    "status": "ok",
+    "consecutiveFailures": 0,
+    "logo": "ok",
+    "checkedAt": "2026-12-02T17:02:38Z",
+    "nightly": false
+   }
+  },
+  {
+   "id": "triple-j",
+   "name": "triple j",
+   "country": "AU",
+   "genre": "Alternative / pop",
+   "streamURL": "https://mediaserviceslive.akamaized.net/hls/live/2038308/triplejnsw/index.m3u8",
+   "logoURL": "https://kaansibay.github.io/radio-catalogue/logos/triple-j.png?v=0bb65f1d4b9a",
+   "note": null,
+   "curatorNote": "Australia's Hottest 100 station",
+   "network": "Australian Broadcasting Corporation",
+   "frequency": "FM and online",
+   "website": "https://www.abc.net.au/triplej",
+   "about": "The ABC's youth station and home of the Hottest 100: new alternative, pop and hip-hop, often early on songs that later go viral, with no ads.",
+   "health": {
+    "status": "ok",
+    "consecutiveFailures": 0,
+    "logo": "ok",
+    "checkedAt": "2026-12-02T17:02:38Z",
     "nightly": false
    }
   }
