@@ -1,7 +1,7 @@
 {
  "schemaVersion": 1,
- "version": "2026-12-02T17:08:26Z",
- "generatedAt": "2026-12-02T17:08:26Z",
+ "version": "2026-12-03T12:22:31Z",
+ "generatedAt": "2026-12-03T12:22:31Z",
  "stations": [
   {
    "id": "kexp",
@@ -2168,7 +2168,7 @@
   {
    "id": "jazz-sakura",
    "name": "Jazz Sakura",
-   "country": "JP",
+   "country": "CA",
    "genre": "Japanese jazz",
    "streamURL": "https://kathy.torontocast.com:3330/;",
    "logoURL": "https://kaansibay.github.io/radio-catalogue/logos/jazz-sakura.png?v=812876fac34c",
@@ -2778,6 +2778,35 @@
      "stationIDs": [
       "bbc-radio-1",
       "triple-j"
+     ]
+    },
+    {
+     "id": "jazz-worldwide",
+     "name": "Jazz Worldwide",
+     "emoji": "🎷",
+     "subtitle": "21 stations from 17 countries, east to west",
+     "stationIDs": [
+      "abc-jazz",
+      "shonan-beach-fm",
+      "ashiya-radio",
+      "100-jazz",
+      "radio-jazz-ua",
+      "klara-jazz",
+      "jazz-fm-104",
+      "szakcsi-radio",
+      "cro-jazz",
+      "dr-p8-jazz",
+      "nrk-jazz",
+      "musica-jazz-radio",
+      "radio-swiss-jazz",
+      "fip-jazz",
+      "france-musique-la-jazz",
+      "antena-2-jazzin",
+      "jazz-fm91",
+      "wwoz",
+      "horizonte-107-9",
+      "kcsm-jazz-91",
+      "jazz24"
      ]
     }
    ]
@@ -3956,6 +3985,207 @@
     "consecutiveFailures": 0,
     "logo": "ok",
     "checkedAt": "2026-12-02T17:02:38Z",
+    "nightly": false
+   }
+  },
+  {
+   "id": "shonan-beach-fm",
+   "name": "Shonan Beach FM 78.9",
+   "country": "JP",
+   "genre": "Jazz",
+   "streamURL": "https://shonanbeachfm.out.airtime.pro/shonanbeachfm_a",
+   "logoURL": "https://kaansibay.github.io/radio-catalogue/logos/shonan-beach-fm.png?v=d54c9d530c76",
+   "note": null,
+   "curatorNote": "Seaside jazz from Shonan",
+   "founded": "1993",
+   "city": "Zushi, Kanagawa",
+   "frequency": "78.9 FM",
+   "website": "https://www.beachfm.co.jp/",
+   "about": "A small community station on the Shonan coast, on air since 1993. Mostly jazz, with soul and island sounds, the way a seaside town hears it.",
+   "health": {
+    "status": "ok",
+    "consecutiveFailures": 0,
+    "logo": "ok",
+    "checkedAt": "2026-12-03T12:22:31Z",
+    "nightly": false
+   }
+  },
+  {
+   "id": "ashiya-radio",
+   "name": "Ashiya Radio",
+   "country": "JP",
+   "genre": "Jazz",
+   "streamURL": "https://s3.radio.co/sc8d895604/listen",
+   "logoURL": "https://kaansibay.github.io/radio-catalogue/logos/ashiya-radio.png?v=ba38c472aaf7",
+   "note": null,
+   "curatorNote": "Live Japanese DJs, calm jazz",
+   "city": "Ashiya, Hyogo",
+   "network": "Ashiya Radio Co.",
+   "frequency": "online",
+   "website": "https://www.ashiya.radio/",
+   "about": "Calm jazz from Ashiya, between Kobe and Osaka. Live hosts, soft piano and late-night sets.",
+   "health": {
+    "status": "ok",
+    "consecutiveFailures": 0,
+    "logo": "ok",
+    "checkedAt": "2026-12-03T12:22:31Z",
+    "nightly": false
+   }
+  },
+  {
+   "id": "100-jazz",
+   "name": "100% Jazz",
+   "country": "IL",
+   "genre": "Jazz",
+   "streamURL": "https://gb25.streamgates.net/radios-audio/100Jazz/icecast.audio",
+   "logoURL": "https://kaansibay.github.io/radio-catalogue/logos/100-jazz.png?v=e98c8704a330",
+   "note": null,
+   "curatorNote": "Vocal and instrumental jazz",
+   "city": "Tel Aviv",
+   "network": "Radios 100FM",
+   "frequency": "online",
+   "website": "https://digital.100fm.co.il/",
+   "about": "The jazz channel of Tel Aviv's Radios 100FM. Classic vocal and instrumental jazz around the clock.",
+   "health": {
+    "status": "ok",
+    "consecutiveFailures": 0,
+    "logo": "ok",
+    "checkedAt": "2026-12-03T12:22:31Z",
+    "nightly": false
+   }
+  },
+  {
+   "id": "radio-jazz-ua",
+   "name": "Radio Jazz",
+   "country": "UA",
+   "genre": "Jazz",
+   "streamURL": "https://online.radiojazz.ua/RadioJazz_HD",
+   "logoURL": "https://kaansibay.github.io/radio-catalogue/logos/radio-jazz-ua.png?v=a4e92d58a961",
+   "note": null,
+   "curatorNote": "Ukraine's jazz on FM",
+   "founded": "2019",
+   "city": "Kyiv",
+   "network": "TAVR Media",
+   "frequency": "FM in Kyiv, Lviv, Dnipro and Zaporizhzhia",
+   "website": "https://www.radiojazz.ua/",
+   "about": "Ukraine's jazz station, on FM in four cities since 2019. Smooth and vocal jazz, calm through the day.",
+   "health": {
+    "status": "ok",
+    "consecutiveFailures": 0,
+    "logo": "ok",
+    "checkedAt": "2026-12-03T12:22:31Z",
+    "nightly": false
+   }
+  },
+  {
+   "id": "klara-jazz",
+   "name": "Klara Jazz",
+   "country": "EE",
+   "genre": "Jazz",
+   "streamURL": "https://icecast.err.ee/klarajazz.mp3",
+   "logoURL": "https://kaansibay.github.io/radio-catalogue/logos/klara-jazz.png?v=346c07fc9506",
+   "note": null,
+   "curatorNote": "Estonian public radio's jazz",
+   "city": "Tallinn",
+   "network": "Estonian Public Broadcasting (ERR)",
+   "frequency": "online",
+   "website": "https://eestiraadio.err.ee/klarajazz",
+   "about": "The jazz channel of Estonian public radio. Careful selection, with the players named for every track.",
+   "health": {
+    "status": "ok",
+    "consecutiveFailures": 0,
+    "logo": "ok",
+    "checkedAt": "2026-12-03T12:22:31Z",
+    "nightly": false
+   }
+  },
+  {
+   "id": "jazz-fm-104",
+   "name": "Jazz FM 104.0",
+   "country": "BG",
+   "genre": "Jazz",
+   "streamURL": "https://cdn.btv.bg/radio/jazz-fm.mp3",
+   "logoURL": "https://kaansibay.github.io/radio-catalogue/logos/jazz-fm-104.png?v=039bd106f199",
+   "note": null,
+   "curatorNote": "Sofia's jazz since 2001",
+   "founded": "2001",
+   "city": "Sofia",
+   "network": "bTV Media Group",
+   "frequency": "104.0 FM",
+   "website": "https://jazzfm.bg/",
+   "about": "Sofia's jazz station since 2001. Jazz, soul and blues for the city.",
+   "health": {
+    "status": "ok",
+    "consecutiveFailures": 0,
+    "logo": "ok",
+    "checkedAt": "2026-12-03T12:22:31Z",
+    "nightly": false
+   }
+  },
+  {
+   "id": "szakcsi-radio",
+   "name": "Szakcsi Rádió",
+   "country": "HU",
+   "genre": "Jazz",
+   "streamURL": "https://mr-stream.connectmedia.hu/4691/mr9.mp3",
+   "logoURL": "https://kaansibay.github.io/radio-catalogue/logos/szakcsi-radio.png?v=4e3c6f9a6696",
+   "note": null,
+   "curatorNote": "Named for a piano great",
+   "founded": "2024",
+   "city": "Budapest",
+   "network": "MTVA (Hungarian public media)",
+   "frequency": "online",
+   "website": "https://mediaklikk.hu/szakcsi-radio/",
+   "about": "Hungarian public radio's jazz station, named after the pianist Béla Szakcsi Lakatos. Hungarian and international jazz.",
+   "health": {
+    "status": "ok",
+    "consecutiveFailures": 0,
+    "logo": "ok",
+    "checkedAt": "2026-12-03T12:22:31Z",
+    "nightly": false
+   }
+  },
+  {
+   "id": "antena-2-jazzin",
+   "name": "Antena 2 Jazzin",
+   "country": "PT",
+   "genre": "Jazz",
+   "streamURL": "https://streaming-live.rtp.pt/liveradio/antena2jazzin80a/playlist.m3u8",
+   "logoURL": "https://kaansibay.github.io/radio-catalogue/logos/antena-2-jazzin.png?v=40527f2fc85d",
+   "note": null,
+   "curatorNote": "Portuguese public radio's jazz",
+   "city": "Lisbon",
+   "network": "RTP",
+   "frequency": "online",
+   "website": "https://www.rtp.pt/play/direto/antena2jazzin",
+   "about": "The jazz channel of Portugal's public classical radio. Jazz from Lisbon and the world, chosen by the RTP team.",
+   "health": {
+    "status": "ok",
+    "consecutiveFailures": 0,
+    "logo": "ok",
+    "checkedAt": "2026-12-03T12:22:31Z",
+    "nightly": false
+   }
+  },
+  {
+   "id": "jazz-fm91",
+   "name": "JAZZ.FM91",
+   "country": "CA",
+   "genre": "Jazz",
+   "streamURL": "https://jazzfm91.streamb.live/SB00009",
+   "logoURL": "https://kaansibay.github.io/radio-catalogue/logos/jazz-fm91.png?v=0330079fe289",
+   "note": null,
+   "curatorNote": "Canada's 24-hour jazz station",
+   "founded": "1949",
+   "city": "Toronto",
+   "frequency": "91.1 FM",
+   "website": "https://jazz.fm/",
+   "about": "Toronto's jazz station, listener-supported and on air in one form or another since 1949. Classic and new jazz, day and night.",
+   "health": {
+    "status": "ok",
+    "consecutiveFailures": 0,
+    "logo": "ok",
+    "checkedAt": "2026-12-03T12:22:31Z",
     "nightly": false
    }
   }
