@@ -15,6 +15,11 @@ Changes are made by the health check script in the app repository; do not edit b
 `scripts/fetch-logos.py` in the app repository. They are **placeholders for the proof of concept
 only**. Using a station's logo in a released app needs that station's permission.
 
+`logoOnDarkURL` (optional): a second file for a logo that does not read on a dark background,
+drawn on the Apple TV and on the iPhone in dark mode (for example
+`logos/radio-alhara-on-light.png`, the designer's light-tile version). Builds that do not know the
+field ignore it.
+
 ## Health log
 
 `health-log.jsonl`: one JSON line per change, written by the nightly job: a station hidden
