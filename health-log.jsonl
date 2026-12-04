@@ -56,3 +56,5 @@
 {"time": "2026-11-30T09:00:00Z", "id": "rne-radio-3", "name": "RNE Radio 3", "event": "removed", "reason": "does not play: stream times out (health check and app self-test)", "consecutiveFailures": null, "nightly": false}
 {"time": "2026-12-01T18:39:46Z", "id": "mykonos-live-radio", "name": "Mykonos Live Radio", "event": "logo broken", "reason": "HTTP 503", "consecutiveFailures": 0, "nightly": false}
 {"time": "2026-12-01T18:46:53Z", "id": "mykonos-live-radio", "name": "Mykonos Live Radio", "event": "logo fixed", "reason": "logo loads", "consecutiveFailures": 0, "nightly": false}
+{"time": "2026-12-04T11:03:03Z", "id": "radio-paradise-rock-mix", "name": "Radio Paradise: Rock Mix", "event": "warn started", "reason": "stream: HTTP 403", "consecutiveFailures": 1, "nightly": true}
+{"time": "2026-12-04T11:03:03Z", "id": "radio-paradise-global-mix", "name": "Radio Paradise: Global", "event": "warn started", "reason": "stream: HTTP 403", "consecutiveFailures": 1, "nightly": true}
