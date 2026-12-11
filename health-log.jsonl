@@ -58,3 +58,5 @@
 {"time": "2026-12-01T18:46:53Z", "id": "mykonos-live-radio", "name": "Mykonos Live Radio", "event": "logo fixed", "reason": "logo loads", "consecutiveFailures": 0, "nightly": false}
 {"time": "2026-12-04T11:03:03Z", "id": "radio-paradise-rock-mix", "name": "Radio Paradise: Rock Mix", "event": "warn started", "reason": "stream: HTTP 403", "consecutiveFailures": 1, "nightly": true}
 {"time": "2026-12-04T11:03:03Z", "id": "radio-paradise-global-mix", "name": "Radio Paradise: Global", "event": "warn started", "reason": "stream: HTTP 403", "consecutiveFailures": 1, "nightly": true}
+{"time": "2026-12-11T11:02:58Z", "id": "radio-paradise-rock-mix", "name": "Radio Paradise: Rock Mix", "event": "warn cleared", "reason": "passed", "consecutiveFailures": 0, "nightly": true}
+{"time": "2026-12-11T11:02:58Z", "id": "radio-paradise-global-mix", "name": "Radio Paradise: Global", "event": "warn cleared", "reason": "passed", "consecutiveFailures": 0, "nightly": true}
