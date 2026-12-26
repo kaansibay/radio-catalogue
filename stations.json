@@ -1,7 +1,7 @@
 {
  "schemaVersion": 1,
- "version": "2026-12-25T11:03:08Z",
- "generatedAt": "2026-12-25T11:03:08Z",
+ "version": "2026-12-26T10:22:57Z",
+ "generatedAt": "2026-12-26T10:22:57Z",
  "stations": [
   {
    "id": "kexp",
@@ -2808,6 +2808,22 @@
       "kcsm-jazz-91",
       "jazz24"
      ]
+    },
+    {
+     "id": "budapest",
+     "name": "Budapest",
+     "emoji": "🌉",
+     "subtitle": "The city's most popular music stations",
+     "stationIDs": [
+      "radio-1-budapest",
+      "retro-radio",
+      "rock-fm-budapest",
+      "petofi-radio",
+      "danko-radio",
+      "best-fm-budapest",
+      "bartok-radio",
+      "jazzy-radio"
+     ]
     }
    ]
   },
@@ -4347,6 +4363,178 @@
     "logo": "ok",
     "checkedAt": "2026-12-25T11:03:08Z",
     "nightly": true
+   }
+  },
+  {
+   "id": "radio-1-budapest",
+   "name": "Rádió 1",
+   "country": "HU",
+   "genre": "Hits",
+   "streamURL": "https://icast.connectmedia.hu/5201/live.mp3",
+   "logoURL": "https://kaansibay.github.io/radio-catalogue/logos/radio-1-budapest.png?v=163261d41f29",
+   "note": null,
+   "curatorNote": "Budapest's most heard station",
+   "city": "Budapest",
+   "frequency": "89.5 FM",
+   "website": "https://radio1.hu/",
+   "about": "The most listened-to station in Budapest. Today's pop and dance hits, with presenters in Hungarian.",
+   "health": {
+    "status": "ok",
+    "consecutiveFailures": 0,
+    "logo": "ok",
+    "checkedAt": "2026-12-26T10:22:57Z",
+    "nightly": false
+   }
+  },
+  {
+   "id": "retro-radio",
+   "name": "Retro Rádió",
+   "country": "HU",
+   "genre": "Oldies",
+   "streamURL": "https://icast.connectmedia.hu/5001/live.mp3",
+   "logoURL": "https://kaansibay.github.io/radio-catalogue/logos/retro-radio.png?v=fa999e10fa74",
+   "note": null,
+   "curatorNote": "Hits from the 70s to the 2000s",
+   "city": "Budapest",
+   "frequency": "103.3 FM",
+   "website": "https://retroradio.hu/",
+   "about": "Hungary's most listened-to station. Hungarian and international hits from the 70s to the 2000s.",
+   "health": {
+    "status": "ok",
+    "consecutiveFailures": 0,
+    "logo": "ok",
+    "checkedAt": "2026-12-26T10:22:57Z",
+    "nightly": false
+   }
+  },
+  {
+   "id": "rock-fm-budapest",
+   "name": "Rock FM",
+   "country": "HU",
+   "genre": "Rock",
+   "streamURL": "https://icast.connectmedia.hu/5301/live.mp3",
+   "logoURL": "https://kaansibay.github.io/radio-catalogue/logos/rock-fm-budapest.png?v=7256b40ba070",
+   "note": null,
+   "curatorNote": "Budapest's rock station",
+   "city": "Budapest",
+   "frequency": "103.9 FM",
+   "website": "https://rockradio.hu/",
+   "about": "Budapest's rock station on 103.9 FM. Classic and modern rock.",
+   "health": {
+    "status": "ok",
+    "consecutiveFailures": 0,
+    "logo": "ok",
+    "checkedAt": "2026-12-26T10:22:57Z",
+    "nightly": false
+   }
+  },
+  {
+   "id": "petofi-radio",
+   "name": "Petőfi Rádió",
+   "country": "HU",
+   "genre": "Pop",
+   "streamURL": "https://mr-stream.connectmedia.hu/4738/mr2.mp3",
+   "logoURL": "https://kaansibay.github.io/radio-catalogue/logos/petofi-radio.png?v=b96121aafb7d",
+   "note": null,
+   "curatorNote": "Hungarian public pop radio",
+   "city": "Budapest",
+   "network": "MTVA (Hungarian public media)",
+   "frequency": "94.8 FM",
+   "website": "https://mediaklikk.hu/petofi/",
+   "about": "Hungarian public radio's pop station for younger listeners, named after the poet Sándor Petőfi.",
+   "health": {
+    "status": "ok",
+    "consecutiveFailures": 0,
+    "logo": "ok",
+    "checkedAt": "2026-12-26T10:22:57Z",
+    "nightly": false
+   }
+  },
+  {
+   "id": "danko-radio",
+   "name": "Dankó Rádió",
+   "country": "HU",
+   "genre": "Folk",
+   "streamURL": "https://mr-stream.connectmedia.hu/4748/mr7.mp3",
+   "logoURL": "https://kaansibay.github.io/radio-catalogue/logos/danko-radio.png?v=ca8f73446087",
+   "note": null,
+   "curatorNote": "Folk songs, nóta and operetta",
+   "founded": "2012",
+   "city": "Budapest",
+   "network": "MTVA (Hungarian public media)",
+   "frequency": "100.8 FM",
+   "website": "https://mediaklikk.hu/danko/",
+   "about": "Hungarian public radio's home for Hungarian music: folk songs, nóta, Roma music and operetta. Named after the musician Pista Dankó.",
+   "health": {
+    "status": "ok",
+    "consecutiveFailures": 0,
+    "logo": "ok",
+    "checkedAt": "2026-12-26T10:22:57Z",
+    "nightly": false
+   }
+  },
+  {
+   "id": "best-fm-budapest",
+   "name": "Best FM",
+   "country": "HU",
+   "genre": "Pop",
+   "streamURL": "https://icast.connectmedia.hu/5101/live.mp3",
+   "logoURL": "https://kaansibay.github.io/radio-catalogue/logos/best-fm-budapest.png?v=b32241426356",
+   "note": null,
+   "curatorNote": "90s and 2000s favourites",
+   "city": "Budapest",
+   "frequency": "99.5 FM",
+   "website": "https://bestfmbudapest.hu/",
+   "about": "A Budapest pop station on 99.5 FM. Easy, well-known hits, many from the 90s and 2000s.",
+   "health": {
+    "status": "ok",
+    "consecutiveFailures": 0,
+    "logo": "ok",
+    "checkedAt": "2026-12-26T10:22:57Z",
+    "nightly": false
+   }
+  },
+  {
+   "id": "bartok-radio",
+   "name": "Bartók Rádió",
+   "country": "HU",
+   "genre": "Classical",
+   "streamURL": "https://mr-stream.connectmedia.hu/4741/mr3.mp3",
+   "logoURL": "https://kaansibay.github.io/radio-catalogue/logos/bartok-radio.png?v=c68708fe9661",
+   "note": null,
+   "curatorNote": "Classical and opera, 320 kbps",
+   "city": "Budapest",
+   "network": "MTVA (Hungarian public media)",
+   "frequency": "105.3 FM",
+   "website": "https://mediaklikk.hu/bartok/",
+   "about": "Hungarian public radio's classical station, named after the composer Béla Bartók. Orchestral music and opera, with some jazz and talk.",
+   "health": {
+    "status": "ok",
+    "consecutiveFailures": 0,
+    "logo": "ok",
+    "checkedAt": "2026-12-26T10:22:57Z",
+    "nightly": false
+   }
+  },
+  {
+   "id": "jazzy-radio",
+   "name": "Jazzy Rádió",
+   "country": "HU",
+   "genre": "Jazz",
+   "streamURL": "https://radio.musorok.org/listen/jazzy/jazzy.mp3",
+   "logoURL": "https://kaansibay.github.io/radio-catalogue/logos/jazzy-radio.png?v=cf2d5dac56c4",
+   "note": null,
+   "curatorNote": "Budapest's jazz on 90.9 FM",
+   "city": "Budapest",
+   "frequency": "90.9 FM",
+   "website": "https://jazzy.hu/",
+   "about": "Budapest's jazz station on 90.9 FM. Easy jazz, soul and vocal songs, Hungarian and international.",
+   "health": {
+    "status": "ok",
+    "consecutiveFailures": 0,
+    "logo": "ok",
+    "checkedAt": "2026-12-26T10:22:57Z",
+    "nightly": false
    }
   }
  ],
